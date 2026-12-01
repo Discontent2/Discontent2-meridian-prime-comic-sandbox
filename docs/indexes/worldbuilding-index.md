@@ -12,6 +12,8 @@
 | Undertow: Three Tides v0.3 | [Worldbuilding entry](../worldbuilding/hydropolis/undertow-three-tides.md) · [Rules and advanced plays PDF](../worldbuilding/hydropolis/undertow-three-tides-v0.3.pdf) | Hydropolis / Drowned Circuit | Three-player domino bar game | Sandbox Game Development / Human Pilot Pending | `undertow`, `three-tides`, `hydropolis-bar-game`, `canal-baiting`, `double-undertow` |
 | Last Haul: Paperless Veteran v0.6 | [Worldbuilding entry](../worldbuilding/prime-ops/last-haul-paperless-veteran.md) · [Rules and advanced plays PDF](../worldbuilding/prime-ops/last-haul-paperless-veteran-v0.6.pdf) | Prime Ops / Human bar culture | Push-your-luck dice game | Tier 7 Local Custom / Sandbox / Human Pilot Pending | `last-haul`, `paperless-veteran`, `prime-ops-bar-game`, `breakthrough-die`, `six-thousand` |
 
+| SOLVENCY: The Double Ledger v1.0-RC1 | [Worldbuilding entry and playable rules](../worldbuilding/lodestar/solvency-double-ledger.md) | The Lodestar / World Works Corporation | Upper-tier casino and salon card game | Institutional Custom / Sandbox / Human Pilot Pending | `solvency`, `double-ledger`, `lodestar-casino-game`, `h039`, `reclamation-clause`, `g010-c` |
+
 ## Search Terms
 
 ```text
@@ -110,4 +112,15 @@ Dispatch Pressure
 Breakthrough Routing
 Hot Dice
 LHG-07
+SOLVENCY
+SOLVENCY Double Ledger
+The Lodestar casino game
+World Works Corporation salon game
+H039
+G010-C
+Reclamation Clause
+Zero Shield
+Empty Asset
+Quintet
+Upper-Tier Institutional Custom
 ```
