@@ -86,7 +86,6 @@
 | `steampunk-industrial-styling` | Craton mech culture / Stonejaw's Lift Rig | `docs/worldbuilding/craton/craton-mech-culture-addendum.md` | Visual design language |
 | `canon-design-document` | Stonejaw's Lift Rig Full Design | `docs/worldbuilding/craton/stonejaws-lift-rig-full-design.md` | Full design document status |
 | `canon-addendum` | Craton Mech Culture Addendum | `docs/worldbuilding/craton/craton-mech-culture-addendum.md` | Canon addendum status |
-
 | `undertow` | Undertow: Three Tides | `docs/worldbuilding/hydropolis/undertow-three-tides.md` | Core local-custom game |
 | `three-tides` | Undertow: Three Tides | `docs/worldbuilding/hydropolis/undertow-three-tides.md` | Rotating-opener cycle |
 | `hydropolis-bar-game` | Undertow: Three Tides | `docs/worldbuilding/hydropolis/undertow-three-tides.md` | Drowned Circuit market-barge game |
