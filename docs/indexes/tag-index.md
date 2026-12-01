@@ -107,6 +107,19 @@
 | `breakthrough-routing` | Last Haul: Paperless Veteran | `docs/worldbuilding/prime-ops/last-haul-paperless-veteran.md` | Wild substitution tactics |
 | `lhg-07` | Last Haul: Paperless Veteran | `docs/worldbuilding/prime-ops/last-haul-paperless-veteran.md` | Last Call final gauntlet / human pilot pending |
 
+| `solvency` | SOLVENCY: The Double Ledger | `docs/worldbuilding/lodestar/solvency-double-ledger.md` | Core upper-tier game |
+| `double-ledger` | SOLVENCY: The Double Ledger | `docs/worldbuilding/lodestar/solvency-double-ledger.md` | Frozen v1.0-RC1 edition |
+| `lodestar-casino-game` | SOLVENCY: The Double Ledger | `docs/worldbuilding/lodestar/solvency-double-ledger.md` | Primary location and casino custom |
+| `world-works-corporation-salon` | SOLVENCY: The Double Ledger | `docs/worldbuilding/lodestar/solvency-double-ledger.md` | Upper-tier institutional custom |
+| `h039` | SOLVENCY: The Double Ledger | `docs/worldbuilding/lodestar/solvency-double-ledger.md` | Frozen certification genome |
+| `g010-c` | SOLVENCY: The Double Ledger | `docs/worldbuilding/lodestar/solvency-double-ledger.md` | Lodestar Certification |
+| `reclamation-clause` | SOLVENCY: The Double Ledger | `docs/worldbuilding/lodestar/solvency-double-ledger.md` | Reversible asset exposure |
+| `zero-shield` | SOLVENCY: The Double Ledger | `docs/worldbuilding/lodestar/solvency-double-ledger.md` | Empty Asset tactic |
+| `empty-asset` | SOLVENCY: The Double Ledger | `docs/worldbuilding/lodestar/solvency-double-ledger.md` | Zero reclamation |
+| `quintet` | SOLVENCY: The Double Ledger | `docs/worldbuilding/lodestar/solvency-double-ledger.md` | Five of a kind |
+| `hostile-acquisition` | SOLVENCY: The Double Ledger | `docs/worldbuilding/lodestar/solvency-double-ledger.md` | Numerical attacks |
+| `upper-tier-institutional-custom` | SOLVENCY: The Double Ledger | `docs/worldbuilding/lodestar/solvency-double-ledger.md` | Provisional classification |
+
 ## Protected Boundary Tags
 
 | Tag | Applies To | Boundary |
