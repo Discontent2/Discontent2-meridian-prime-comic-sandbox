@@ -94,6 +94,18 @@
 | `canal-baiting` | Undertow: Three Tides | `docs/worldbuilding/hydropolis/undertow-three-tides.md` | Induce a favorable opposing move |
 | `double-undertow` | Undertow: Three Tides | `docs/worldbuilding/hydropolis/undertow-three-tides.md` | Conditional two-opponent trap |
 | `ubg-05` | Undertow: Three Tides | `docs/worldbuilding/hydropolis/undertow-three-tides.md` | Final computational gauntlet / human pilot pending |
+| `last-haul` | Last Haul: Paperless Veteran | `docs/worldbuilding/prime-ops/last-haul-paperless-veteran.md` | Core local-custom game |
+| `paperless-veteran` | Last Haul: Paperless Veteran | `docs/worldbuilding/prime-ops/last-haul-paperless-veteran.md` | Frozen v0.6 edition |
+| `prime-ops-bar-game` | Last Haul: Paperless Veteran | `docs/worldbuilding/prime-ops/last-haul-paperless-veteran.md` | Human tavern dice game |
+| `human-bar-game` | Last Haul: Paperless Veteran | `docs/worldbuilding/prime-ops/last-haul-paperless-veteran.md` | Human / Prime Ops bar culture |
+| `dice-game` | Last Haul: Paperless Veteran | `docs/worldbuilding/prime-ops/last-haul-paperless-veteran.md` | Shared D6/D20 and personal score D6 |
+| `six-thousand` | Last Haul: Paperless Veteran | `docs/worldbuilding/prime-ops/last-haul-paperless-veteran.md` | Visible race to 6,000 |
+| `breakthrough-die` | Last Haul: Paperless Veteran | `docs/worldbuilding/prime-ops/last-haul-paperless-veteran.md` | Wild-only D20 |
+| `load-balancing` | Last Haul: Paperless Veteran | `docs/worldbuilding/prime-ops/last-haul-paperless-veteran.md` | Preserve working dice |
+| `full-reload` | Last Haul: Paperless Veteran | `docs/worldbuilding/prime-ops/last-haul-paperless-veteran.md` | Recover three cargo dice |
+| `dispatch-pressure` | Last Haul: Paperless Veteran | `docs/worldbuilding/prime-ops/last-haul-paperless-veteran.md` | Respond to visible scores |
+| `breakthrough-routing` | Last Haul: Paperless Veteran | `docs/worldbuilding/prime-ops/last-haul-paperless-veteran.md` | Wild substitution tactics |
+| `lhg-07` | Last Haul: Paperless Veteran | `docs/worldbuilding/prime-ops/last-haul-paperless-veteran.md` | Last Call final gauntlet / human pilot pending |
 
 ## Protected Boundary Tags
 
