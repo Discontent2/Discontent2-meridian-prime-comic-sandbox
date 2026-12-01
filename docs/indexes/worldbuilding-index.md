@@ -10,6 +10,8 @@
 | Stonejaw's Lift Rig Full Design | `docs/worldbuilding/craton/stonejaws-lift-rig-full-design.md` | Craton / Mech Geodeums / Dragulies | Full machine design document for Dragulies's loader-type Geodeum mech | Canon Reference Mirror / Use For Development | `stonejaws-lift-rig`, `dragulies-mech`, `tyranosapien-operator-cradle`, `loader-type-geodeum-mech`, `construction-born-arena-rig`, `steampunk-industrial-styling` |
 | Craton Mech Culture Addendum | `docs/worldbuilding/craton/craton-mech-culture-addendum.md` | Craton / Mech Geodeums / Stonebound culture | Industrial mech culture and machine tradition framework | Canon Reference Mirror / Use For Development | `craton-mech-culture`, `mech-geodeum-tradition`, `stonebound-machine-culture`, `rig-crew`, `machine-inheritance`, `crown-rig` |
 
+| Undertow: Three Tides v0.3 | [Worldbuilding entry](../worldbuilding/hydropolis/undertow-three-tides.md) · [Rules and advanced plays PDF](../worldbuilding/hydropolis/undertow-three-tides-v0.3.pdf) | Hydropolis / Drowned Circuit | Three-player domino bar game | Sandbox Game Development / Human Pilot Pending | `undertow`, `three-tides`, `hydropolis-bar-game`, `canal-baiting`, `double-undertow` |
+
 ## Search Terms
 
 ```text
@@ -86,4 +88,13 @@ Aeonolacertian arena
 Aeonolacertian battle arena
 classification arena
 passage-right ordeal
+Undertow
+Undertow Three Tides
+Hydropolis bar game
+Drowned Circuit dominoes
+Market-barge domino game
+Opening Lock
+Canal Baiting
+Double Undertow
+UBG-05
 ```

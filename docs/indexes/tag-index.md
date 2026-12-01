@@ -87,6 +87,15 @@
 | `canon-design-document` | Stonejaw's Lift Rig Full Design | `docs/worldbuilding/craton/stonejaws-lift-rig-full-design.md` | Full design document status |
 | `canon-addendum` | Craton Mech Culture Addendum | `docs/worldbuilding/craton/craton-mech-culture-addendum.md` | Canon addendum status |
 
+| `undertow` | Undertow: Three Tides | `docs/worldbuilding/hydropolis/undertow-three-tides.md` | Core local-custom game |
+| `three-tides` | Undertow: Three Tides | `docs/worldbuilding/hydropolis/undertow-three-tides.md` | Rotating-opener cycle |
+| `hydropolis-bar-game` | Undertow: Three Tides | `docs/worldbuilding/hydropolis/undertow-three-tides.md` | Drowned Circuit market-barge game |
+| `dominoes` | Undertow: Three Tides | `docs/worldbuilding/hydropolis/undertow-three-tides.md` | Standard double-six tabletop game |
+| `opening-lock` | Undertow: Three Tides | `docs/worldbuilding/hydropolis/undertow-three-tides.md` | First two turns lock claims |
+| `canal-baiting` | Undertow: Three Tides | `docs/worldbuilding/hydropolis/undertow-three-tides.md` | Induce a favorable opposing move |
+| `double-undertow` | Undertow: Three Tides | `docs/worldbuilding/hydropolis/undertow-three-tides.md` | Conditional two-opponent trap |
+| `ubg-05` | Undertow: Three Tides | `docs/worldbuilding/hydropolis/undertow-three-tides.md` | Final computational gauntlet / human pilot pending |
+
 ## Protected Boundary Tags
 
 | Tag | Applies To | Boundary |
