@@ -106,7 +106,6 @@
 | `dispatch-pressure` | Last Haul: Paperless Veteran | `docs/worldbuilding/prime-ops/last-haul-paperless-veteran.md` | Respond to visible scores |
 | `breakthrough-routing` | Last Haul: Paperless Veteran | `docs/worldbuilding/prime-ops/last-haul-paperless-veteran.md` | Wild substitution tactics |
 | `lhg-07` | Last Haul: Paperless Veteran | `docs/worldbuilding/prime-ops/last-haul-paperless-veteran.md` | Last Call final gauntlet / human pilot pending |
-
 | `solvency` | SOLVENCY: The Double Ledger | `docs/worldbuilding/lodestar/solvency-double-ledger.md` | Core upper-tier game |
 | `double-ledger` | SOLVENCY: The Double Ledger | `docs/worldbuilding/lodestar/solvency-double-ledger.md` | Frozen v1.0-RC1 edition |
 | `lodestar-casino-game` | SOLVENCY: The Double Ledger | `docs/worldbuilding/lodestar/solvency-double-ledger.md` | Primary location and casino custom |
