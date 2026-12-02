@@ -137,6 +137,21 @@
 | `ledger-insolvency` | SOLVENCY: Corporate Edition | `docs/worldbuilding/lodestar/solvency-double-ledger-v2.0-rc1.md` | Ledger above 21 |
 | `corporate-insolvency` | SOLVENCY: Corporate Edition | `docs/worldbuilding/lodestar/solvency-double-ledger-v2.0-rc1.md` | Treasury below 3 after settlement |
 | `insolvency-doctrine` | SOLVENCY: Corporate Edition | `docs/worldbuilding/lodestar/solvency-double-ledger-v2.0-rc1.md` | Two insolvencies and bankruptcy |
+| `menacing-market` | SOLVENCY: The Menacing Market, Vol. I | `docs/worldbuilding/lodestar/solvency-menacing-market-vol-i.md` | Strategy Supplement Vol. I |
+| `solvency-strategy-supplement` | SOLVENCY: The Menacing Market, Vol. I | `docs/worldbuilding/lodestar/solvency-menacing-market-vol-i.md` | AP011–AP019 |
+| `g028-c` | SOLVENCY: The Menacing Market, Vol. I | `docs/worldbuilding/lodestar/solvency-menacing-market-vol-i.md` | Menacing Market research |
+| `menacing-market-plays` | SOLVENCY: The Menacing Market, Vol. I | `docs/worldbuilding/lodestar/solvency-menacing-market-vol-i.md` | G028-C research branch |
+| `poison-pill` | SOLVENCY: The Menacing Market, Vol. I | `docs/worldbuilding/lodestar/solvency-menacing-market-vol-i.md` | Legal defensive acceptance; sacrifice mutation rejected |
+| `scorched-earth` | SOLVENCY: The Menacing Market, Vol. I | `docs/worldbuilding/lodestar/solvency-menacing-market-vol-i.md` | Deliberate large reclamation |
+| `shark-repellent` | SOLVENCY: The Menacing Market, Vol. I | `docs/worldbuilding/lodestar/solvency-menacing-market-vol-i.md` | Preventive defense and Zero Shield |
+| `bear-hug` | SOLVENCY: The Menacing Market, Vol. I | `docs/worldbuilding/lodestar/solvency-menacing-market-vol-i.md` | Conditional takeover dividend |
+| `bear-raid` | SOLVENCY: The Menacing Market, Vol. I | `docs/worldbuilding/lodestar/solvency-menacing-market-vol-i.md` | Successive directional attacks |
+| `toxic-waste` | SOLVENCY: The Menacing Market, Vol. I | `docs/worldbuilding/lodestar/solvency-menacing-market-vol-i.md` | Market asset deposit strategy |
+| `blood-in-the-streets` | SOLVENCY: The Menacing Market, Vol. I | `docs/worldbuilding/lodestar/solvency-menacing-market-vol-i.md` | Exploit temporary economic weakness |
+| `falling-knife` | SOLVENCY: The Menacing Market, Vol. I | `docs/worldbuilding/lodestar/solvency-menacing-market-vol-i.md` | Speculative exchange risk |
+| `witching-hour` | SOLVENCY: The Menacing Market, Vol. I | `docs/worldbuilding/lodestar/solvency-menacing-market-vol-i.md` | Final three accounting periods |
+| `free-rider-paradox` | SOLVENCY: The Menacing Market, Vol. I | `docs/worldbuilding/lodestar/solvency-menacing-market-vol-i.md` | Bystander benefit from conflict |
+| `predatory-doctrine` | SOLVENCY: The Menacing Market, Vol. I | `docs/worldbuilding/lodestar/solvency-menacing-market-vol-i.md` | Proposed future G029-C research |
 
 ## Protected Boundary Tags
 

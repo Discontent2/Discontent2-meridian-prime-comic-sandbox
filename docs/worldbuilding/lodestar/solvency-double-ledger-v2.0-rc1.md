@@ -1,5 +1,7 @@
 # SOLVENCY: The Double Ledger — Corporate Edition v2.0-RC1
 
+> **Companion strategy guide:** [The Menacing Market, Vol. I](solvency-menacing-market-vol-i.md) · [PDF](solvency-menacing-market-vol-i.pdf). AP011–AP019 and G028-C findings; no rule changes.
+
 **Status:** Current working playtest baseline; sandbox candidate, human certification pending.  
 **Canon weight:** Upper-Tier Institutional Custom (provisional, no numeric tier).  
 **Primary location:** The Lodestar / World Works Corporation.  

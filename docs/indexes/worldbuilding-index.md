@@ -13,6 +13,7 @@
 | Last Haul: Paperless Veteran v0.6 | [Worldbuilding entry](../worldbuilding/prime-ops/last-haul-paperless-veteran.md) · [Rules and advanced plays PDF](../worldbuilding/prime-ops/last-haul-paperless-veteran-v0.6.pdf) | Prime Ops / Human bar culture | Push-your-luck dice game | Tier 7 Local Custom / Sandbox / Human Pilot Pending | `last-haul`, `paperless-veteran`, `prime-ops-bar-game`, `breakthrough-die`, `six-thousand` |
 | SOLVENCY: The Double Ledger v1.0-RC1 | [Worldbuilding entry and playable rules](../worldbuilding/lodestar/solvency-double-ledger.md) | The Lodestar / World Works Corporation | Upper-tier casino and salon card game | Institutional Custom / Sandbox / Human Pilot Pending | `solvency`, `double-ledger`, `lodestar-casino-game`, `h039`, `reclamation-clause`, `g010-c` |
 | SOLVENCY: The Double Ledger v2.0-RC1 (Corporate Edition) | [Working rules and advanced plays](../worldbuilding/lodestar/solvency-double-ledger-v2.0-rc1.md) · [Official PDF](../worldbuilding/lodestar/solvency-double-ledger-v2.0-rc1.pdf) | The Lodestar / World Works Corporation | Upper-tier corporate casino and salon card game | Institutional Custom / Sandbox / Current Playtest Baseline | `solvency`, `corporate-edition`, `g027-c`, `fiscal-term`, `insider-trading`, `closing-bell`, `corporate-insolvency` |
+| SOLVENCY: The Menacing Market, Vol. I | [Strategy supplement](../worldbuilding/lodestar/solvency-menacing-market-vol-i.md) · [PDF](../worldbuilding/lodestar/solvency-menacing-market-vol-i.pdf) | The Lodestar / World Works Corporation | Corporate warfare and advanced plays | Strategy companion / Sandbox / No rule amendments | `menacing-market`, `g028-c`, `poison-pill`, `bear-hug`, `toxic-waste`, `witching-hour` |
 
 ## Search Terms
 
@@ -140,4 +141,18 @@ Fiscal Term
 Ledger insolvency
 Corporate insolvency
 Insolvency Doctrine
+SOLVENCY The Menacing Market
+Strategy Supplement Vol. I
+G028-C
+Menacing Market Plays
+Poison Pill
+Scorched Earth
+Shark Repellent
+Bear Hug
+Bear Raid
+Toxic Waste
+Blood in the Streets
+Falling Knife
+Witching Hour
+Free-rider paradox
 ```
