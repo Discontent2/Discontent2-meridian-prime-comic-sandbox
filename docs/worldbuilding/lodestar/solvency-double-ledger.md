@@ -1,5 +1,8 @@
 # SOLVENCY: The Double Ledger — a Lodestar upper-tier casino and salon game
 
+> **Current playtest edition:** [SOLVENCY v2.0-RC1: The Corporate Edition](solvency-double-ledger-v2.0-rc1.md) · [Official PDF](solvency-double-ledger-v2.0-rc1.pdf). The H039 rules below remain preserved as the historical v1.0-RC1 record; use v2.0-RC1 for new Corporate Edition playtests.
+
+
 **Canon Weight:** Upper-Tier Institutional Custom (provisional classification; no numeric tier assigned)  
 **Sandbox Status:** H039 / v1.0-RC1 / G010-C computational certification complete; human pilot pending  
 **Canon Status:** Sandbox candidate; not promoted to main canon  

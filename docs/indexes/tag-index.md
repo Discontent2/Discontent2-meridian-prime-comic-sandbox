@@ -118,6 +118,25 @@
 | `quintet` | SOLVENCY: The Double Ledger | `docs/worldbuilding/lodestar/solvency-double-ledger.md` | Five of a kind |
 | `hostile-acquisition` | SOLVENCY: The Double Ledger | `docs/worldbuilding/lodestar/solvency-double-ledger.md` | Numerical attacks |
 | `upper-tier-institutional-custom` | SOLVENCY: The Double Ledger | `docs/worldbuilding/lodestar/solvency-double-ledger.md` | Provisional classification |
+| `solvency-v2-0-rc1` | SOLVENCY: Corporate Edition | `docs/worldbuilding/lodestar/solvency-double-ledger-v2.0-rc1.md` | Current working playtest rulebook and advanced plays |
+| `corporate-edition` | SOLVENCY: Corporate Edition | `docs/worldbuilding/lodestar/solvency-double-ledger-v2.0-rc1.md` | Corporate Edition of SOLVENCY |
+| `g027-c` | SOLVENCY: Corporate Edition | `docs/worldbuilding/lodestar/solvency-double-ledger-v2.0-rc1.md` | Corporate Dominion research baseline |
+| `cr010` | SOLVENCY: Corporate Edition | `docs/worldbuilding/lodestar/solvency-double-ledger-v2.0-rc1.md` | 30 credits / 12 periods |
+| `cg003` | SOLVENCY: Corporate Edition | `docs/worldbuilding/lodestar/solvency-double-ledger-v2.0-rc1.md` | Restricted closing governance |
+| `market-bell` | SOLVENCY: Corporate Edition | `docs/worldbuilding/lodestar/solvency-double-ledger-v2.0-rc1.md` | Simultaneous opening and random initiative |
+| `capital-ceiling` | SOLVENCY: Corporate Edition | `docs/worldbuilding/lodestar/solvency-double-ledger-v2.0-rc1.md` | Seven-card voluntary draw limit |
+| `mandatory-asset-clause` | SOLVENCY: Corporate Edition | `docs/worldbuilding/lodestar/solvency-double-ledger-v2.0-rc1.md` | Highest offered numerical asset |
+| `corporate-takeover` | SOLVENCY: Corporate Edition | `docs/worldbuilding/lodestar/solvency-double-ledger-v2.0-rc1.md` | Wild Draw Four acquisition dividend |
+| `sovereign-exchange` | SOLVENCY: Corporate Edition | `docs/worldbuilding/lodestar/solvency-double-ledger-v2.0-rc1.md` | Paid communal market transaction |
+| `compound-exchange` | SOLVENCY: Corporate Edition | `docs/worldbuilding/lodestar/solvency-double-ledger-v2.0-rc1.md` | Optional matching immediate investment |
+| `capital-reserve` | SOLVENCY: Corporate Edition | `docs/worldbuilding/lodestar/solvency-double-ledger-v2.0-rc1.md` | Wagering obligations |
+| `insider-trading` | SOLVENCY: Corporate Edition | `docs/worldbuilding/lodestar/solvency-double-ledger-v2.0-rc1.md` | Matching Reverse grants closing authority |
+| `closing-bell` | SOLVENCY: Corporate Edition | `docs/worldbuilding/lodestar/solvency-double-ledger-v2.0-rc1.md` | Protected closing window |
+| `house-in-order` | SOLVENCY: Corporate Edition | `docs/worldbuilding/lodestar/solvency-double-ledger-v2.0-rc1.md` | Capitalize, restructure or certify |
+| `fiscal-term` | SOLVENCY: Corporate Edition | `docs/worldbuilding/lodestar/solvency-double-ledger-v2.0-rc1.md` | Session wealth competition |
+| `ledger-insolvency` | SOLVENCY: Corporate Edition | `docs/worldbuilding/lodestar/solvency-double-ledger-v2.0-rc1.md` | Ledger above 21 |
+| `corporate-insolvency` | SOLVENCY: Corporate Edition | `docs/worldbuilding/lodestar/solvency-double-ledger-v2.0-rc1.md` | Treasury below 3 after settlement |
+| `insolvency-doctrine` | SOLVENCY: Corporate Edition | `docs/worldbuilding/lodestar/solvency-double-ledger-v2.0-rc1.md` | Two insolvencies and bankruptcy |
 
 ## Protected Boundary Tags
 
