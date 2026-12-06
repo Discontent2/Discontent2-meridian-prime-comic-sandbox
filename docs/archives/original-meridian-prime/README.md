@@ -10,17 +10,23 @@
 | Archive ID | Chapters | Title(s) | Master source file | Status |
 |---|---|---|---|---|
 | MP-ORIGINAL-001 | 01–03 | The Tenet; The Weight of a Crooked Line; The Distance | [Manuscript 01 — Chapters 01–03](manuscript-01-chapters-01-03.md) | Received 2026-12-06 |
+| MP-ORIGINAL-002 | 04–05 | Spire in the Crystal Field; The Spire Effect | [Manuscript 02 — Chapters 04–05](manuscript-02-chapters-04-05.md) | Received 2026-12-06 |
 
-Chapters 04–26: not yet supplied. Do not invent or reconstruct missing manuscript text.
+Chapters 06–26: not yet supplied. Do not invent or reconstruct missing manuscript text.
 
 ## Search index
 
 - Original Meridian Prime novel / original 26-chapter book / first Meridian Prime manuscript / legacy novel / original manuscript / notes app
-- Time Boring Machine / TBM / time-boring machinery (creator-reported subject of the original novel; not yet present in Chapters 01–03)
+- Time Boring Machine / TBM / time-boring machinery (creator-reported subject of the original novel; not yet present in Chapters 01–05)
 - Tenet Noctsid / Noctsid’s Meridian / The Tenet / The Weight of a Crooked Line / The Distance
 - Khepri-9 / Oort Cloud / ice moons / helium-3 / asteroid belt / iridium / intercontinental superhighway
 - Survey satellites / missing survey fleet / 43-second satellite window / 0.7-degree orbital deviation / two-degree traverse error / wire sight ring / optical level / grade rod / geometric integrity / crooked line
 - Family / homecoming / contract labor / operator lineage / ancient myth epics / repeated deep-time cataclysms / Meridian Apocrypha / Chronophage (development search terms, not manuscript claims)
+
+- Spire in the Crystal Field / The Spire Effect / Spire / absolute reference point (interpretive alias) / temporal distortion / motion aftereffect / waterfall illusion / horizon stretching / memory overlap / delayed sunset
+- WAS Traverse Team / Western Ariel Science / Ariel / Byrd Camp / WAIS Divide / H2O6 cores / traverse module / break-away pins / fuel bladder
+- World Works Corp / The Corp / Noctsid Contractors Inc / Thanksgiving / grandfather / great uncle / family debt / contractor killers
+- Seven Witnesses as one being or apocryphal crew (creator-proposed mythic hypotheses; not original manuscript facts)
 
 ## Archival rules
 
