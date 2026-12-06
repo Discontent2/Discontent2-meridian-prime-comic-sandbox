@@ -14,7 +14,13 @@
 
 Chapters 06–26: not yet supplied. Do not invent or reconstruct missing manuscript text.
 
+## The Book of Tenet — companion archive
+
+[The Book of Tenet: Possible Interpretations Companion Archive](the-book-of-tenet-possible-interpretations.md) (MP-TENET-INTERPRETATIONS) collects the mythology, chapter analysis, competing hypotheses and prediction ledger through chapters 01–05. The creator's working title is The Book of Tenet. The companion is speculative development apocrypha, separate from the verbatim historical manuscript; extend it as new tranches arrive.
+
 ## Search index
+
+- The Book of Tenet / Book of Tenet / possible interpretations companion archive / MP-TENET-INTERPRETATIONS / Seven Who Were One / Seven Who Became One / Seven Iterations / Apocryphal Traverse / Seven Buried Ages / Chronophage / Eternal Pillar / Longest Dusk / Chronological Aftereffect / Seven Drownings of Aquapolis / Voyage of the Seventh Horizon / Belly of the World
 
 - Original Meridian Prime novel / original 26-chapter book / first Meridian Prime manuscript / legacy novel / original manuscript / notes app
 - Time Boring Machine / TBM / time-boring machinery (creator-reported subject of the original novel; not yet present in Chapters 01–05)
