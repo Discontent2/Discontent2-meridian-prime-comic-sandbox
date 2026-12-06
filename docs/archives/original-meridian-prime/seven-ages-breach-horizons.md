@@ -1,7 +1,7 @@
 ---
 review_id: MP-EPIC-II-AGES-001
 title: "The Seven Ages: Breach Horizons"
-version: "0.7"
+version: "0.8"
 status: "Provisional Proposal II historical framework / creator review required / non-canon"
 development_track: "Epic Development Proposal II"
 related: [tyrm-temporal-ecology-concept-review.md, genesis-core-biography.md]
@@ -10,7 +10,7 @@ tags: [unremembered-world, seven-ages, buried-ages, breach-horizons, core-discov
 
 # The Seven Ages: Breach Horizons
 
-**Status:** Development proposal, not an approved chronology. Companion to MP-TYRM-001 v1.8 and MP-GENESIS-001 v1.4. The First Age is approved as pre-Meridian prehistory; the other six age assignments remain provisional.
+**Status:** Development proposal, not an approved chronology. Companion to MP-TYRM-001 v1.9 and MP-GENESIS-001 v1.4. The First Age is approved as pre-Meridian prehistory; the other six age assignments remain provisional.
 
 ## Creator direction
 
@@ -44,6 +44,20 @@ The creator confirmed both mechanisms in response to the question of whether bre
 - **Secondary effects:** Consequences arising from exchange between connected environments, potentially continuing long after the passage closes. The creator specifically identifies these as subtler and longer-lasting. Proposed exchanges include organisms and chronospermia, compatible pathological material, minerals, water or atmosphere, populations, knowledge, and technology. Transfer is possible, not guaranteed; biological compatibility, route viability and subsequent historical circumstances matter. Do not establish universal prion susceptibility or equate biological pathology with Causal Saturation.
 
 The Tyrm initiates the opportunity or disturbance; the subsequent decisions of inhabitants and ecological dynamics can amplify, mitigate or redirect the aftermath. Neither awareness of the breach nor a permanent Tyrm population is required. All seven defining events remain directly tied to Tyrm breaches. Real memory passages and neurological dream tunnels remain distinct; dream hallucinations do not constitute physical exchange with another world.
+
+### Exchange bottleneck and practical travel
+
+**CREATOR DIRECTION (verbatim):**
+
+> Matter and organisms can cross freely but the  travel time naturally prohibits most crossings I could take months in a TBM to negotiate a tunnel and a quantum memory vault to interpret branch destinations so free travel would probably result in death or one way travel, collapse is almost always guaranteed within weeks. One cannot feasibly travel through a Tyrm only through the tunnels proceeding it current location.
+
+Physical passages permit matter and organisms to move in either direction; this is physical permeability, not practical free transit. Most unaided crossings are prevented by travel duration, navigation, survival requirements and collapse. A TBM journey through a tunnel may take months, with a Quantum Memory Vault needed to interpret branch destinations. Ordinary unsupported exploration would probably result in death or one-way travel. Natural collapse is almost always expected within weeks, not a universal exact deadline. No particular time reference for the weeks or months has yet been fixed.
+
+A living Tyrm's body is not a feasible passage. Traversal is limited to the tunnels associated with its current location, interpreted provisionally as the already excavated passages leading up to/behind the animal; the creator's exact wording above is retained pending confirmation of orientation. The animal is not itself a vehicle, a portal one can pass through, or a controllable guide.
+
+**Critical open engineering constraint:** A months-long journey ordinarily exceeds the natural weeks-long passage life. The established additive TBM reinforcement is a plausible way to prolong local passage viability, but whether and how it can sustain a complete route, preserve the entrance behind the crew or permit safe return remains unresolved. Do not silently assume different clocks, guaranteed stabilization, progressive renewal or an immortal tunnel. Rare longer-lived routes remain possible. The Vault interprets branch destinations; it does not guarantee reachability or physically maintain a passage. No new traversal mechanism has been approved here.
+
+Historical implications (proposed): a breach is not an instantaneous portal or a reliable road for trade. Local transfer near an opening, material transported by the Tyrm's Living Ark, short routes, exceptional persistent routes, and prepared TBM expeditions may have very different historical effects. Do not assume an organism or fluid necessarily traverses an entire long tunnel merely because the opening permits passage. Long-distance migration, sustained trade or cultural contact require a credible route, travel time and means of surviving collapse. A successful one-way crossing may have lasting ecological effects despite permanent loss of access. These are constraints on the seven age assignments, not approval of any specific migration or network.
 
 ### Working effect archetypes (not approved age assignments)
 
