@@ -16,19 +16,20 @@
 | MP-ORIGINAL-005 | 10–11 | Idle Hands; Calibration | [Manuscript 05 — Chapters 10–11](manuscript-05-chapters-10-11.md) | Received 2026-12-06 |
 | MP-ORIGINAL-006 | 12–13 | The Reference Frame; Home | [Manuscript 06 — Chapters 12–13](manuscript-06-chapters-12-13.md) | Received 2026-12-06 |
 | MP-ORIGINAL-007 | 14–15 | The Palindrome; Retrograde | [Manuscript 07 — Chapters 14–15](manuscript-07-chapters-14-15.md) | Received 2026-12-06 |
+| MP-ORIGINAL-008 | 16–17 | The Family Moto; Ghost in the Machine | [Manuscript 08 — Chapters 16–17](manuscript-08-chapters-16-17.md) | Received 2026-12-06 |
 
-Chapters 16–26: not yet supplied. Do not invent or reconstruct missing manuscript text.
+Chapters 18–26: not yet supplied. Do not invent or reconstruct missing manuscript text.
 
 ## The Book of Tenet — companion archive
 
-[The Book of Tenet: Possible Interpretations Companion Archive](the-book-of-tenet-possible-interpretations.md) (MP-TENET-INTERPRETATIONS) collects the mythology, chapter analysis, competing hypotheses and prediction ledger through chapters 01–15. The creator's working title is The Book of Tenet. The companion is speculative development apocrypha, separate from the verbatim historical manuscript; extend it as new tranches arrive.
+[The Book of Tenet: Possible Interpretations Companion Archive](the-book-of-tenet-possible-interpretations.md) (MP-TENET-INTERPRETATIONS) collects the mythology, chapter analysis, competing hypotheses and prediction ledger through chapters 01–17. The creator's working title is The Book of Tenet. The companion is speculative development apocrypha, separate from the verbatim historical manuscript; extend it as new tranches arrive.
 
 ## Search index
 
 - The Book of Tenet / Book of Tenet / possible interpretations companion archive / MP-TENET-INTERPRETATIONS / Seven Who Were One / Seven Who Became One / Seven Iterations / Apocryphal Traverse / Seven Buried Ages / Chronophage / Eternal Pillar / Longest Dusk / Chronological Aftereffect / Seven Drownings of Aquapolis / Voyage of the Seventh Horizon / Belly of the World
 
 - Original Meridian Prime novel / original 26-chapter book / first Meridian Prime manuscript / legacy novel / original manuscript / notes app
-- Time Boring Machine / TBM / time-boring machinery (creator-reported subject of the original novel; not yet present in Chapters 01–15)
+- Time Boring Machine / TBM / time-boring machinery (first explicitly introduced in Chapter 16; first described operation Chapter 17)
 - Tenet Noctsid / Noctsid’s Meridian / The Tenet / The Weight of a Crooked Line / The Distance
 - Khepri-9 / Oort Cloud / ice moons / helium-3 / asteroid belt / iridium / intercontinental superhighway
 - Survey satellites / missing survey fleet / 43-second satellite window / 0.7-degree orbital deviation / two-degree traverse error / wire sight ring / optical level / grade rod / geometric integrity / crooked line
@@ -48,6 +49,8 @@ Chapters 16–26: not yet supplied. Do not invent or reconstruct missing manuscr
 - The Reference Frame / Home / 184 meters / Great Stillness / Threshold Without a Door / Refusal of Perfection / Paradise Without Purpose / Imperfect Meridian / Scars of Testimony / Thousand Homes / Riderless Steed / naturally occurring time crystals / Stones of Unfinished Time / Three Offers / Fourth Answer / homecoming (hypotheses labeled in companion)
 
 - The Palindrome / Retrograde / closed paths / backstep / seven-minute future timestamp / RETURN — SUCCESSFUL / YOU’VE ALREADY STAYED / apparent duplicate Tenet / out-of-phase hands / welding visor / Veil of the Witness / time wars / deep-field satellite trackers / relay stations / grandfather paradox / Eternal Ancestor / Palindromic Line / messages to son / Letters Before the Birth (hypotheses labeled in companion)
+
+- The Family Moto / Ghost in the Machine / repeatable geometry / built until they held / Time Boring Machine / TBM / segmented body / smooth tapered extrusion nozzle / crucible / partially melted crystalline regolith / light cone / INJECTION VECTOR — READY / temporal injection / sector-wide stabilization / validation into existence / Worm That Wrote the World / Great Narrowing / First Meridian / seven independent anchors (hypotheses labeled in companion)
 
 ## Archival rules
 
