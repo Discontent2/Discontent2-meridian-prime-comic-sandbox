@@ -2,7 +2,7 @@
 archive_id: MP-TENET-INTERPRETATIONS
 title: "The Book of Tenet — Possible Interpretations Companion Archive"
 status: "Living development apocrypha / speculative / non-canon"
-source_coverage: "Original manuscript chapters 01–05 of expected 26"
+source_coverage: "Original manuscript chapters 01–07 of expected 26"
 created: 2026-12-06
 updated: 2026-12-06
 tags: [the-book-of-tenet, original-meridian-prime, meridian-apocrypha, mythic-cosmology, ancient-epics, seven-witnesses, apocryphal-traverse, spire, time-boring-machine, TBM, chronophage, deep-time-cataclysms, aquapolis, world-maw, chrono-loom, chronological-aftereffect, wayfinder, legacy-lore]
@@ -22,6 +22,7 @@ tags: [the-book-of-tenet, original-meridian-prime, meridian-apocrypha, mythic-co
 - [Original manuscript archive and chapter register](README.md)
 - [MP-ORIGINAL-001 — Chapters 01–03](manuscript-01-chapters-01-03.md)
 - [MP-ORIGINAL-002 — Chapters 04–05](manuscript-02-chapters-04-05.md)
+- [MP-ORIGINAL-003 — Chapters 06–07](manuscript-03-chapters-06-07.md)
 
 Evidence labels used throughout:
 - **SOURCE:** Explicitly present in the recovered original manuscript. This establishes what the text says, not whether its narrator is correct or whether the event is modern canon.
@@ -31,7 +32,7 @@ Evidence labels used throughout:
 - **HYPOTHESIS:** A speculative myth, mechanism, identity or historical reconstruction.
 - **PREDICTION:** An expectation to test against unrecovered chapters.
 
-**Coverage:** 5 of 26 chapters recovered. The TBM is creator-reported as central to the original book, but has not yet appeared explicitly in the recovered text. Its design, operation, crew, consequences and relationship to the Spire remain unverified. No prediction is missing manuscript text.
+**Coverage:** 7 of 26 chapters recovered. The TBM is creator-reported as central to the original book, but has not yet appeared explicitly in the recovered text. Its design, operation, crew, consequences and relationship to the Spire remain unverified. No prediction is missing manuscript text.
 
 ## 1. Creative excavation framework
 
@@ -287,3 +288,70 @@ For each incoming tranche:
 6. Defer decisions about chronology, the actual Witness identities, protected mysteries, canon promotion and the final three epics until the manuscript is recovered or the creator directs otherwise.
 
 **Current editorial conclusion:** The Book of Tenet may become an ancient source testament about alignment, memory, industrial craft, catastrophe and return. Its interpretation is open. The original novel remains intact.
+
+## 13. Tranche 03 — Chapters 6–7: The Divided Reference
+
+### 13.1 Chapter 6 — The Road to Recovery
+
+**SOURCE:** The grader's digital clock and Tenet's analog wristwatch disagree by three minutes. Tenet synchronizes the grader clock to his watch. A second rotating red light appears at the horizon, briefly disappears, and is not yet identified. The leeward crystalline regolith looks nearly equilibrated despite insufficient apparent time or wind; Tenet estimates at least three days of strong consistent wind would ordinarily be required. He reaches the module, omits dismount checks and injures his ankle when a crust collapses into a void. Laser depth is 2.5 meters; ground-penetrating radar had not detected it. The walls show a suspicious curve, but intentional construction is not established. During a beacon sweep he experiences the same scene from another angle. He thinks of loops and boundaries; sunset remains delayed.
+
+> Like he was no longer seeing from a single point.  
+> Like perspective had… options.
+
+**INTERPRETATION:** The second perspective is the strongest new clue for the Witness question. Distortion may concern the observer's frame, not merely the speed of time. Tenet's fall and subsequent repair work keep personal responsibility and ordinary physics in play. The ankle injury is a possible identity marker across later encounters, not a magical mark.
+
+### 13.2 Chapter 7 — Frame of Reference
+
+**SOURCE:** Tenet greases and reseats three hitch pins, transfers fuel and restores the equipment connection. Repeated distance readings disagree: laser 102 m, pacing 94 m, visual estimate approximately 110 m. Each method seems internally consistent to him. A dropped crystal seems to hit the 2.5 m void too quickly; the returning sound seems delayed by an unexpected interval. Timing is informal, and no independent gravity or acoustic data are established. Tenet considers fata morgana. A case of physical photographs appears where he does not expect it: wife, younger son, father beside older-looking machinery. He does not remember packing the case. He considers whether the second beacon belongs to his father prospecting nearby. The rebuilt family company is called Tenet Contractors Inc. in this chapter and was rebuilt by his uncle twenty years earlier. World Works detects route deviation and notes a timestamp discrepancy; the two local clocks again disagree by three minutes after earlier synchronization. Which is ahead is unspecified. Tenet reports local time verified and leaves in a UTV toward the second light.
+
+> You don’t wait for perfect.  
+> You pick consistent.
+
+**INTERPRETATION:** Chapter 1's straight-versus-crooked road concerned moral/geometric self-correction. Chapter 7 introduces a more difficult issue: multiple readings may be coherent within themselves yet disagree. Consistency is not proof of correctness. Tenet once again says the clocks are verified without resolving the discrepancy; this echoes his earlier temptation to conceal variance, even if motivated by survival and mistrust of World Works. Fata morgana may explain optical duplication, but is not established as an explanation for all observations.
+
+### 13.3 Fifth Witness hypothesis — The Seven Frames / The Seven Testimonies
+
+**HYPOTHESIS:** The Seven Witnesses could be seven perspectives of one event, rather than seven bodies. One observer may experience the event from seven frames; a crew may each retain a distinct but internally coherent version; or seven historical traditions may preserve different aspects. None need deliberately lie. Apparent contradictions may carry information rather than indicate a false witness. This is distinct from the Seven Iterations (repeated expeditions) and Seven Who Became One (merged identities), although compatible variants are possible.
+
+Possible symbolic readings, not revised canonical domains: Aioniary measures elapsed time; Meridiary tracks the path; Chronal preserves the record; Solivaran observes the light/signal; Pelagoust measures depth; Umbrielor preserves the unseen or missing interval; Hermar witnesses return. The original calendar order remains intact. The count seven is not derived from the three measurement methods in Chapter 7, and no witness identity is confirmed.
+
+**Proposed cross-cultural interpretations:** Humans preserve route testimony and competing surveys; Aeonolacertians preserve pressure, physical contact and material records; Antisapiens preserve signal and memory testimony. A later sacred text might require multiple independent witnesses before declaring a historical event settled. This can deepen the Quantum Meridian Script's existing translation/contradiction themes without rewriting its confirmed communication function.
+
+### 13.4 Mythic transformations and archaeological hypotheses
+
+| Source motif | Proposed mythic name / reading |
+|---|---|
+| Two clocks repeatedly separated by three minutes | The Missing Three Minutes / The Two Times |
+| Two rotating red beacons | The Twin Lights / The Second Lantern |
+| Same scene from another angle | The Second Sight / The Divided Witness |
+| Equilibrated dust without apparent storm | The Wind That Had Not Blown |
+| Hidden 2.5 m void and curve | The Unmeasured Hollow / the Buried Curve |
+| Three different consistent distance methods | The Three Measures |
+| Unexpected family photographs | The Relics of the Other Home |
+| Three repaired hitch pins | The Three Bonds restored |
+| Fata morgana | The False Horizon |
+| Route deviation report | The Forbidden Deviation |
+
+**HYPOTHESIS:** The void may be natural crystalline bridging, concealed infrastructure, or a trace of a displaced event. The curve could someday be interpreted as a burrower's passage, but no TBM evidence is present. A settled drift may be sediment from a different history or simply a misunderstood local material process. The Twin Lights might be a mirage, another crew, the father, the same module from another position or time, or an alternate version of the expedition. The photographs might be forgotten possessions, another person's property or physical objects displaced from another history. Do not treat any as proven.
+
+**Mythic development:** The human Wayfinder must choose between two lights that both promise home. The Aeonolacertian pilgrim encounters a cavity whose measured depth disagrees with the testimony of stone and sound. The Antisapien Aquapolis archivist preserves multiple incompatible records of a single event, refusing to erase one just to make the archive coherent. An imagined shared sacred motif: three civilizations give different honest testimony of a single catastrophe. The danger is forcing them into agreement by discarding information.
+
+### 13.5 Prediction ledger — checkpoint after Chapter 7
+
+Preserve the earlier Chapter 5 checkpoint in section 10.
+
+| ID | Status after Chapter 7 |
+|---|---|
+| P01 | Supported: Spire remains the anomaly associated with corrected sightline. |
+| P02 | Partial: World Works detects variance despite unreliable local communication; mechanism and fleet fate unknown. |
+| P03 | Open: no TBM or recruitment yet. |
+| P04 | Strong thematic support: recurrent clock discrepancy and incompatible frames; no established temporal mechanism. |
+| P05 | Emotional support: photographs and suspected father make family central to anomaly; actual temporal displacement remains open. |
+
+Chapter 6–8 predictions from prior checkpoint: module recovery and shelter access confirmed; controlled comparative measurements and clock check confirmed; fuel recovery confirmed, quantified burn rate not yet established; engine-hour meter and refrigeration cycle tests not present. The suspected cause is not resolved.
+
+**New predictions for Chapter 8 onward:** Tenet may find a second module, equipment or a person connected to the beacon. Look for whether the second object's wear, serial numbers, clock, photographs, or maintenance state match his own; whether his ankle injury or greased pins distinguish versions; whether three minutes persist or shift; whether records establish a real second observer; whether the hollow and the Spire share a geometric relationship. The father is Tenet's own hypothesis, not an established encounter. Preserve the possibility that the second beacon is mundane.
+
+### 13.6 Continuity watch
+
+Original Chapter 4 says Noctsid Contractors Inc.; Chapter 7 says Tenet Contractors Inc., rebuilt by an uncle twenty years earlier after the earlier corporate nonpayment thirty years earlier. Could be a successor, alternate naming, manuscript inconsistency or deliberate history clue. Record both exactly; no correction. Do not assume the founder great uncle and rebuilding uncle are the same individual. The missing photos and repeat timestamp discrepancy remain open. The modern Catastrophic Interaction remains distinct from the hypothetical Buried Ages. The TBM still has not appeared in chapters 1–7.
