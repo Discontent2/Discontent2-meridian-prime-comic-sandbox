@@ -2,7 +2,7 @@
 archive_id: MP-TENET-INTERPRETATIONS
 title: "The Book of Tenet — Possible Interpretations Companion Archive"
 status: "Living development apocrypha / speculative / non-canon"
-source_coverage: "Original manuscript chapters 01–13 of expected 26"
+source_coverage: "Original manuscript chapters 01–15 of expected 26"
 created: 2026-12-06
 updated: 2026-12-06
 tags: [the-book-of-tenet, original-meridian-prime, meridian-apocrypha, mythic-cosmology, ancient-epics, seven-witnesses, apocryphal-traverse, spire, time-boring-machine, TBM, chronophage, deep-time-cataclysms, aquapolis, world-maw, chrono-loom, chronological-aftereffect, wayfinder, legacy-lore]
@@ -26,6 +26,7 @@ tags: [the-book-of-tenet, original-meridian-prime, meridian-apocrypha, mythic-co
 - [MP-ORIGINAL-004 — Chapters 08–09](manuscript-04-chapters-08-09.md)
 - [MP-ORIGINAL-005 — Chapters 10–11](manuscript-05-chapters-10-11.md)
 - [MP-ORIGINAL-006 — Chapters 12–13](manuscript-06-chapters-12-13.md)
+- [MP-ORIGINAL-007 — Chapters 14–15](manuscript-07-chapters-14-15.md)
 
 Evidence labels used throughout:
 - **SOURCE:** Explicitly present in the recovered original manuscript. This establishes what the text says, not whether its narrator is correct or whether the event is modern canon.
@@ -35,7 +36,7 @@ Evidence labels used throughout:
 - **HYPOTHESIS:** A speculative myth, mechanism, identity or historical reconstruction.
 - **PREDICTION:** An expectation to test against unrecovered chapters.
 
-**Coverage:** 13 of 26 chapters recovered. The TBM is creator-reported as central to the original book, but has not yet appeared explicitly in the recovered text. Its design, operation, crew, consequences and relationship to the Spire remain unverified. No prediction is missing manuscript text.
+**Coverage:** 15 of 26 chapters recovered. The TBM is creator-reported as central to the original book, but has not yet appeared explicitly in the recovered text. Its design, operation, crew, consequences and relationship to the Spire remain unverified. No prediction is missing manuscript text.
 
 ## 1. Creative excavation framework
 
@@ -632,3 +633,117 @@ Chapter 12 prediction of reaching the Spire and discovering its physical appeara
 ### 16.11 Editorial midpoint checkpoint
 
 13 of 26 chapters recovered. The first half can be interpreted as a descent into impossible perfection and a deliberate return toward imperfect human obligations. The current mythic reading favors refusal as an ethical choice but does not establish that the Spire is paradise, malicious, benevolent or a prison. Do not assume the second half follows any particular interpretation. Maintain all prior source and hypothesis distinctions, protect current canon and keep the original manuscript intact.
+
+## 17. Tranche 07 — Chapters 14–15: The Eternal Ancestor and the Palindrome
+
+### 17.1 Chapter 14 — The Palindrome
+
+**SOURCE:** Tenet arrives at a module with a single beacon, following his imperfect flagged line. His ankle remains purple and swollen but painless. Inside, the log reads UTV Recon — In Progress, timestamp now. The external camera shows a rider he identifies as himself on his e-bike, approaching, dismounting, pausing at the closed door, then riding away. Tenet inside does not intervene. The completed recon entry is seven minutes ahead. The log label says UTV although the vehicle described is the e-bike; preserve the mismatch as possibly routine labeling, manuscript inconsistency or clue. Tenet concludes the Spire creates resolved closed paths that could be followed backward. He accesses future-dated entries and considers this knowledge leverage. A new entry reads RETURN — SUCCESSFUL, timestamp unreadable. He has not authenticated the correct home, sent a message in this chapter or completed that promised return.
+
+**INTERPRETATION:** A departure and a return may be two viewpoints of the same event. The title suggests a sequence readable from either end, not necessarily perfect reversal of every event. The repeated seven-minute future timestamp strengthens the earlier motif but supplies no evidence for a sevenfold pantheon. The camera and logs provide more tangible narrative evidence than earlier impressions, yet their independence is uncertain. Tenet's inference that the paths are resolved is not independently proven.
+
+### 17.2 Chapter 15 — Retrograde
+
+**SOURCE:** Tenet deliberately plants an interior flag inscribed YOU’VE ALREADY STAYED. He rides the imperfect route and attempts a backstep, experiencing split intention and overlapping actions. He encounters an apparent version of himself near the module. Their hands fail to touch and are described as out of phase. He experiences an apparently unfamiliar memory of turning away and riding into the storm. He sees numerous overlapping thermal traces of possible, past and future movements; the experience overwhelms his vision. He uses a welding visor over his helmet as an emergency filter, calls it a permanent field fix, and returns inside to find the inscribed flag. He recalls his father's account of a secret War, time wars, first deep-field satellite trackers and relay stations coping with anomalous drift. He experiences apparently unlearned knowledge that his grandfather succeeded but not entirely cleanly. He wonders whether he is his own grandfather. He identifies a mission to build the line that holds when seen from every direction. He records messages for his son at different ages, says “Or… me,” and sends them without controlling arrival times. Receipt, lineage identity, literal immortality, exact temporal mechanisms and completion of his homeward journey remain unconfirmed.
+
+> YOU’VE ALREADY STAYED
+
+> “…I’m my own grandfather?”
+
+> Because now—  
+> Time wasn’t a barrier.  
+> It was a medium.
+
+**INTERPRETATION:** The observer now deliberately intervenes. The flag is a physical attempt to communicate across a potentially recursive event. The return to the imperfect line is both experimental procedure and an act of identity preservation. The welding visor creates a useful reversal of his earlier expanded sight: more information is not necessarily greater understanding; limitation permits action. Do not infer that a real welding visor filters hypothetical future sight. This is fictional narrative logic. Tenet's grandfather hypothesis is explicitly his own question, not a confirmed genealogical fact.
+
+### 17.3 The Eternal Ancestor / The Bloodline Without a Beginning
+
+**HYPOTHESIS:** Tenet's family might form a closed causal inheritance, a lineage of distinct people exchanging information across eras, an identity distributed across different historical frames, or an ordinary family whose knowledge is misattributed during anomalous experiences. A literal genealogical loop is only one option. Do not conflate receiving an ancestor's memories with biologically fathering oneself or prove a specific family tree.
+
+Possible sacred image: a craftsman gives his descendant an instrument and instruction, the descendant carries them through a lifetime, and the elder returns to give the same knowledge to the younger. The provenance of the object and the origin of its design can be separate questions. A tool, saying or mission can have an apparent bootstrap origin even if its users are different people.
+
+The grandfather's Chapter 4 teaching and father's Chapter 8 advice could be knowledge Tenet later contributes to his own lineage. His sister's Chapter 9 warning may have an ordinary origin, be a response to a message sent in another frame, or be an echo of a recursive family communication network. The Chapter 15 outgoing recordings make a potential causal link newly plausible, but no specific message to the sister is shown and no delivery is verified. The mother's music remains unresolved.
+
+### 17.4 Seven Witnesses — revisit the six existing hypotheses
+
+No seventh hypothesis forced. The Eternal Ancestor is a development of the Seven Who Were One and Seven Iterations, not proof that Tenet is a Witness.
+
+| Existing hypothesis | New relevance |
+|---|---|
+| Seven Who Were One | Strongest direct thematic support yet: Tenet considers recursive ancestral identity and encounters a perceived double. |
+| Apocryphal Traverse | Still viable; secret time-war satellite and relay infrastructure could imply a network or crew. No crew roster appears. |
+| Seven Who Became One | Shared or overlapping memory is newly explicit; no merger of seven people confirmed. |
+| Seven Iterations | Apparent self-encounter and resolved-path theory support the motif of repeated or alternate versions. |
+| Seven Frames | Different observers or versions may remember the same event from distinct sides; the door scene offers a possible paired testimony. |
+| Seven Reports | Logs and recordings may survive outside their apparent sequence, with the unreadable return timestamp as a possible lost record motif. |
+
+**Possible synthesis:** The Witnesses could be different historical manifestations of one recursive traveler, or distinct custodians of a single lineage of instructions. Names might record roles or epochs rather than bodies. Preserve ancient Aeonos/Àæonos origin constraints, calendar order and modern canon's uncertainty. The number seven is still not established as a count of Tenets, family members, loops or crew. No named Witness assignment.
+
+### 17.5 The Palindromic Line / The Doctrine of the Closed Path
+
+**HYPOTHESIS:** A true line might be one whose account survives examination from both directions. Later religions could disagree about whether resolved histories can be traversed, altered, or only fulfilled. Models: self-consistent causal loops; neighboring branches with overlapping memories; observer-dependent records and frames; guided or simulated perception; mixed effects. The chapter describes both closed paths and branching possibilities; do not prematurely resolve that tension. Tenet's voluntary backstep is an experiment in the story, not independent scientific validation.
+
+The original correction-cycle theory may gain a **Palindrome Cataclysm** variant: a civilization's attempt to avert an ancient disaster becomes part of the causal history that produced it. Alternatively, incompatible accounts could originate from different branches rather than one repeated catastrophe. Not the modern A-30 Catastrophic Interaction unless creator later revises canon.
+
+Possible sacred teaching (new, not manuscript): A line is not true merely because it is straight; it must also hold when approached from the other end.
+
+### 17.6 Time wars and the First Watchers
+
+**SOURCE:** The father's account explicitly mentions time wars, early deep-field satellite trackers and relay stations dealing with anomalous drift. The account's date, participants, opposing sides, outcome, location and connection to the Spire, missing fleet, World Works, grandfather, or TBM are unknown. Tenet interprets it as instruction or memory.
+
+**HYPOTHESIS:** The earlier False Stars / Fallen Surveyors myth could gain a competing origin as remnants of a temporal surveillance and communications network. Watchers might be technicians preserving chronological references rather than celestial beings. The war could concern conflicting ownership of historical records, interventions, infrastructure or access to continuity. The old Enochian-inspired idea of watchers who cross a forbidden boundary may fit as a religious distortion. These are fictional possibilities, not confirmed war history.
+
+The Chronophage might be a later industrial development arising from the effort to traverse, stabilize or weaponize closed paths. The TBM has not explicitly appeared by Chapter 15; no device design, operator, cause of cataclysms or relation to these wars is established.
+
+### 17.7 The Veiled Witness
+
+**HYPOTHESIS:** Tenet's welding visor becomes **The Veil of the Witness**, an industrial object transformed into a sacred mask. The divine or dangerous gift of sight is incomplete without the ability to limit it. A later culture might portray a dark-visored figure who sees too much, rather than a blind prophet who sees nothing. Symbolic resemblance to Umbrielor's secrecy or absence is optional, not identity evidence.
+
+**Interpretive contrast:** The Wounded Eye of Chapter 11 makes expanded perception seductive; Chapter 15 reveals that unrestricted perception overwhelms the observer. The tool that restores practical agency is mundane protective equipment. This fits the original operator ethos: field fix rather than miraculous mastery.
+
+### 17.8 The three ancient epic episodes
+
+**Human — The Father Who Was His Own Son:** The Wayfinder sends advice to a child before he knows whether the child is himself. In later versions, the family inherits a route whose first surveyor cannot be identified. A pilgrimage follows the scarred road and encounters its own returning traveler. The episode can become a myth of responsibility across generations without requiring literal self-ancestry.
+
+**Aeonolacertian — The Ancestor in the Stone:** A pilgrim finds tool marks in an ancient chamber that resemble marks they have yet to make. The stone preserves the testimony of future craft. The ancestor may be understood as a living chain of apprenticeship, a repeated identity, or pressure-memory echo. No new Stone Heart mechanism or ancient TBM origin is confirmed.
+
+**Antisapien — The Letters Before the Birth:** An archive receives messages of guidance addressed to people at different ages before the senders or recipients can be securely identified. Aquapolis custodians disagree whether a message is an inheritance, an instruction, or a future person's plea. Preserving its original provenance protects the possibility of choice. The seven drownings may be remembered from both sides of a catastrophe, or from distinct histories.
+
+### 17.9 Mythic transformation register
+
+| Source motif | Proposed interpretation |
+|---|---|
+| Single beacon on return | The One Returning Light |
+| Recon marked active despite apparent return | The Unfinished Return |
+| Self observed through camera | The Other Wayfinder |
+| Other self pauses at closed door | The Door of Two Travelers |
+| Seven-minute future completion | The Seven Minutes Yet to Come (recurrence) |
+| Unreadable RETURN — SUCCESSFUL timestamp | The Return Without a Date |
+| Physical inscribed flag | The Flag of the First Self / The Inscription of Staying |
+| Deliberate backstep | The Retrograde Crossing |
+| Out-of-phase hands | The Touch That Never Met |
+| Unfamiliar memory | The Inherited Memory / The Other Self's Testimony |
+| Thermal branches of movement | The Burning Roads |
+| Welding visor | The Veil of the Witness |
+| Father's account of time wars | The War Before the Histories / First Time Wars |
+| Grandfather identity question | The Eternal Ancestor / Bloodline Without a Beginning |
+| Messages for son at different ages | The Letters Before the Birth / The Testament Across Ages |
+| Line holding in every direction | The Palindromic Line |
+
+### 17.10 Prediction checkpoint after Chapter 15
+
+Prior checkpoints preserved. Tenet reaches an apparent module, but correct continuity remains unverified. A camera-observed apparent duplicate and later apparent direct encounter strengthen prior duplicate-object/observer predictions. The intentional backstep is a new experimental action; it is not a demonstrated refusal of a specific future instruction. The family communications thread advances from incoming unexplained message to deliberate outgoing messages. No delivery evidence, authenticated family identity, exact elapsed external time or TBM encounter. The three offers remain unresolved, although Tenet now thinks of his knowledge as leverage.
+
+| ID | Status after Chapter 15 |
+|---|---|
+| P01 | Supported: Spire experiences and closed-path hypothesis are central. |
+| P02 | Developing: first deep-field satellite trackers, relays and time-war account now explicit; missing survey fleet's fate still unknown. |
+| P03 | Developing: time crystals, trade leverage and temporal navigation may precede industrial application; TBM still absent explicitly. |
+| P04 | Strong narrative support: apparent self-encounter, resolved paths, backstep, branching traces, recurring future records; mechanism unresolved. |
+| P05 | Strong emotional and narrative support: recursive family identity hypothesis and outgoing messages; correct homecoming and receipt remain unconfirmed. |
+
+**New predictions for Chapter 16 onward:** Look for a response to the recordings or evidence of their delivery at unexpected times; identify whether the grandfather's story has independent documentation and whether the time wars precede Tenet's experience in the ordinary chronology; examine whether he seeks a stable technical way to navigate the paths, chooses between the Corp's offer and the family company, or begins the TBM project; track whether the visor remains a permanent practical feature; test whether RETURN — SUCCESSFUL refers to a completed homecoming, a module return, or a different event. A successful loop need not mean he reached the correct home. No missing chapters are reconstructed.
+
+### 17.11 Editorial checkpoint
+
+The original manuscript now explicitly raises self-ancestry, time wars and deliberate retrograde navigation. The mythic implications are powerful but identity and causality remain unresolved. A particularly useful new distinction is between ancestry of people and ancestry of information: the same instruction can pass through generations without having a recoverable first author. The emerging epic concerns how to preserve a true line across time, not merely how to travel through it. All interpretations remain sandbox apocrypha; no change to main canon.
