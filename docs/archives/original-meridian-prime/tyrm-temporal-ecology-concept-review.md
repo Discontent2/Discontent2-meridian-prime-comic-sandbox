@@ -1,20 +1,20 @@
 ---
 review_id: MP-TYRM-001
 title: "The Tyrm — Living Ark and Temporal Ecology"
-version: "1.7"
+version: "1.8"
 creator_review: "Eight foundational categories and nine additional developments approved for Proposal II on 2026-12-06"
 date: 2026-12-06
 status: "Creator-approved Proposal II development / sandbox / not promoted to canon"
 development_track: "Epic Development Proposal II"
 source_archive: README.md
 comparison_proposal: epic-development-proposal-01.md
-tags: [chronal-spyhopping, long-dream, memory-passage, reverie-tunnel, fever-tunnel, nightmare-tunnel, rear-operator, alpha-core, beta-core, chronolith, chronovore, stasis-inclusions, mnemoproteins, crooked-dream, afflicted-core, tyrm, trym, time-wyrm, time-worm, causal-worm, tyrmfall, living-ark, siphonophore, colonial-superorganism, aeonotaxites, chronotroph, threefold-quickening, core, genesis-core, grounded-tyrm, causal-decoupling, spire, mineralized-tyrm, spire-defense, temporal-confusion, withdrawal, chronospermia, chrono-loom, breach, severance, anti-life, causal-saturation, quantum-memory-vault, time-boring-machine, proposal-ii, epic-development, candidate-canon-review]
+tags: [temporal-extinction, mythic-rarity, temporal-mortality, chronal-spyhopping, long-dream, memory-passage, reverie-tunnel, fever-tunnel, nightmare-tunnel, rear-operator, alpha-core, beta-core, chronolith, chronovore, stasis-inclusions, mnemoproteins, crooked-dream, afflicted-core, tyrm, trym, time-wyrm, time-worm, causal-worm, tyrmfall, living-ark, siphonophore, colonial-superorganism, aeonotaxites, chronotroph, threefold-quickening, core, genesis-core, grounded-tyrm, causal-decoupling, spire, mineralized-tyrm, spire-defense, temporal-confusion, withdrawal, chronospermia, chrono-loom, breach, severance, anti-life, causal-saturation, quantum-memory-vault, time-boring-machine, proposal-ii, epic-development, candidate-canon-review]
 ---
 
 # The Tyrm
 ## Living Ark and Temporal Ecology
 
-**Review ID:** MP-TYRM-001 | **Version:** 1.7 | **Status:** Creator-approved for Proposal II development; not main canon.
+**Review ID:** MP-TYRM-001 | **Version:** 1.8 | **Status:** Creator-approved for Proposal II development; not main canon.
 
 **Core proposition:** A Tyrm is a wild, mineral-armored, siphonophore-like colonial animal and living ark. It feeds on time crystals and inadvertently creates passages between ages and branching histories. Its death carries the biological inheritance necessary for a new Core: a dead, subterranean mineralized Tyrm supporting an ecological succession after deep-time burial. A Spire is a rare, partially mineralized, immobilized Tyrm capable of defending itself through extreme temporal confusion; withdrawal is the offending organism’s only defense. Given deep time, appropriate resources and obligate symbiosis, a Causal Worm lineage can produce another viable Tyrm. Creation is an unintended consequence of its existence.
 
@@ -35,7 +35,8 @@ This document consolidates the Tyrm discussion in Epic Development Proposal II. 
 | Wild temporal burrower | CREATOR DIRECTION | Uncontrollable; follows crystal food rather than obeying riders or operators. |
 | Branching history | CREATOR DIRECTION | Physical intervention in an earlier world creates another accessible history, not an overwrite of the original. |
 | Living Ark | CREATOR DIRECTION | Carries reproductive material, microbes, symbionts, commensals and parasites. |
-| Natural mortality | CREATOR DIRECTION | Starvation predominant; other natural causes possible but rare. |
+| Natural mortality | CREATOR DIRECTION | Starvation predominant; temporal traversal substantially increases individual mortality risk. Other natural causes remain possible. |
+| Population persistence | CREATOR DIRECTION | Tyrms fluctuate between flourishing and apparent extinction across ages; true species extinction is impossible in the established fictional cosmology. Their return to a particular age is not guaranteed or predictable. |
 | Natural evolutionary origin | CREATOR DIRECTION | First Tyrm arose through natural evolution; panspermia possible, not required. |
 | Tyrmfall and Core | CREATOR DIRECTION | A Tyrm dying in a crystal-free age initiates symbiotic succession that ultimately produces a Core over deep time. |
 | Multiple Cores | CREATOR DIRECTION | Multiple Cores exist, including an unknown Genesis Core. |
@@ -181,6 +182,20 @@ The Core's potency half-life clock begins at the onset of postmortem mineralizat
 **CREATOR DIRECTION (verbatim):** “No core is ever truly depleted.” Potency diminishes from initial Core mineralization, but a Core never reaches complete depletion. The exact decay function, whether there is a positive residual floor or asymptotic decay, and the distinction between residual potency and usable yield remain OPEN. Sterility is not depletion. Avoid calling a Core exhausted, dead in the energetic sense, or entirely powerless merely because it is ancient. The original Tyrm remains biologically dead.
 
 **OPEN:** Threshold pressure, mineralization rate as a function of pressure, exact definition and measurement of potency, half-life duration, whether pressure changes the half-life itself as distinct from the onset and rate of mineralization, effects of changing pressure or exhumation, and the relation between potency and reproductive fertility. Do not impose numerical values, a decay law, a potency maximum or a guaranteed ordering of present-day potency. These are fictional ecological/geological rules, not established real-world geophysics.
+
+### Temporal mortality and apparent extinction
+
+**CREATOR DIRECTION (verbatim):**
+
+> I think with the ability to traverse time a Tyrms chance for death should be significantly Increased to keep there mythic rarity balanced. There could be ages where they flourished and ages where they are considered "extinct" or simply myths however true extinction is impossible they just haven't spyhopped yet.
+
+The power to traverse time carries significantly increased mortality risk. Individual Tyrms remain mortal; time travel is not personal immortality, and death cannot simply be undone by choosing an earlier history. Starvation remains the predominant cause of death unless separately revised. Previously established rare predators, disease and grounding remain valid. No fixed mortality probability, lifespan, population size or frequency of breaches is established.
+
+**Population law:** Some ages can sustain flourishing Tyrm populations, while others experience genuine local absence, loss of accessible populations, apparent extinction, or survival only in myth and fossil evidence. True extinction of the lineage across the temporal ecology is impossible by creator stipulation. This is not a proof derived from real evolutionary science or from temporal travel alone. Tyrms may simply not yet have spyhopped into a particular accessible history. Local extinction remains possible and meaningful. No promise is made that a particular individual returns, that every age receives a Tyrm, or that an isolated population can always be rescued. A subsequent arrival is a new migration or recolonization, not resurrection.
+
+**Proposed mortality pressures for review:** Hunger-driven exploration may lead to inaccessible, unsuitable or low-potency feeding grounds; failed memory references, interrupted passages, loss of return routes, temporal grounding and neurological pathology can exacerbate starvation. Competition for fertile, high-potency Cores may displace Tyrms into dangerous migrations. These are compatible explanatory suggestions, not additional approved mechanisms or new mandatory causes of death.
+
+**Historical implications:** The Seven Ages need not each contain living Tyrms. Some may remember them only through myths, Cores, Spires, fossils, Looms or inherited knowledge. An unexpected natural breach can mark their return to a previously Tyrm-free age. Fluctuating abundance strengthens mythic rarity without requiring every breach to be catastrophic. Exact population conditions and breach assignments of individual ages remain under review.
 
 ### Core feeding, dominance and the Chronolith
 
@@ -370,6 +385,12 @@ The creator explicitly approved all eight checklist categories for **Proposal II
 
 The creator's preceding explicit directions on native Meridian Prime Causal Worms and naturally occurring fictional crystals, Genesis impact-fracture reanimation, lamprey-like feeding, Long Dream, hunger/withdrawal behavior, and Alpha/Beta starvation ecology are incorporated. Unselected assistant proposals remain unapproved.
 
+### Additional population rule — 2026-12-06
+
+- [x] Increased individual mortality associated with temporal traversal.
+- [x] Ages of abundance and ages of apparent extinction or mythic absence; true lineage extinction impossible.
+- [ ] Exact mortality mechanisms, population dynamics and recolonization frequencies; age-specific distributions remain provisional.
+
 ### Remaining under review
 
 - [ ] Hollow Root, Crownbreaker and other unselected predator alternatives.
@@ -408,6 +429,8 @@ The creator's preceding explicit directions on native Meridian Prime Causal Worm
 - v1.6: Creator revised Genesis from a living impact-Spire to an already formed celestial Core surviving its origin planet's destruction and arriving through stellar and planetary capture. The impact left it partially exposed. See MP-GENESIS-001 v1.1. Biological survival and cultural nomenclature remain under review. No main-canon promotion.
 
 - v1.7: Recorded nine additional creator approvals, indigenous Causal Worms, stasis-fracture reanimation, lamprey-like feeding and migration, Long Dream, memory/dream passage distinction, Alpha potency and single Chronolith, Chronovore, Mnemoproteins, Crooked Dream and afflicted Cores. Unselected proposals and detailed mechanisms remain under review. No main-canon promotion.
+
+- v1.8: Creator established elevated mortality risk from temporal traversal, fluctuating abundance across ages and impossible true lineage extinction despite local absence. Exact demographic mechanisms remain under review. No main-canon promotion.
 
 **Final guiding principle:** The Tyrm is an animal, not a god, machine or obedient vessel. At every scale it depends upon cooperation, variation and competition. Its death can make another world traversable. A Core is a dead, mineralized subterranean Tyrm; a Spire is a rare immobilized, partially mineralized Tyrm that can still defend itself. Anti-life is the danger of denying a world the ability to change.
 
