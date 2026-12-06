@@ -1,7 +1,7 @@
 ---
 review_id: MP-EPIC-II-AGES-001
 title: "The Seven Ages: Breach Horizons"
-version: "0.9"
+version: "0.10"
 status: "Provisional Proposal II historical framework / creator review required / non-canon"
 development_track: "Epic Development Proposal II"
 related: [tyrm-temporal-ecology-concept-review.md, genesis-core-biography.md]
@@ -10,7 +10,7 @@ tags: [unremembered-world, seven-ages, buried-ages, breach-horizons, core-discov
 
 # The Seven Ages: Breach Horizons
 
-**Status:** Development proposal, not an approved chronology. Companion to MP-TYRM-001 v2.0 and MP-GENESIS-001 v1.5. The First Age is approved as pre-Meridian prehistory; the other six age assignments remain provisional.
+**Status:** Development proposal, not an approved chronology. Companion to MP-TYRM-001 v2.1 and MP-GENESIS-001 v1.6. The First Age is approved as pre-Meridian prehistory; the other six age assignments remain provisional.
 
 ## Creator direction
 
@@ -63,7 +63,15 @@ A living Tyrm's body is not a feasible passage. Traversal is limited to the tunn
 
 **TBM restriction:** The TBM is designed to remain in the tunnel; its physical presence naturally restricts free movement. This is a practical bottleneck rather than a repeal of bidirectional physical permeability. Exact clearance, passing arrangements and deliberate blockade methods remain open. Pressurization and self-contained recycled air are preferred for hostile breach environments, not universal mandatory equipment. Independent spacecraft capability is no longer a First Age prerequisite.
 
-**Superseding First Age rule:** The expedition to the First Age of The Unremembered World is dream travel, not a required physical interstellar crossing. The earlier space-traversable TBM requirement is withdrawn. The First Age's historical existence and direct Tyrm-breach association, and Genesis's actual celestial journey, remain intact. Distinguish authentic memory content from hallucination: the creator has not yet specified whether this dream encounter is a faithful ancestral memory, an interpretive reconstruction or a mixture. Do not assert physical arrival, material exchange, intervention in the host planet's history, or a confirmed surviving physical ancestral tunnel through this dream. Exact dream access mechanism, fidelity, hazards and recovery remain under review. The established neurological dream-tunnel risks and rear-operator reversal rule remain applicable where relevant.
+**Approved First Age rule — Composite Dream:**
+
+> Composite dream assembled from Transgenerational epigenetic inheritance
+
+The First Age of The Unremembered World is encountered through a Composite Dream assembled from transgenerational epigenetically inherited memory material. This is a fictional extension of Tyrm biology: inherited ancestral memory fragments are interwoven with the dreaming Tyrm's own interpretations and hallucinations. The dream is not a literal recording, a newly created world, or physical travel to the original host planet. The actual historical world, its defining Tyrm breach, and Genesis's celestial journey remain real within the setting. No space-traversable TBM is required.
+
+**Preferred implementation, not an additional creator ruling:** Mnemoproteins, already approved as functional prion-like structures involved in memory and colonial coordination, may participate in the preservation and expression of inherited memory alongside epigenetic regulation. Do not equate prion-like inheritance with epigenetic inheritance generally, or claim that real epigenetics transmits detailed autobiographical memories. The exact carriers, transmission via reproductive stages and/or Core symbionts, persistence across generations, degree of distortion, and dream-access mechanism remain open. The Genesis Core's stasis inclusions may offer an independent ancestral evidence source, but are not established as necessary for the dream.
+
+The Seven Witnesses can potentially recognize real historical fragments without being able to certify every detail. Discovering the planet's actual name remains a narrative possibility, not a confirmed outcome. The existing dream-tunnel risks and rear-operator reversal rule remain applicable where relevant; no immunity or physical intervention in the First Age is granted.
 
 Historical implications (proposed): a breach is not an instantaneous portal or a reliable road for trade. Local transfer near an opening, material transported by the Tyrm's Living Ark, short routes, exceptional persistent routes, and prepared TBM expeditions may have very different historical effects. Do not assume an organism or fluid necessarily traverses an entire long tunnel merely because the opening permits passage. Long-distance migration, sustained trade or cultural contact require a credible route, travel time and means of surviving collapse. A successful one-way crossing may have lasting ecological effects despite permanent loss of access. These are constraints on the seven age assignments, not approval of any specific migration or network.
 
@@ -77,7 +85,7 @@ The names below reuse the previously discussed Buried Ages in forward local hist
 
 | Age opened | Proposed landmark discovery / breach | Proposed aftermath and story opportunity |
 |---|---|---|
-| I. Unremembered (working name) | **Approved setting:** prehistory on **The Unremembered World**, Genesis’s original host planet, preceding arrival on Meridian Prime. Proposed first catastrophic breach associated with planetary destruction; exact opening horizon and cause unresolved. | Natural Tyrm evolution and ancestral Core formation. The First Age is encountered through dream travel; physical arrival at the host planet and space-capable TBM are no longer required. Dream fidelity and mechanism remain open. |
+| I. Unremembered (working name) | **Approved setting:** prehistory on **The Unremembered World**, Genesis’s original host planet, preceding arrival on Meridian Prime. Proposed first catastrophic breach associated with planetary destruction; exact opening horizon and cause unresolved. | Natural Tyrm evolution and ancestral Core formation. The First Age is encountered through a Composite Dream assembled from transgenerational epigenetic inheritance. Physical arrival and a space-capable TBM are not required. Particular memories' fidelity and the detailed access mechanism remain open. |
 | II. Giants | A Tyrm hunts a shallow Core amid immense primordial ecosystems. | Natural migrations become visible in the landscape; early peoples may later mythologize giant creatures and sacred remains. |
 | III. Iron | Excavators discover a Core-associated passage previously produced by natural activity. Mechanical intervention opens or exposes a major crossing. | Civilizations develop organized traversal, route engineering and trade. Exact builders and historical technology lineage remain unassigned. |
 | IV. Glass | Another Tyrm-driven shallow-Core breach reveals a crystal-rich historical region. | Prosperity and experimentation with permanent stabilization; the risk of Causal Saturation becomes apparent. The apparent perfect civilization is a proposed encounter, not a dated fact. |
