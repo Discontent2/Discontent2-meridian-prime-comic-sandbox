@@ -1,7 +1,7 @@
 ---
 review_id: MP-TYRM-001
 title: "The Tyrm — Living Ark and Temporal Ecology"
-version: "1.3"
+version: "1.4"
 creator_review: "All eight review categories approved for Proposal II development on 2026-12-06"
 date: 2026-12-06
 status: "Creator-approved Proposal II development / sandbox / not promoted to canon"
@@ -14,7 +14,7 @@ tags: [tyrm, trym, time-wyrm, time-worm, causal-worm, tyrmfall, living-ark, siph
 # The Tyrm
 ## Living Ark and Temporal Ecology
 
-**Review ID:** MP-TYRM-001 | **Version:** 1.3 | **Status:** Creator-approved for Proposal II development; not main canon.
+**Review ID:** MP-TYRM-001 | **Version:** 1.4 | **Status:** Creator-approved for Proposal II development; not main canon.
 
 **Core proposition:** A Tyrm is a wild, mineral-armored, siphonophore-like colonial animal and living ark. It feeds on time crystals and inadvertently creates passages between ages and branching histories. Its death carries the biological inheritance necessary for a new Core: a dead, subterranean mineralized Tyrm supporting an ecological succession after deep-time burial. A Spire is a rare, partially mineralized, immobilized Tyrm capable of defending itself through extreme temporal confusion; withdrawal is the offending organism’s only defense. Given deep time, appropriate resources and obligate symbiosis, a Causal Worm lineage can produce another viable Tyrm. Creation is an unintended consequence of its existence.
 
@@ -43,7 +43,7 @@ This document consolidates the Tyrm discussion in Epic Development Proposal II. 
 | Colonial anatomy | APPROVED FOR PROPOSAL II | Hardened siphonophore-like superorganism, arising from the creator's suggested model. |
 | Threefold Quickening | APPROVED FOR PROPOSAL II | Causal Worm + Æonotaxites + Chronotrophs within a mature Core. |
 | Grounding | APPROVED FOR PROPOSAL II | Temporal burrowing can fail without immediate death, as suggested by creator. |
-| Core identity | APPROVED FOR PROPOSAL II / CREATOR DIRECTION | A dead, subterranean mineralized Tyrm, with its associated symbiotic ecology. Death and deep-time burial are mandatory for a Spire to become a Core. Sufficient burial pressure initiates Core development; potency half-life begins at initial postmortem Core mineralization. Fertility varies. |
+| Core identity | APPROVED FOR PROPOSAL II / CREATOR DIRECTION | A dead, subterranean mineralized Tyrm, with its associated symbiotic ecology. Death and deep-time burial are mandatory for a Spire to become a Core. Sufficient burial pressure initiates Core development; potency half-life begins at initial postmortem Core mineralization. Fertility varies; no Core ever becomes truly depleted. |
 | Spire | APPROVED FOR PROPOSAL II / CREATOR DIRECTION | Rare partially mineralized Tyrm immobilized in surrounding strata; defends itself through extreme temporal confusion. Withdrawal is the offending organism’s only defense. The original Book of Tenet Spire is interpreted accordingly in Proposal II. |
 | Severance and Looms | CREATOR DIRECTION / PREFERRED MODEL | Ending a temporal passage can separate ages catastrophically or leave residual Looms; exact mechanisms are proposed below. |
 | Anti-life | APPROVED FOR PROPOSAL II | Causal Saturation: artificially imposed constraints suppress adaptation and divergence. |
@@ -162,6 +162,8 @@ These stages overlap. No absolute durations are approved; the earlier suggested 
 
 The Core's potency half-life clock begins at the onset of postmortem mineralization associated with Core development, not at the Tyrm's death, its living armor mineralization, discovery, full Core maturity, or the birth of a new Tyrm. The duration of development and the decay of potency are distinct processes that can overlap. Depth is a proxy for pressure, not an exact age or potency measurement. A deeper occurrence can mature sooner; depth alone does not establish whether it is more potent today.
 
+**CREATOR DIRECTION (verbatim):** “No core is ever truly depleted.” Potency diminishes from initial Core mineralization, but a Core never reaches complete depletion. The exact decay function, whether there is a positive residual floor or asymptotic decay, and the distinction between residual potency and usable yield remain OPEN. Sterility is not depletion. Avoid calling a Core exhausted, dead in the energetic sense, or entirely powerless merely because it is ancient. The original Tyrm remains biologically dead.
+
 **OPEN:** Threshold pressure, mineralization rate as a function of pressure, exact definition and measurement of potency, half-life duration, whether pressure changes the half-life itself as distinct from the onset and rate of mineralization, effects of changing pressure or exhumation, and the relation between potency and reproductive fertility. Do not impose numerical values, a decay law, a potency maximum or a guaranteed ordering of present-day potency. These are fictional ecological/geological rules, not established real-world geophysics.
 
 ## 8. Temporal behavior and traversal
@@ -178,6 +180,14 @@ The Core's potency half-life clock begins at the onset of postmortem mineralizat
 | Severance | Loss of physical connection, gradually or catastrophically; it can strand travelers without annihilating the unreachable world. |
 
 Natural closure may leave a Loom, fade entirely, or leave geological and biological traces. Catastrophic termination of artificial networks may sever previously linked ages and produce local physical disaster. Exact failure mechanisms remain proposed. Do not treat every Chrono-Loom as proven Tyrm activity or every historical catastrophe as Severance.
+
+### Natural Core hunting and historical breaches
+
+**CREATOR DIRECTION (verbatim):** “Historically the most likely reason for a  breach was result of a shallow core being hunted by a Tyrm.”
+
+A wild Tyrm seeking a shallow Core is the leading historical explanation for natural breach events. Here hunting refers to foraging toward the mineralized remains and crystal-bearing ecology of a dead Tyrm, not predation upon a living Tyrm. A shallow occurrence is an accessible target, not necessarily the strongest or most mature Core. Proposed mechanism: the feeding animal opens or exposes a passage as it approaches and consumes crystal-bearing deposits associated with the Core. The exact sensing range, feeding effects on the Core ecosystem, and reasons shallow occurrences are disproportionately implicated remain under review. Mechanical discovery or opening of a Core-associated passage is also possible; a conventional excavation does not automatically become a time machine.
+
+The creator proposes the Seven Ages be aligned with major breach events coinciding with natural or mechanical discoveries of Cores. See [The Seven Ages: Breach Horizons](seven-ages-breach-horizons.md) for a provisional historical development framework. No individual age, event identity, Core count or fixed chronology is approved by this addition.
 
 **Branch rule:** Changing a past event opens another accessible history; the source history is not retroactively erased. Access can be lost. A simulation is not a physical branch merely because it depicts one. The precise relationship among branching, Tyrm migration and memory signatures remains OPEN.
 
@@ -312,6 +322,8 @@ The creator explicitly approved all eight checklist categories for **Proposal II
 - [ ] Genesis Core's exact biological pedigree, location and chronology.
 - [x] Spire-to-Core transition requires death of the Tyrm and burial over deep time (creator clarification).
 - [x] Sufficient burial pressure initiates Core development; shallow occurrences develop more slowly than deep occurrences; potency half-life begins at initial Core mineralization.
+- [x] No Core ever becomes truly depleted. Historically, Tyrm foraging toward a shallow Core is the leading explanation for breaches.
+- [ ] Seven Ages aligned with major breach/discovery events: framework proposed by creator, individual horizons and event assignments under review.
 - [ ] Exact burial mechanisms, pressure thresholds, pressure-dependent developmental rates, potency measurement and half-life duration; residual temporal properties of dead remains and later Core ecology.
 - [ ] Spire threat detection, defensive manifestations, extent, duration and recovery following withdrawal. The withdrawal-only defense rule is approved and must not be undermined.
 - [ ] Exact passage, branch, Vault-navigation and anti-life mechanics; relationship to the species-associated use of anti-life.
@@ -325,6 +337,8 @@ The creator explicitly approved all eight checklist categories for **Proposal II
 - v1.2: Creator established death and deep-time burial as mandatory for Spire-to-Core succession; removed the living-Core alternative and resolved the transition question. No main-canon promotion.
 
 - v1.3: Creator established pressure-dependent Core development and the onset of potency half-life at initial mineralization. Death and deep-time burial remain mandatory. Numerical rates and exact decay mechanisms remain open. No main-canon promotion.
+
+- v1.4: Creator established persistent nonzero Core potency and identified Tyrm hunting of shallow Cores as the likeliest historical breach cause. Added cross-reference to the provisional Seven Ages breach-horizon framework. No main-canon promotion.
 
 **Final guiding principle:** The Tyrm is an animal, not a god, machine or obedient vessel. At every scale it depends upon cooperation, variation and competition. Its death can make another world traversable. A Core is a dead, mineralized subterranean Tyrm; a Spire is a rare immobilized, partially mineralized Tyrm that can still defend itself. Anti-life is the danger of denying a world the ability to change.
 
