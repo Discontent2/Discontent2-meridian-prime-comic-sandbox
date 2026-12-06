@@ -39,13 +39,13 @@ Search aliases: Proposal I / Proposal 1 / Epic Development Proposal I / The Voya
 
 | Review ID | Document | Scope | Status |
 |---|---|---|---|
-| MP-TYRM-001 | [The Tyrm — Living Ark and Temporal Ecology](tyrm-temporal-ecology-concept-review.md) | Colonial biology, Causal Worms, Tyrmfall, symbiosis, Genesis Core, mineralized Tyrm Cores, Grounded Tyrm, rare Spire and temporal-confusion defense, mandatory death and deep-time burial, pressure-dependent maturation, enduring potency, shallow-Core hunts, anti-life | v1.5 — Creator-approved Proposal II development / sandbox / non-canon |
+| MP-TYRM-001 | [The Tyrm — Living Ark and Temporal Ecology](tyrm-temporal-ecology-concept-review.md) | Colonial biology, Causal Worms, Tyrmfall, symbiosis, Genesis Core, mineralized Tyrm Cores, Grounded Tyrm, rare Spire and temporal-confusion defense, mandatory death and deep-time burial, pressure-dependent maturation, enduring potency, shallow-Core hunts, anti-life | v1.6 — Creator-approved Proposal II development / sandbox / non-canon |
 
 | MP-EPIC-II-AGES-001 | [The Seven Ages: Breach Horizons](seven-ages-breach-horizons.md) | Major Core discoveries, natural and mechanical breach events, proposed seven historical horizons | v0.2 — Approved seven-breach structural rule; individual horizons provisional / non-canon |
 
-| MP-GENESIS-001 | [The Genesis Core: Biography of the First Ark](genesis-core-biography.md) | Natural evolution, interstellar time-crystal meteorite impact on Meridian Prime, Genesis Spire, death and burial, ancestral Core, causal phylogeny | v1.0 — Creator-approved direction; implementation under review / non-canon |
+| MP-GENESIS-001 | [The Genesis Core: Biography of the First Ark](genesis-core-biography.md) | Natural evolution, original planet destroyed, celestial Core, stellar capture, Meridian Prime impact and partial exposure, causal phylogeny | v1.1 — Creator-approved direction; implementation under review / non-canon |
 
-Search aliases: Genesis biography, Fallen Ark, First Ark, Genesis Spire, interstellar meteorite, causal phylogeny, MP-GENESIS-001, Seven Ages, Buried Ages, Breach Horizons, Core hunt, shallow Core, enduring potency, natural breach, mechanical discovery, MP-EPIC-II-AGES-001, Tyrm, Trym, Time Wyrm, Time Worm, Causal Worm, Tyrmfall, Living Ark, hardened siphonophore, Æonotaxites, Aeonotaxites, Chronotroph, Threefold Quickening, chronospermia, Genesis Core, Grounded Tyrm, Causal Decoupling, Spire, mineralized Tyrm, Spire defense, temporal confusion, withdrawal, Causal Saturation, Proposal II, MP-TYRM-001.
+Search aliases: Genesis biography, Fallen Ark, First Ark, Genesis Spire (superseded biological interpretation), celestial Core, exposed Core, stellar capture, interstellar meteorite, causal phylogeny, MP-GENESIS-001, Seven Ages, Buried Ages, Breach Horizons, Core hunt, shallow Core, enduring potency, natural breach, mechanical discovery, MP-EPIC-II-AGES-001, Tyrm, Trym, Time Wyrm, Time Worm, Causal Worm, Tyrmfall, Living Ark, hardened siphonophore, Æonotaxites, Aeonotaxites, Chronotroph, Threefold Quickening, chronospermia, Genesis Core, Grounded Tyrm, Causal Decoupling, Spire, mineralized Tyrm, Spire defense, temporal confusion, withdrawal, Causal Saturation, Proposal II, MP-TYRM-001.
 
 ## Search index
 
