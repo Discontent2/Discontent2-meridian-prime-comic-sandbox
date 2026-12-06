@@ -39,9 +39,9 @@ Search aliases: Proposal I / Proposal 1 / Epic Development Proposal I / The Voya
 
 | Review ID | Document | Scope | Status |
 |---|---|---|---|
-| MP-TYRM-001 | [The Tyrm — Living Ark and Temporal Ecology](tyrm-temporal-ecology-concept-review.md) | Colonial biology, Causal Worms, Tyrmfall, symbiosis, Genesis Core, temporal passages, Grounded Tyrm, Spire hypothesis, anti-life | Finalized for creator review / sandbox / non-canon |
+| MP-TYRM-001 | [The Tyrm — Living Ark and Temporal Ecology](tyrm-temporal-ecology-concept-review.md) | Colonial biology, Causal Worms, Tyrmfall, symbiosis, Genesis Core, mineralized Tyrm Cores, Grounded Tyrm, rare Spire and temporal-confusion defense, anti-life | v1.1 — Creator-approved Proposal II development / sandbox / non-canon |
 
-Search aliases: Tyrm, Trym, Time Wyrm, Time Worm, Causal Worm, Tyrmfall, Living Ark, hardened siphonophore, Æonotaxites, Aeonotaxites, Chronotroph, Threefold Quickening, chronospermia, Genesis Core, Grounded Tyrm, Causal Decoupling, Spire, Causal Saturation, Proposal II, MP-TYRM-001.
+Search aliases: Tyrm, Trym, Time Wyrm, Time Worm, Causal Worm, Tyrmfall, Living Ark, hardened siphonophore, Æonotaxites, Aeonotaxites, Chronotroph, Threefold Quickening, chronospermia, Genesis Core, Grounded Tyrm, Causal Decoupling, Spire, mineralized Tyrm, Spire defense, temporal confusion, withdrawal, Causal Saturation, Proposal II, MP-TYRM-001.
 
 ## Search index
 
