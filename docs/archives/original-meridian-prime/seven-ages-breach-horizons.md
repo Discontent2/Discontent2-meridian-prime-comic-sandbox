@@ -1,0 +1,64 @@
+---
+review_id: MP-EPIC-II-AGES-001
+title: "The Seven Ages: Breach Horizons"
+version: "0.1"
+status: "Provisional Proposal II historical framework / creator review required / non-canon"
+development_track: "Epic Development Proposal II"
+related: tyrm-temporal-ecology-concept-review.md
+tags: [seven-ages, buried-ages, breach-horizons, core-discovery, tyrm-hunt, shallow-core, natural-breach, mechanical-breach, genesis-core, severance, loom, ancient-traverse, time-wars, aquapolis, causal-saturation, proposal-ii]
+---
+
+# The Seven Ages: Breach Horizons
+
+**Status:** Development proposal, not an approved chronology. Companion to MP-TYRM-001 v1.4.
+
+## Creator direction
+
+> No core is ever truly depleted. But I suggest the seven ages be in tune with major breach events that coincide with the discovery of a core by natural or mechanical means. Historically the most likely reason for a  breach was result of a shallow core being hunted by a Tyrm.
+
+The persistent potency and natural hunting principles are recorded in the approved Tyrm development dossier. The seven specific age assignments below are assistant proposals for review.
+
+## Governing model
+
+An age is distinguished by a major breach/discovery horizon, not necessarily a global geological interval or a fixed number of years. A major breach brings a Core into a civilization's accessible geography or knowledge, opens a route to another age/history, or substantially changes the existing network of accessible histories. A major horizon can begin a new age and close the preceding one; an individual breach does not automatically define an age.
+
+A natural hunt occurs when a wild Tyrm seeks a shallow Core and its crystal-bearing deposits, inadvertently opens or exposes a temporal passage, and reveals evidence of the Core. A Core can be accessible without being particularly potent or fertile. A mechanical discovery may reveal an existing passage, reactivate a previously accessible interface, or destabilize Core-associated strata; the exact mechanism remains open. Ordinary excavation is not sufficient by itself to guarantee temporal transit. Natural hunting is the leading historical cause, not the exclusive cause. A Core discovery and breach need not occur in a rigid order.
+
+A breach is an opening, not automatically a disaster. Its closure may leave a Loom, cause Severance, or contribute to a physical catastrophe. The histories may remain in existence after losing access. A Core is the dead, mineralized subterranean Tyrm, not an arbitrary portal or a living Spire. It never becomes truly depleted, although its usable potency may diminish.
+
+## Proposed seven landmark horizons
+
+The names below reuse the previously discussed Buried Ages in forward local historical order for convenience. The ancient fellowship encounters their evidence in reverse. These are seven remembered major horizons, not exactly seven Cores, Tyrms, breaches or mutually exclusive histories. Their chronology and association with existing mythic names remain open.
+
+| Age opened | Proposed landmark discovery / breach | Proposed aftermath and story opportunity |
+|---|---|---|
+| I. Unremembered | A feeding Tyrm exposes an early Core in a primordial history. | First accessible traces of temporal ecology; possible evidence toward Genesis, not proof of its location or the beginning of life. |
+| II. Giants | A Tyrm hunts a shallow Core amid immense primordial ecosystems. | Natural migrations become visible in the landscape; early peoples may later mythologize giant creatures and sacred remains. |
+| III. Iron | Excavators discover a Core-associated passage previously produced by natural activity. Mechanical intervention opens or exposes a major crossing. | Civilizations develop organized traversal, route engineering and trade. Exact builders and historical technology lineage remain unassigned. |
+| IV. Glass | Another Tyrm-driven shallow-Core breach reveals a crystal-rich historical region. | Prosperity and experimentation with permanent stabilization; the risk of Causal Saturation becomes apparent. The apparent perfect civilization is a proposed encounter, not a dated fact. |
+| V. Ash | A mechanically exploited Core-associated route suffers a major breach/connection crisis. | Rival access claims, Time Wars, and catastrophic Severance. The war's exact origin and date remain open. |
+| VI. Drowned | A coastal or submerged shallow Core is revealed through a Tyrm hunt. | Flood or loss of access becomes associated with a version of Aquapolis; possible rescue, exchange, or isolation stories. Do not identify this with the established A-30 catastrophe. |
+| VII. Remnants | A new Tyrm hunt reveals a shallow Core and opens access to otherwise lost worlds. | Survivors recover enough knowledge to assemble the mixed-species ancient Traverse; the expedition discovers earlier horizons in reverse. The modern era is not automatically this age. |
+
+Five natural-hunt horizons and two mechanical-discovery horizons are an illustrative distribution, not a required ratio or an approved sequence. All event names, settings, civilization identities, causes and consequences in the table remain under review.
+
+## The fellowship's backward expedition
+
+At each horizon the fellowship can encounter ruins, earlier periods of prosperity and the foundational discovery itself. The same civilization can appear in multiple ages, and its rise and fall may span several breach horizons. The Vault reconstructs possible outcomes but does not prove them. The TBM traverses/stabilizes Tyrm routes; it cannot freely select arbitrary dates. Intervening in a historical event creates another accessible history rather than overwriting the source.
+
+The recurring mystery is whether a civilization's records describe a natural hunt, an artificial crossing, a catastrophic separation, or different interpretations of a single event. Geological strata, residual Looms, Core remains, dead Tyrms, route evidence, memory records and oral traditions provide independent witnesses.
+
+## Open review
+
+- Is the Genesis Core associated with the earliest *known* horizon, or only discovered later by the fellowship?
+- Should each of the seven ages begin at a breach, end at a breach, or be a named interval between remembered horizons? The table uses opening horizons provisionally.
+- Are the seven horizons part of one remembered cultural chronology, or compiled from different histories?
+- Which events are natural hunts, mechanical discoveries, or combinations?
+- Which discoveries produce prosperity, migration, contact, Severance or disaster?
+- How do the named age traditions relate to the Seven Witnesses without establishing a one-to-one identity prematurely?
+
+## Boundaries
+
+Do not rewrite A-30, the original manuscript, the approved modern Core Boundary Map or the established origins of the peoples. Do not identify existing World Works tunnel-borer gates as temporal passages. Deep-time human or Meridian-born Antisapien presence in earlier histories requires the backward Traverse or another approved explanation. Do not treat real time crystals as time machines. This is a proposal for the ancient epic, not an objective solution to protected modern cosmology.
+
+[MP-TYRM-001: The Tyrm — Living Ark and Temporal Ecology](tyrm-temporal-ecology-concept-review.md) · [Proposal I](epic-development-proposal-01.md) · [Master archive](README.md)
