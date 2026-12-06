@@ -1,7 +1,7 @@
 ---
 review_id: MP-TYRM-001
 title: "The Tyrm — Living Ark and Temporal Ecology"
-version: "1.9"
+version: "2.0"
 creator_review: "Eight foundational categories and nine additional developments approved for Proposal II on 2026-12-06"
 date: 2026-12-06
 status: "Creator-approved Proposal II development / sandbox / not promoted to canon"
@@ -14,7 +14,7 @@ tags: [temporal-extinction, mythic-rarity, temporal-mortality, chronal-spyhoppin
 # The Tyrm
 ## Living Ark and Temporal Ecology
 
-**Review ID:** MP-TYRM-001 | **Version:** 1.9 | **Status:** Creator-approved for Proposal II development; not main canon.
+**Review ID:** MP-TYRM-001 | **Version:** 2.0 | **Status:** Creator-approved for Proposal II development; not main canon.
 
 **Core proposition:** A Tyrm is a wild, mineral-armored, siphonophore-like colonial animal and living ark. It feeds on time crystals and inadvertently creates passages between ages and branching histories. Its death carries the biological inheritance necessary for a new Core: a dead, subterranean mineralized Tyrm supporting an ecological succession after deep-time burial. A Spire is a rare, partially mineralized, immobilized Tyrm capable of defending itself through extreme temporal confusion; withdrawal is the offending organism’s only defense. Given deep time, appropriate resources and obligate symbiosis, a Causal Worm lineage can produce another viable Tyrm. Creation is an unintended consequence of its existence.
 
@@ -228,7 +228,15 @@ Physical passages permit matter and organisms to move in either direction; this 
 
 A living Tyrm's body is not a feasible passage. Traversal is limited to the tunnels associated with its current location, interpreted provisionally as the already excavated passages leading up to/behind the animal; the creator's exact wording above is retained pending confirmation of orientation. The animal is not itself a vehicle, a portal one can pass through, or a controllable guide.
 
-**Critical open engineering constraint:** A months-long journey ordinarily exceeds the natural weeks-long passage life. The established additive TBM reinforcement is a plausible way to prolong local passage viability, but whether and how it can sustain a complete route, preserve the entrance behind the crew or permit safe return remains unresolved. Do not silently assume different clocks, guaranteed stabilization, progressive renewal or an immortal tunnel. Rare longer-lived routes remain possible. The Vault interprets branch destinations; it does not guarantee reachability or physically maintain a passage. No new traversal mechanism has been approved here.
+**CREATOR DIRECTION (verbatim):**
+
+> Artificial reinforcement can hold strong for at least a decade if it is not compromised by a Tyrm, large meridianquake, or opposing forces that want to restrict, control or destroy travel. The presence of the TBM naturally restricts free travel as it isn't designed to leave the tunnel. On another note travel to the first age would be considered dream travel so space hardiness of a TBM is no longer a prerequisite although pressurization and self contained recycled air are preferable for a TBM just in case you breach into a hostile environment.
+
+**Approved reinforcement rule:** Artificial reinforcement can hold for at least a decade if uncompromised by a Tyrm, a large Meridianquake, or opposing forces seeking to restrict, control or destroy travel. This resolves the basic weeks-versus-months engineering tension: natural passages usually collapse within weeks, but reinforced passages can support months-long journeys. A decade is a conditional minimum capability, not a fixed expiry or guaranteed safe return. Durability beyond that, repair, continuity, maintenance and failure mechanics remain open. Routine reinforcement alone is not Causal Saturation; coercive or excessive stabilization remains a risk under the previously approved model.
+
+**TBM restriction:** The TBM is designed to remain in the tunnel; its physical presence naturally restricts free movement. This is a practical bottleneck rather than a repeal of bidirectional physical permeability. Exact clearance, passing arrangements and deliberate blockade methods remain open. Pressurization and self-contained recycled air are preferred for hostile breach environments, not universal mandatory equipment. Independent spacecraft capability is no longer a First Age prerequisite.
+
+**Superseding First Age rule:** The expedition to the First Age of The Unremembered World is dream travel, not a required physical interstellar crossing. The earlier space-traversable TBM requirement is withdrawn. The First Age's historical existence and direct Tyrm-breach association, and Genesis's actual celestial journey, remain intact. Distinguish authentic memory content from hallucination: the creator has not yet specified whether this dream encounter is a faithful ancestral memory, an interpretive reconstruction or a mixture. Do not assert physical arrival, material exchange, intervention in the host planet's history, or a confirmed surviving physical ancestral tunnel through this dream. Exact dream access mechanism, fidelity, hazards and recovery remain under review. The established neurological dream-tunnel risks and rear-operator reversal rule remain applicable where relevant.
 
 ### The Long Dream and Chronal Spyhopping
 
@@ -445,6 +453,8 @@ The creator's preceding explicit directions on native Meridian Prime Causal Worm
 - v1.8: Creator established elevated mortality risk from temporal traversal, fluctuating abundance across ages and impossible true lineage extinction despite local absence. Exact demographic mechanisms remain under review. No main-canon promotion.
 
 - v1.9: Creator established physically bidirectional exchange with severe practical travel limitations, months-long TBM transit, Vault branch interpretation, natural collapse usually within weeks, and prohibition of feasible traversal through the Tyrm itself. Reconciliation of travel and collapse timescales remains open. No main-canon promotion.
+
+- v2.0: Creator established conditional decade-or-longer artificial reinforcement, Tyrm/Meridianquake/opposition failure hazards, tunnel-bound TBM access restriction, preferred pressurization and recycled air, and dream travel to Age I superseding space-traversable TBM requirement. Dream fidelity and detailed engineering remain open. No main-canon promotion.
 
 **Final guiding principle:** The Tyrm is an animal, not a god, machine or obedient vessel. At every scale it depends upon cooperation, variation and competition. Its death can make another world traversable. A Core is a dead, mineralized subterranean Tyrm; a Spire is a rare immobilized, partially mineralized Tyrm that can still defend itself. Anti-life is the danger of denying a world the ability to change.
 
