@@ -1,7 +1,7 @@
 ---
 review_id: MP-TYRM-001
 title: "The Tyrm — Living Ark and Temporal Ecology"
-version: "1.2"
+version: "1.3"
 creator_review: "All eight review categories approved for Proposal II development on 2026-12-06"
 date: 2026-12-06
 status: "Creator-approved Proposal II development / sandbox / not promoted to canon"
@@ -14,7 +14,7 @@ tags: [tyrm, trym, time-wyrm, time-worm, causal-worm, tyrmfall, living-ark, siph
 # The Tyrm
 ## Living Ark and Temporal Ecology
 
-**Review ID:** MP-TYRM-001 | **Version:** 1.2 | **Status:** Creator-approved for Proposal II development; not main canon.
+**Review ID:** MP-TYRM-001 | **Version:** 1.3 | **Status:** Creator-approved for Proposal II development; not main canon.
 
 **Core proposition:** A Tyrm is a wild, mineral-armored, siphonophore-like colonial animal and living ark. It feeds on time crystals and inadvertently creates passages between ages and branching histories. Its death carries the biological inheritance necessary for a new Core: a dead, subterranean mineralized Tyrm supporting an ecological succession after deep-time burial. A Spire is a rare, partially mineralized, immobilized Tyrm capable of defending itself through extreme temporal confusion; withdrawal is the offending organism’s only defense. Given deep time, appropriate resources and obligate symbiosis, a Causal Worm lineage can produce another viable Tyrm. Creation is an unintended consequence of its existence.
 
@@ -43,7 +43,7 @@ This document consolidates the Tyrm discussion in Epic Development Proposal II. 
 | Colonial anatomy | APPROVED FOR PROPOSAL II | Hardened siphonophore-like superorganism, arising from the creator's suggested model. |
 | Threefold Quickening | APPROVED FOR PROPOSAL II | Causal Worm + Æonotaxites + Chronotrophs within a mature Core. |
 | Grounding | APPROVED FOR PROPOSAL II | Temporal burrowing can fail without immediate death, as suggested by creator. |
-| Core identity | APPROVED FOR PROPOSAL II / CREATOR DIRECTION | A dead, subterranean mineralized Tyrm, with its associated symbiotic ecology. Death and deep-time burial are mandatory for a Spire to become a Core. Fertility varies. |
+| Core identity | APPROVED FOR PROPOSAL II / CREATOR DIRECTION | A dead, subterranean mineralized Tyrm, with its associated symbiotic ecology. Death and deep-time burial are mandatory for a Spire to become a Core. Sufficient burial pressure initiates Core development; potency half-life begins at initial postmortem Core mineralization. Fertility varies. |
 | Spire | APPROVED FOR PROPOSAL II / CREATOR DIRECTION | Rare partially mineralized Tyrm immobilized in surrounding strata; defends itself through extreme temporal confusion. Withdrawal is the offending organism’s only defense. The original Book of Tenet Spire is interpreted accordingly in Proposal II. |
 | Severance and Looms | CREATOR DIRECTION / PREFERRED MODEL | Ending a temporal passage can separate ages catastrophically or leave residual Looms; exact mechanisms are proposed below. |
 | Anti-life | APPROVED FOR PROPOSAL II | Causal Saturation: artificially imposed constraints suppress adaptation and divergence. |
@@ -152,6 +152,18 @@ These stages overlap. No absolute durations are approved; the earlier suggested 
 
 **APPROVED FOR PROPOSAL II:** Core fertility is not guaranteed: a Core may retain temporal ecology while lacking the particular conditions necessary for a viable Tyrm. Hydrocore, Thermocore, Cryocore and Sylvacore are optional biome descriptors, not confirmed locations or taxonomic ranks.
 
+### Pressure-dependent Core development and potency
+
+**CREATOR DIRECTION (verbatim):**
+
+> Once Tyrm or spire are buried under enough pressure core development can begin. The halflife of a cores potency begins after initial mineralization begins which veries with pressure so a shallow Tyrm or spire requires much more time to become a core than a deep core occurrence.
+
+**APPROVED FOR PROPOSAL II:** Death remains mandatory. Burial alone does not establish a Core: the dead Tyrm or former Spire must experience sufficient confining pressure for Core development to begin. Mineralization and development depend on pressure; a shallow occurrence develops much more slowly than a deep occurrence under otherwise comparable conditions.
+
+The Core's potency half-life clock begins at the onset of postmortem mineralization associated with Core development, not at the Tyrm's death, its living armor mineralization, discovery, full Core maturity, or the birth of a new Tyrm. The duration of development and the decay of potency are distinct processes that can overlap. Depth is a proxy for pressure, not an exact age or potency measurement. A deeper occurrence can mature sooner; depth alone does not establish whether it is more potent today.
+
+**OPEN:** Threshold pressure, mineralization rate as a function of pressure, exact definition and measurement of potency, half-life duration, whether pressure changes the half-life itself as distinct from the onset and rate of mineralization, effects of changing pressure or exhumation, and the relation between potency and reproductive fertility. Do not impose numerical values, a decay law, a potency maximum or a guaranteed ordering of present-day potency. These are fictional ecological/geological rules, not established real-world geophysics.
+
 ## 8. Temporal behavior and traversal
 
 **CREATOR DIRECTION:** Tyrms are wild and cannot be controlled. They consume time crystals while burrowing, inadvertently opening passages. The animal may breach into another age. A traveler can follow its tunnels and emerge where a viable breach exists.
@@ -229,7 +241,7 @@ A Spire is not merely a dead fossil, inert monolith or controlled gateway. Its p
 
 > Spires can only become cores once the Tyrm dies and eventually over deep time it is buried.
 
-The mandatory sequence is living Spire → death (Tyrmfall) → deep-time burial and mineralization → Core. The symbiotic ecosystem may live on, but the original Tyrm is dead. The active defensive response of a living Spire is distinct from residual temporal phenomena associated with its remains and later Core ecology.
+The mandatory sequence is living Spire → death (Tyrmfall) → deep-time burial under sufficient pressure → initial postmortem mineralization (potency half-life begins) → Core development and maturation. Shallow burial requires much more time than deep burial under otherwise comparable conditions. The symbiotic ecosystem may live on, but the original Tyrm is dead. The active defensive response of a living Spire is distinct from residual temporal phenomena associated with its remains and later Core ecology.
 
 ### Defensive temporal confusion
 
@@ -299,7 +311,8 @@ The creator explicitly approved all eight checklist categories for **Proposal II
 - [ ] Whether extreme environmental conditions can prevent a Tyrmfall from producing a Core; preserve the creator's stated successful succession premise.
 - [ ] Genesis Core's exact biological pedigree, location and chronology.
 - [x] Spire-to-Core transition requires death of the Tyrm and burial over deep time (creator clarification).
-- [ ] Exact burial mechanisms and duration; residual temporal properties of dead remains and later Core ecology.
+- [x] Sufficient burial pressure initiates Core development; shallow occurrences develop more slowly than deep occurrences; potency half-life begins at initial Core mineralization.
+- [ ] Exact burial mechanisms, pressure thresholds, pressure-dependent developmental rates, potency measurement and half-life duration; residual temporal properties of dead remains and later Core ecology.
 - [ ] Spire threat detection, defensive manifestations, extent, duration and recovery following withdrawal. The withdrawal-only defense rule is approved and must not be undermined.
 - [ ] Exact passage, branch, Vault-navigation and anti-life mechanics; relationship to the species-associated use of anti-life.
 - [ ] Full Proposal II epic structure and any later separate main-canon review.
@@ -310,6 +323,8 @@ The creator explicitly approved all eight checklist categories for **Proposal II
 - v1.1: Creator approved all eight development categories; redefined Core as subterranean mineralized Tyrm, established rare Spire as partially mineralized immobilized Tyrm and approved its extreme temporal-confusion defense. Clarified that original first-Tyrm ancestral habitat is not necessarily a true Core; distinguished defensive confusion from Saturation and Decoupling. No main-canon promotion.
 
 - v1.2: Creator established death and deep-time burial as mandatory for Spire-to-Core succession; removed the living-Core alternative and resolved the transition question. No main-canon promotion.
+
+- v1.3: Creator established pressure-dependent Core development and the onset of potency half-life at initial mineralization. Death and deep-time burial remain mandatory. Numerical rates and exact decay mechanisms remain open. No main-canon promotion.
 
 **Final guiding principle:** The Tyrm is an animal, not a god, machine or obedient vessel. At every scale it depends upon cooperation, variation and competition. Its death can make another world traversable. A Core is a dead, mineralized subterranean Tyrm; a Spire is a rare immobilized, partially mineralized Tyrm that can still defend itself. Anti-life is the danger of denying a world the ability to change.
 
