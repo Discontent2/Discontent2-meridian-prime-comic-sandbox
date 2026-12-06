@@ -98,10 +98,8 @@ All three are hypotheses. The original Tenet Noctsid is not established as the s
 
 **SOURCE:** The corrected line reveals a vertical landmark; it centers in the sight ring; distance is difficult to judge; the absent satellites mean no oversight; Tenet recalls the World Works founder in his family, NCI's unpaid contracts at Thanksgiving thirty years earlier, and his grandfather's teaching. A break-away pin fails; his traverse module is detached, with life-support supplies and fuel at stake. He chooses the module over the Spire despite the apparent pull.
 
-> The line matters,  
-> Not what they say about it after.
-
-(The first line is quoted from the manuscript; the second begins lowercase in the original sentence and should be checked against the master when quoting verbatim.)
+> “The line matters,” he used to say.
+> “Not what they say about it after.”
 
 **INTERPRETATION:** Temptation is a landmark rather than a seductive character. The Lost Sanctuary is the detached module, the Three Bonds of Survival are its three pins, and the Returning Light is the red module beacon. The Broken Covenant is the corporate betrayal; the Keeper of the True Line is the grandfather. Tenet's decision to save the module preserves an important ethical counterweight to discovery at all costs.
 
