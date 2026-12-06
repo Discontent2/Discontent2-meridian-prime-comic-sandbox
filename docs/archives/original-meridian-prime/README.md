@@ -39,9 +39,11 @@ Search aliases: Proposal I / Proposal 1 / Epic Development Proposal I / The Voya
 
 | Review ID | Document | Scope | Status |
 |---|---|---|---|
-| MP-TYRM-001 | [The Tyrm — Living Ark and Temporal Ecology](tyrm-temporal-ecology-concept-review.md) | Colonial biology, Causal Worms, Tyrmfall, symbiosis, Genesis Core, mineralized Tyrm Cores, Grounded Tyrm, rare Spire and temporal-confusion defense, mandatory death and deep-time burial, pressure-dependent maturation and potency half-life, anti-life | v1.3 — Creator-approved Proposal II development / sandbox / non-canon |
+| MP-TYRM-001 | [The Tyrm — Living Ark and Temporal Ecology](tyrm-temporal-ecology-concept-review.md) | Colonial biology, Causal Worms, Tyrmfall, symbiosis, Genesis Core, mineralized Tyrm Cores, Grounded Tyrm, rare Spire and temporal-confusion defense, mandatory death and deep-time burial, pressure-dependent maturation, enduring potency, shallow-Core hunts, anti-life | v1.4 — Creator-approved Proposal II development / sandbox / non-canon |
 
-Search aliases: Tyrm, Trym, Time Wyrm, Time Worm, Causal Worm, Tyrmfall, Living Ark, hardened siphonophore, Æonotaxites, Aeonotaxites, Chronotroph, Threefold Quickening, chronospermia, Genesis Core, Grounded Tyrm, Causal Decoupling, Spire, mineralized Tyrm, Spire defense, temporal confusion, withdrawal, Causal Saturation, Proposal II, MP-TYRM-001.
+| MP-EPIC-II-AGES-001 | [The Seven Ages: Breach Horizons](seven-ages-breach-horizons.md) | Major Core discoveries, natural and mechanical breach events, proposed seven historical horizons | v0.1 — Provisional Proposal II framework / creator review required / non-canon |
+
+Search aliases: Seven Ages, Buried Ages, Breach Horizons, Core hunt, shallow Core, enduring potency, natural breach, mechanical discovery, MP-EPIC-II-AGES-001, Tyrm, Trym, Time Wyrm, Time Worm, Causal Worm, Tyrmfall, Living Ark, hardened siphonophore, Æonotaxites, Aeonotaxites, Chronotroph, Threefold Quickening, chronospermia, Genesis Core, Grounded Tyrm, Causal Decoupling, Spire, mineralized Tyrm, Spire defense, temporal confusion, withdrawal, Causal Saturation, Proposal II, MP-TYRM-001.
 
 ## Search index
 
