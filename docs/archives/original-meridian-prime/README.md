@@ -27,6 +27,14 @@ Chapters 01–20 are archived consecutively, including the supplied epilogue. Ch
 
 [The Book of Tenet: Possible Interpretations Companion Archive](the-book-of-tenet-possible-interpretations.md) (MP-TENET-INTERPRETATIONS) collects the mythology, chapter analysis, competing hypotheses and prediction ledger through chapters 01–20 / Epilogue. The creator's working title is The Book of Tenet. The companion is speculative development apocrypha, separate from the verbatim historical manuscript; extend it as new tranches arrive.
 
+## Epic development proposals
+
+| Proposal ID | Title | Development focus | Status |
+|---|---|---|---|
+| MP-EPIC-PROPOSAL-I | [Proposal I — The Book of Tenet and the Three Ancient Epics](epic-development-proposal-01.md) | Wayfinder, Seven Who Were One, Chronophage, Great Stillness, three cultural epics | Preserved baseline; sandbox / non-canon |
+
+Search aliases: Proposal I / Proposal 1 / Epic Development Proposal I / The Voyage of the Seventh Horizon / The Beast That Built the Mountain / The Seven Drownings of Aquapolis / curated epic interpretation / MP-EPIC-PROPOSAL-I. Keep future proposals separate; the manuscript and companion are historical source and exploratory archive respectively.
+
 ## Search index
 
 - The Book of Tenet / Book of Tenet / possible interpretations companion archive / MP-TENET-INTERPRETATIONS / Seven Who Were One / Seven Who Became One / Seven Iterations / Apocryphal Traverse / Seven Buried Ages / Chronophage / Eternal Pillar / Longest Dusk / Chronological Aftereffect / Seven Drownings of Aquapolis / Voyage of the Seventh Horizon / Belly of the World
