@@ -1,7 +1,7 @@
 ---
 review_id: MP-EPIC-II-AGES-001
 title: "The Seven Ages: Breach Horizons"
-version: "0.10"
+version: "0.11"
 status: "Provisional Proposal II historical framework / creator review required / non-canon"
 development_track: "Epic Development Proposal II"
 related: [tyrm-temporal-ecology-concept-review.md, genesis-core-biography.md]
@@ -118,6 +118,8 @@ The creator selected the second of two alternatives: seven significant breach ev
 The original world’s destruction is accepted as associated with the proposed first catastrophic breach, without fixing whether the destruction opened or terminated Age I. The route is theoretical, not guaranteed. Genesis’s physical interstellar trajectory is distinct from any surviving Tyrm passage. The quoted space-traversable TBM requirement is superseded by the creator's subsequent dream-travel decision. See the current [Genesis biography](genesis-core-biography.md).
 
 **Creator-approved designation:** Genesis’s original host planet is The Unremembered World. Its actual historical name remains unknown, reserved for possible discovery by the Seven Witnesses. This does not fix the First Age’s exact event boundary.
+
+**Age I inhabitants:** Creator selected Option D, The Uncertain Inhabitants. Evidence suggestive of intelligent life appears within the Composite Dream, but its authenticity remains unresolved; no civilization or absence of civilization is confirmed. See [Age I: The Unremembered World](age-01-the-unremembered-world.md) (MP-EPIC-II-AGE-I-001 v0.1). All new catastrophe mechanisms and environmental motifs remain under review.
 
 ## Open review
 
