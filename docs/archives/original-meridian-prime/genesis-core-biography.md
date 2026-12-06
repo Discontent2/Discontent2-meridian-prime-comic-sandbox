@@ -1,7 +1,7 @@
 ---
 review_id: MP-GENESIS-001
 title: "The Genesis Core: Biography of the First Ark"
-version: "1.1"
+version: "1.2"
 date: 2026-12-06
 status: "Creator-approved Proposal II direction; implementation details under review; non-canon"
 development_track: "Epic Development Proposal II"
@@ -12,7 +12,7 @@ tags: [genesis-core, genesis-spire, celestial-core, exposed-core, destroyed-orig
 # The Genesis Core
 ## Biography of the First Ark
 
-**Review ID:** MP-GENESIS-001 | **Version:** 1.1 | **Scope:** Proposal II only; no main-canon promotion.
+**Review ID:** MP-GENESIS-001 | **Version:** 1.2 | **Scope:** Proposal II only; no main-canon promotion.
 
 ### Creator decision, verbatim
 
@@ -22,7 +22,7 @@ tags: [genesis-core, genesis-spire, celestial-core, exposed-core, destroyed-orig
 
 > Ok quick revision it was a celestial core that survived the destruction of its original planet that wandered through deep space. It was captured by meridian primes star and eventually captured by meridian Prime when it crashed it was left partially exposed at first. not a full Tyrm. Thoughts?
 
-The revised origin is an already formed celestial Core, not a complete living Tyrm surviving transit. The former living impact-Spire interpretation is superseded. The preferred prior suggestions (marine-to-subterranean evolution, biological ancestry distinct from chronological age, causal phylogeny, ancestral information rather than supreme power, possible severed and forgotten Genesis history, Cartographer motive) are retained. Alternative choices offered earlier are not simultaneous facts. New explanatory mechanisms below are proposed, not separately approved. No Seven Ages assignments are fixed here.
+The revised origin is an already formed celestial Core, not a complete living Tyrm surviving transit. The former living impact-Spire interpretation is superseded. The preferred prior suggestions (marine-to-subterranean evolution, biological ancestry distinct from chronological age, causal phylogeny, ancestral information rather than supreme power, possible severed and forgotten Genesis history, Cartographer motive) are retained. Alternative choices offered earlier are not simultaneous facts. New explanatory mechanisms below are proposed, not separately approved. The First Age is now approved as prehistory preceding Genesis’s arrival on Meridian Prime; its precise horizon and the remaining six assignments are not fixed here.
 
 ## 1. Identity and origin
 
@@ -71,13 +71,30 @@ The Seven Witnesses' backward Traverse can encounter the same Core at multiple h
 
 The Cartographer may believe Genesis is an original reference against which descendant Cores can be calibrated, permitting reunion of severed histories and permanent access. This is an antagonist hypothesis, not an established physical law. Forced stabilization risks Causal Saturation. Genesis is an ancestor, not necessarily a control center. A genuine living Spire retains the withdrawal-only defensive rule. Genesis's residual temporal disturbances should not be automatically identified with active living-Spire defenses.
 
+### The First Age and the ancestral route
+
+**CREATOR DIRECTION (verbatim):**
+
+> Yes the first age is from pre-history so tunnels deived from the Genesis Tyrm could connect to the original host planet in theory but travel would require a space traversable TBM.
+
+The First Age belongs to prehistory on the original host world, before the celestial Genesis Core reached Meridian Prime. The preceding proposed association of the original world's destruction with the first catastrophic breach is accepted as a development direction; the exact causal mechanism, placement of the age boundary relative to the destruction, and earlier breach history remain open. The destruction need not imply annihilation of every branch containing that world.
+
+Passages derived from the Genesis Tyrm could theoretically connect to its original host planet or an earlier accessible history of it. This is a possible inherited route, not a confirmed continuous tunnel or a guarantee of access. Genesis is a dead Core, not an active tunneler, and its physical interstellar trajectory is not automatically a Tyrm tunnel. The actual route topology, persistence, reactivation and exit location remain unresolved.
+
+**Required technology:** Physical travel along such a route would require a space-traversable human TBM. This extends the existing additive tunnel-stabilization machine, not a new ability to create arbitrary space-time routes. Proposed implementation: a sealed, pressure-rated, self-contained Traverse vessel capable of vacuum operation and independent maneuvering, geological/temporal passage reinforcement, and Quantum Memory Vault navigation. A route needs a viable aperture and historical/spatial reference; the Vault cannot guarantee either. A surface-only TBM is insufficient. No faster-than-light propulsion, unlimited range, exact engine, or independent spatial time travel is established.
+
+**Narrative proposal:** The final backward expedition could leave Meridian Prime and discover an earlier accessible history of the lost host planet. Encountering a surviving version does not undo the destruction in Genesis's source history. Whether the fellowship actually reaches it, whether it is inhabited, and whether the return remains possible are open.
+
+See [Seven Ages: Breach Horizons](seven-ages-breach-horizons.md) for the approved First Age direction.
+
 ## 6. Remaining decisions
 
 - Exact origin world and whether the Genesis individual is the literal first Tyrm or first Core-producing early Tyrm.
 - Cause of origin-planet destruction, extent of the surviving Core fragment or body, transit duration, stellar and planetary capture mechanisms, survival of associated organisms.
 - Whether the exposed Core was historically named Genesis Spire; shape and residual temporal effects at the impact site; whether and how the local symbiotic ecosystem recovered.
 - Impact date, geography, pressure history, burial duration, fertility timeline, and indigenous life at arrival.
-- Whether impact itself coincides with a breach and whether any of the seven landmark horizons involves the impact or later rediscovery.
+- Precise First Age breach event, the relationship of planetary destruction to it, and whether impact or later rediscovery belongs to another landmark horizon.
+- Whether ancestral tunnels remain physically accessible, how they span separated planetary locations, and design/limits of the required space-traversable TBM.
 - Which Meridian Prime history contains Genesis; how and when access was severed; whether any modern Core is identical to Genesis.
 - Exact mechanisms of ancestral information preservation and Cartographer's proposed use.
 
@@ -85,6 +102,6 @@ The Cartographer may believe Genesis is an original reference against which desc
 
 [Approved Tyrm concept](tyrm-temporal-ecology-concept-review.md) · [Seven Ages framework](seven-ages-breach-horizons.md) · [Master archive](README.md)
 
-**Revision history:** v1.0 proposed a living Tyrm surviving impact as a Spire. v1.1 supersedes this: Genesis was an already formed Core from a destroyed planet, wandered through deep space, was captured by the star and then Meridian Prime, and remained partially exposed after impact. The biological Spire distinction is preserved; cultural naming and ecological survival remain under review.
+**Revision history:** v1.0 proposed a living Tyrm surviving impact as a Spire. v1.1 supersedes this: Genesis was an already formed Core from a destroyed planet, wandered through deep space, was captured by the star and then Meridian Prime, and remained partially exposed after impact. The biological Spire distinction is preserved; cultural naming and ecological survival remain under review. v1.2 establishes the First Age as pre-Meridian prehistory, the theoretical ancestral host-world route, and the requirement for a space-traversable TBM.
 
 **Guiding image:** A world dies. Its buried inheritance crosses the darkness between stars and falls upon another world. The animal is long dead, but its legacy has not ended.
