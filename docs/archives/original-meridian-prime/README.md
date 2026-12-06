@@ -17,12 +17,13 @@
 | MP-ORIGINAL-006 | 12–13 | The Reference Frame; Home | [Manuscript 06 — Chapters 12–13](manuscript-06-chapters-12-13.md) | Received 2026-12-06 |
 | MP-ORIGINAL-007 | 14–15 | The Palindrome; Retrograde | [Manuscript 07 — Chapters 14–15](manuscript-07-chapters-14-15.md) | Received 2026-12-06 |
 | MP-ORIGINAL-008 | 16–17 | The Family Moto; Ghost in the Machine | [Manuscript 08 — Chapters 16–17](manuscript-08-chapters-16-17.md) | Received 2026-12-06 |
+| MP-ORIGINAL-009 | 18 | Constraint | [Manuscript 09 — Chapter 18](manuscript-09-chapter-18.md) | Received 2026-12-06 |
 
-Chapters 18–26: not yet supplied. Do not invent or reconstruct missing manuscript text.
+Chapters 19–26: not yet supplied. Do not invent or reconstruct missing manuscript text.
 
 ## The Book of Tenet — companion archive
 
-[The Book of Tenet: Possible Interpretations Companion Archive](the-book-of-tenet-possible-interpretations.md) (MP-TENET-INTERPRETATIONS) collects the mythology, chapter analysis, competing hypotheses and prediction ledger through chapters 01–17. The creator's working title is The Book of Tenet. The companion is speculative development apocrypha, separate from the verbatim historical manuscript; extend it as new tranches arrive.
+[The Book of Tenet: Possible Interpretations Companion Archive](the-book-of-tenet-possible-interpretations.md) (MP-TENET-INTERPRETATIONS) collects the mythology, chapter analysis, competing hypotheses and prediction ledger through chapters 01–18. The creator's working title is The Book of Tenet. The companion is speculative development apocrypha, separate from the verbatim historical manuscript; extend it as new tranches arrive.
 
 ## Search index
 
@@ -51,6 +52,8 @@ Chapters 18–26: not yet supplied. Do not invent or reconstruct missing manuscr
 - The Palindrome / Retrograde / closed paths / backstep / seven-minute future timestamp / RETURN — SUCCESSFUL / YOU’VE ALREADY STAYED / apparent duplicate Tenet / out-of-phase hands / welding visor / Veil of the Witness / time wars / deep-field satellite trackers / relay stations / grandfather paradox / Eternal Ancestor / Palindromic Line / messages to son / Letters Before the Birth (hypotheses labeled in companion)
 
 - The Family Moto / Ghost in the Machine / repeatable geometry / built until they held / Time Boring Machine / TBM / segmented body / smooth tapered extrusion nozzle / crucible / partially melted crystalline regolith / light cone / INJECTION VECTOR — READY / temporal injection / sector-wide stabilization / validation into existence / Worm That Wrote the World / Great Narrowing / First Meridian / seven independent anchors (hypotheses labeled in companion)
+
+- Constraint / anti-life / absence of change / structural anchor / Thomas Noctsid / operator ID / extrusion head wear / silent warning / preselected light cone / continued line extension / Worm That Would Not Stop / dormant encrypted channels / son responses / Children of Every Tomorrow / Margin of Life / Perfect Death (hypotheses labeled in companion)
 
 ## Archival rules
 
