@@ -35,6 +35,14 @@ Chapters 01–20 are archived consecutively, including the supplied epilogue. Ch
 
 Search aliases: Proposal I / Proposal 1 / Epic Development Proposal I / The Voyage of the Seventh Horizon / The Beast That Built the Mountain / The Seven Drownings of Aquapolis / curated epic interpretation / MP-EPIC-PROPOSAL-I. Keep future proposals separate; the manuscript and companion are historical source and exploratory archive respectively.
 
+## Concept reviews — Epic Development Proposal II
+
+| Review ID | Document | Scope | Status |
+|---|---|---|---|
+| MP-TYRM-001 | [The Tyrm — Living Ark and Temporal Ecology](tyrm-temporal-ecology-concept-review.md) | Colonial biology, Causal Worms, Tyrmfall, symbiosis, Genesis Core, temporal passages, Grounded Tyrm, Spire hypothesis, anti-life | Finalized for creator review / sandbox / non-canon |
+
+Search aliases: Tyrm, Trym, Time Wyrm, Time Worm, Causal Worm, Tyrmfall, Living Ark, hardened siphonophore, Æonotaxites, Aeonotaxites, Chronotroph, Threefold Quickening, chronospermia, Genesis Core, Grounded Tyrm, Causal Decoupling, Spire, Causal Saturation, Proposal II, MP-TYRM-001.
+
 ## Search index
 
 - The Book of Tenet / Book of Tenet / possible interpretations companion archive / MP-TENET-INTERPRETATIONS / Seven Who Were One / Seven Who Became One / Seven Iterations / Apocryphal Traverse / Seven Buried Ages / Chronophage / Eternal Pillar / Longest Dusk / Chronological Aftereffect / Seven Drownings of Aquapolis / Voyage of the Seventh Horizon / Belly of the World
