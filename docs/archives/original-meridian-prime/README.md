@@ -12,19 +12,20 @@
 | MP-ORIGINAL-001 | 01–03 | The Tenet; The Weight of a Crooked Line; The Distance | [Manuscript 01 — Chapters 01–03](manuscript-01-chapters-01-03.md) | Received 2026-12-06 |
 | MP-ORIGINAL-002 | 04–05 | Spire in the Crystal Field; The Spire Effect | [Manuscript 02 — Chapters 04–05](manuscript-02-chapters-04-05.md) | Received 2026-12-06 |
 | MP-ORIGINAL-003 | 06–07 | The Road to Recovery; Frame of Reference | [Manuscript 03 — Chapters 06–07](manuscript-03-chapters-06-07.md) | Received 2026-12-06 |
+| MP-ORIGINAL-004 | 08–09 | Red Flags; The Correction | [Manuscript 04 — Chapters 08–09](manuscript-04-chapters-08-09.md) | Received 2026-12-06 |
 
-Chapters 08–26: not yet supplied. Do not invent or reconstruct missing manuscript text.
+Chapters 10–26: not yet supplied. Do not invent or reconstruct missing manuscript text.
 
 ## The Book of Tenet — companion archive
 
-[The Book of Tenet: Possible Interpretations Companion Archive](the-book-of-tenet-possible-interpretations.md) (MP-TENET-INTERPRETATIONS) collects the mythology, chapter analysis, competing hypotheses and prediction ledger through chapters 01–07. The creator's working title is The Book of Tenet. The companion is speculative development apocrypha, separate from the verbatim historical manuscript; extend it as new tranches arrive.
+[The Book of Tenet: Possible Interpretations Companion Archive](the-book-of-tenet-possible-interpretations.md) (MP-TENET-INTERPRETATIONS) collects the mythology, chapter analysis, competing hypotheses and prediction ledger through chapters 01–09. The creator's working title is The Book of Tenet. The companion is speculative development apocrypha, separate from the verbatim historical manuscript; extend it as new tranches arrive.
 
 ## Search index
 
 - The Book of Tenet / Book of Tenet / possible interpretations companion archive / MP-TENET-INTERPRETATIONS / Seven Who Were One / Seven Who Became One / Seven Iterations / Apocryphal Traverse / Seven Buried Ages / Chronophage / Eternal Pillar / Longest Dusk / Chronological Aftereffect / Seven Drownings of Aquapolis / Voyage of the Seventh Horizon / Belly of the World
 
 - Original Meridian Prime novel / original 26-chapter book / first Meridian Prime manuscript / legacy novel / original manuscript / notes app
-- Time Boring Machine / TBM / time-boring machinery (creator-reported subject of the original novel; not yet present in Chapters 01–07)
+- Time Boring Machine / TBM / time-boring machinery (creator-reported subject of the original novel; not yet present in Chapters 01–09)
 - Tenet Noctsid / Noctsid’s Meridian / The Tenet / The Weight of a Crooked Line / The Distance
 - Khepri-9 / Oort Cloud / ice moons / helium-3 / asteroid belt / iridium / intercontinental superhighway
 - Survey satellites / missing survey fleet / 43-second satellite window / 0.7-degree orbital deviation / two-degree traverse error / wire sight ring / optical level / grade rod / geometric integrity / crooked line
@@ -36,6 +37,8 @@ Chapters 08–26: not yet supplied. Do not invent or reconstruct missing manuscr
 - Seven Witnesses as one being or apocryphal crew (creator-proposed mythic hypotheses; not original manuscript facts)
 
 - The Road to Recovery / Frame of Reference / three-minute clock discrepancy / analog wristwatch / digital clock / second red beacon / Twin Lights / Fata Morgana / 2.5-meter void / 102 meters / 94 meters / 110 meters / crystalline regolith / family photographs / Tenet Contractors Inc. / Seven Frames / Seven Testimonies / Divided Witness (hypotheses labeled in companion)
+
+- Red Flags / The Correction / Twin Lights / 812 meters / 789 meters / 771 meters / 47 percent battery / seven-minute future timestamp / UTV Return Logged / Fuel Transfer Initiated / sister message / original offset / First Reference / Prophecy Engine / Doctrine of Correction / Seven Reports / Voice Before the Word / Uncounted Marker (hypotheses labeled in companion)
 
 ## Archival rules
 
