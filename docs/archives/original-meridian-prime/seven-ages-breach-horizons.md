@@ -1,7 +1,7 @@
 ---
 review_id: MP-EPIC-II-AGES-001
 title: "The Seven Ages: Breach Horizons"
-version: "0.4"
+version: "0.5"
 status: "Provisional Proposal II historical framework / creator review required / non-canon"
 development_track: "Epic Development Proposal II"
 related: [tyrm-temporal-ecology-concept-review.md, genesis-core-biography.md]
@@ -41,6 +41,12 @@ The names below reuse the previously discussed Buried Ages in forward local hist
 | VII. Remnants | A new Tyrm hunt reveals a shallow Core and opens access to otherwise lost worlds. | Survivors recover enough knowledge to assemble the mixed-species ancient Traverse; the expedition discovers earlier horizons in reverse. The modern era is not automatically this age. |
 
 The natural/mechanical distribution is not fixed. Apart from the approved prehistoric setting and ancestral route possibility of Age I, individual event names, settings, civilization identities, causes and consequences remain under review.
+
+## Tyrm population horizons
+
+**CREATOR-APPROVED POPULATION RULE (MP-TYRM-001 v1.8):** Temporal traversal carries significantly elevated individual mortality. Ages can contain flourishing Tyrm populations, genuine local absence, or populations remembered only in myth. True lineage extinction is impossible under the fictional cosmology; subsequent spyhopping may introduce Tyrms into histories where none have been seen for deep time. This is recolonization, not individual resurrection. A return to every age is not guaranteed.
+
+A landmark natural breach may therefore represent the return of Tyrms after a long absence, rather than an unprecedented origin of the species. Cores, Spires, fossils, Looms, and cultural memory can outlast local populations. Civilizations may discover and exploit Cores without encountering living Tyrms. Assigning abundance, absence, return events, and precise mortality rates to particular ages remains under review.
 
 ## The fellowship's backward expedition
 
