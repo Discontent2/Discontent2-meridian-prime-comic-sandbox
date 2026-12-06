@@ -1,7 +1,7 @@
 ---
 review_id: MP-GENESIS-001
 title: "The Genesis Core: Biography of the First Ark"
-version: "1.4"
+version: "1.5"
 date: 2026-12-06
 status: "Creator-approved Proposal II direction; implementation details under review; non-canon"
 development_track: "Epic Development Proposal II"
@@ -12,7 +12,7 @@ tags: [unremembered-world, genesis-core, genesis-spire, celestial-core, exposed-
 # The Genesis Core
 ## Biography of the First Ark
 
-**Review ID:** MP-GENESIS-001 | **Version:** 1.4 | **Scope:** Proposal II only; no main-canon promotion.
+**Review ID:** MP-GENESIS-001 | **Version:** 1.5 | **Scope:** Proposal II only; no main-canon promotion.
 
 ### Creator decision, verbatim
 
@@ -81,9 +81,15 @@ The First Age belongs to prehistory on the original host world, before the celes
 
 Passages derived from the Genesis Tyrm could theoretically connect to its original host planet or an earlier accessible history of it. This is a possible inherited route, not a confirmed continuous tunnel or a guarantee of access. Genesis is a dead Core, not an active tunneler, and its physical interstellar trajectory is not automatically a Tyrm tunnel. The actual route topology, persistence, reactivation and exit location remain unresolved.
 
-**Required technology:** Physical travel along such a route would require a space-traversable human TBM. This extends the existing additive tunnel-stabilization machine, not a new ability to create arbitrary space-time routes. Proposed implementation: a sealed, pressure-rated, self-contained Traverse vessel capable of vacuum operation and independent maneuvering, geological/temporal passage reinforcement, and Quantum Memory Vault navigation. A route needs a viable aperture and historical/spatial reference; the Vault cannot guarantee either. A surface-only TBM is insufficient. No faster-than-light propulsion, unlimited range, exact engine, or independent spatial time travel is established.
+**CREATOR DIRECTION (verbatim):**
 
-**Narrative proposal:** The final backward expedition could leave Meridian Prime and discover an earlier accessible history of the lost host planet. Encountering a surviving version does not undo the destruction in Genesis's source history. Whether the fellowship actually reaches it, whether it is inhabited, and whether the return remains possible are open.
+> Artificial reinforcement can hold strong for at least a decade if it is not compromised by a Tyrm, large meridianquake, or opposing forces that want to restrict, control or destroy travel. The presence of the TBM naturally restricts free travel as it isn't designed to leave the tunnel. On another note travel to the first age would be considered dream travel so space hardiness of a TBM is no longer a prerequisite although pressurization and self contained recycled air are preferable for a TBM just in case you breach into a hostile environment.
+
+**Superseding First Age rule:** The expedition to the First Age of The Unremembered World is dream travel, not a required physical interstellar crossing. The earlier space-traversable TBM requirement is withdrawn. The First Age's historical existence and direct Tyrm-breach association, and Genesis's actual celestial journey, remain intact. Distinguish authentic memory content from hallucination: the creator has not yet specified whether this dream encounter is a faithful ancestral memory, an interpretive reconstruction or a mixture. Do not assert physical arrival, material exchange, intervention in the host planet's history, or a confirmed surviving physical ancestral tunnel through this dream. Exact dream access mechanism, fidelity, hazards and recovery remain under review. The established neurological dream-tunnel risks and rear-operator reversal rule remain applicable where relevant.
+
+A tunnel-bound TBM with preferred pressurization and self-contained recycled air remains suitable for other Traverse operations; independent spacecraft maneuvering is no longer required for Age I. See MP-TYRM-001 v2.0 for reinforced tunnel stability and physical limitations.
+
+**Narrative proposal:** The final backward expedition could encounter The Unremembered World through a dream rather than physically leaving Meridian Prime. Whether the experience contains accurate ancestral memories and whether the fellowship discovers the world's true name remain open. The historical destruction is not reversed.
 
 See [Seven Ages: Breach Horizons](seven-ages-breach-horizons.md) for the approved First Age direction.
 
@@ -94,7 +100,7 @@ See [Seven Ages: Breach Horizons](seven-ages-breach-horizons.md) for the approve
 - Whether the exposed Core was historically named Genesis Spire; shape and residual temporal effects at the impact site; details of local symbiotic ecosystem reestablishment.
 - Impact date, geography, pressure history, burial duration, fertility timeline, and indigenous life at arrival.
 - Precise First Age breach event, the relationship of planetary destruction to it, and whether impact or later rediscovery belongs to another landmark horizon.
-- Whether ancestral tunnels remain physically accessible, how they span separated planetary locations, and design/limits of the required space-traversable TBM.
+- First Age dream access, fidelity, provenance and recovery; whether any physical ancestral passage survives is separate and unconfirmed.
 - Which Meridian Prime history contains Genesis; how and when access was severed; whether any modern Core is identical to Genesis.
 - Exact mechanisms of ancestral information preservation and Cartographer's proposed use.
 
@@ -107,5 +113,7 @@ See [Seven Ages: Breach Horizons](seven-ages-breach-horizons.md) for the approve
 **v1.3:** Creator approved The Unremembered World as the designation for Genesis’s original host planet; its actual name remains a possible revelation for the Seven Witnesses.
 
 **v1.4:** Creator established temporal-stasis preservation and impact-fracture reanimation, indigenous pre-impact Causal Worms and fictional time crystals, and Genesis as the catalyst for megalithic Tyrms. Alpha-grade potency is required for successful Threefold Quickening together with all three lineages; see MP-TYRM-001 v1.7. Exact potency thresholds and individual symbiont origins remain open.
+
+**v1.5:** First Age travel is now dream travel; earlier physical interstellar expedition and space-capable TBM requirement superseded. Preferred pressurization and self-contained recycled air retained. The Unremembered World remains historical; dream fidelity and access mechanism are unresolved.
 
 **Guiding image:** A world dies. Its buried inheritance crosses the darkness between stars and falls upon another world. The animal is long dead, but its legacy has not ended.
