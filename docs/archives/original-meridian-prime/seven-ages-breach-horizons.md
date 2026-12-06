@@ -1,7 +1,7 @@
 ---
 review_id: MP-EPIC-II-AGES-001
 title: "The Seven Ages: Breach Horizons"
-version: "0.5"
+version: "0.6"
 status: "Provisional Proposal II historical framework / creator review required / non-canon"
 development_track: "Epic Development Proposal II"
 related: [tyrm-temporal-ecology-concept-review.md, genesis-core-biography.md]
@@ -10,25 +10,31 @@ tags: [unremembered-world, seven-ages, buried-ages, breach-horizons, core-discov
 
 # The Seven Ages: Breach Horizons
 
-**Status:** Development proposal, not an approved chronology. Companion to MP-TYRM-001 and MP-GENESIS-001 v1.3. The First Age is approved as pre-Meridian prehistory; the other six age assignments remain provisional.
+**Status:** Development proposal, not an approved chronology. Companion to MP-TYRM-001 v1.8 and MP-GENESIS-001 v1.4. The First Age is approved as pre-Meridian prehistory; the other six age assignments remain provisional.
 
 ## Creator direction
 
 > No core is ever truly depleted. But I suggest the seven ages be in tune with major breach events that coincide with the discovery of a core by natural or mechanical means. Historically the most likely reason for a  breach was result of a shallow core being hunted by a Tyrm.
 
-The persistent potency and natural hunting principles are recorded in the approved Tyrm development dossier. The seven specific age assignments below are assistant proposals for review.
+The persistent potency and natural hunting principles are recorded in the approved Tyrm development dossier. The individual breach assignments below are proposals for review, except for the approved First Age setting.
 
 ## Governing model
 
-An age is distinguished by a major breach/discovery horizon, not necessarily a global geological interval or a fixed number of years. A major breach brings a Core into a civilization's accessible geography or knowledge, opens a route to another age/history, or substantially changes the existing network of accessible histories. A major horizon can begin a new age and close the preceding one; an individual breach does not automatically define an age.
+**CREATOR-APPROVED GOVERNING RULE (verbatim):**
 
-A natural hunt occurs when a wild Tyrm seeks a shallow Core and its crystal-bearing deposits, inadvertently opens or exposes a temporal passage, and reveals evidence of the Core. A Core can be accessible without being particularly potent or fertile. A mechanical discovery may reveal an existing passage, reactivate a previously accessible interface, or destabilize Core-associated strata; the exact mechanism remains open. Ordinary excavation is not sufficient by itself to guarantee temporal transit. Natural hunting is the leading historical cause, not the exclusive cause. A Core discovery and breach need not occur in a rigid order.
+> The seven ages are still directly tied to Tyrm breach whether the inhabitants of that time know it or not.
+
+Each of the Seven Ages is directly associated with a significant Tyrm breach. This is an objective historical relationship in Proposal II, not contingent upon inhabitants witnessing the animal, recognizing the breach, discovering a Core, or understanding temporal ecology. Mechanical discoveries and interventions may expose, exploit, reopen or destabilize a Tyrm-derived route; they do not qualify as independent non-Tyrm origins for the seven defining horizons. The exact event and relationship between the original breach and later intervention remain subject to review. A Tyrm may pass through without establishing a resident population. An age of mythic absence is therefore compatible with a Tyrm breach.
+
+An age is distinguished by a major Tyrm-breach horizon, not necessarily a global geological interval or a fixed number of years. A major breach can bring a Core into a civilization's accessible geography or knowledge, open a route to another age/history, or substantially change the existing network of accessible histories, whether or not anyone recognizes the event. A major horizon can begin a new age and close the preceding one; an individual breach does not automatically define an age.
+
+A natural hunt occurs when a wild Tyrm seeks a shallow Core and its crystal-bearing deposits, inadvertently opens or exposes a temporal passage, and reveals evidence of the Core. A Core can be accessible without being particularly potent or fertile. A mechanical discovery may reveal an existing passage, reactivate a previously accessible interface, or destabilize Core-associated strata; the exact mechanism remains open. Ordinary excavation is not sufficient by itself to guarantee temporal transit. Natural shallow-Core hunting is the leading historical cause of Tyrm breaches, not the exclusive Tyrm behavior or circumstance capable of producing one. A Core discovery and breach need not occur in a rigid order.
 
 A breach is an opening, not automatically a disaster. Its closure may leave a Loom, cause Severance, or contribute to a physical catastrophe. The histories may remain in existence after losing access. A Core is the dead, mineralized subterranean Tyrm, not an arbitrary portal or a living Spire. It never becomes truly depleted, although its usable potency may diminish.
 
 ## Proposed seven landmark horizons
 
-The names below reuse the previously discussed Buried Ages in forward local historical order for convenience. The ancient fellowship encounters their evidence in reverse. **CREATOR-APPROVED STRUCTURAL RULE:** The Seven Ages represent seven significant breach events involving a potentially smaller number of distinct Cores, not the discovery of seven separate Cores. A single Core may be discovered, exploited, lost and rediscovered across multiple ages. The number of distinct Cores and their event assignments remain open. These are seven remembered major horizons, not the total number of breaches, Tyrms or mutually exclusive histories. Their chronology and association with existing mythic names remain open.
+The names below reuse the previously discussed Buried Ages in forward local historical order for convenience. The ancient fellowship encounters their evidence in reverse. **CREATOR-APPROVED STRUCTURAL RULE:** The Seven Ages represent seven significant breach events involving a potentially smaller number of distinct Cores, not the discovery of seven separate Cores. A single Core may be discovered, exploited, lost and rediscovered across multiple ages. The number of distinct Cores and their event assignments remain open. These are seven selected major horizons, not necessarily remembered by contemporary inhabitants, and not the total number of breaches, Tyrms or mutually exclusive histories. Their chronology and association with existing mythic names remain open.
 
 | Age opened | Proposed landmark discovery / breach | Proposed aftermath and story opportunity |
 |---|---|---|
@@ -36,11 +42,11 @@ The names below reuse the previously discussed Buried Ages in forward local hist
 | II. Giants | A Tyrm hunts a shallow Core amid immense primordial ecosystems. | Natural migrations become visible in the landscape; early peoples may later mythologize giant creatures and sacred remains. |
 | III. Iron | Excavators discover a Core-associated passage previously produced by natural activity. Mechanical intervention opens or exposes a major crossing. | Civilizations develop organized traversal, route engineering and trade. Exact builders and historical technology lineage remain unassigned. |
 | IV. Glass | Another Tyrm-driven shallow-Core breach reveals a crystal-rich historical region. | Prosperity and experimentation with permanent stabilization; the risk of Causal Saturation becomes apparent. The apparent perfect civilization is a proposed encounter, not a dated fact. |
-| V. Ash | A mechanically exploited Core-associated route suffers a major breach/connection crisis. | Rival access claims, Time Wars, and catastrophic Severance. The war's exact origin and date remain open. |
+| V. Ash | A Tyrm breach is directly associated with a mechanically exploited route and major connection crisis. | Rival access claims, Time Wars, and catastrophic Severance. The war's exact origin and date remain open. |
 | VI. Drowned | A coastal or submerged shallow Core is revealed through a Tyrm hunt. | Flood or loss of access becomes associated with a version of Aquapolis; possible rescue, exchange, or isolation stories. Do not identify this with the established A-30 catastrophe. |
 | VII. Remnants | A new Tyrm hunt reveals a shallow Core and opens access to otherwise lost worlds. | Survivors recover enough knowledge to assemble the mixed-species ancient Traverse; the expedition discovers earlier horizons in reverse. The modern era is not automatically this age. |
 
-The natural/mechanical distribution is not fixed. Apart from the approved prehistoric setting and ancestral route possibility of Age I, individual event names, settings, civilization identities, causes and consequences remain under review.
+The distribution of natural breach circumstances and associated mechanical discoveries or interventions is not fixed; all seven horizons must be directly tied to Tyrm breaches. Apart from the approved prehistoric setting and ancestral route possibility of Age I, individual event names, settings, civilization identities, causes and consequences remain under review.
 
 ## Tyrm population horizons
 
@@ -72,7 +78,7 @@ The original world’s destruction is accepted as associated with the proposed f
 - Can an ancestral passage be located and traversed by a space-capable TBM, and what are the vehicle’s operational limits?
 - Should each of the seven ages begin at a breach, end at a breach, or be a named interval between remembered horizons? The table uses opening horizons provisionally.
 - Are the seven horizons part of one remembered cultural chronology, or compiled from different histories?
-- Which events are natural hunts, mechanical discoveries, or combinations?
+- Which Tyrm behaviors or circumstances produce the defining breaches, and which are subsequently discovered or affected by mechanical intervention?
 - Which discoveries produce prosperity, migration, contact, Severance or disaster?
 - How do the named age traditions relate to the Seven Witnesses without establishing a one-to-one identity prematurely?
 
