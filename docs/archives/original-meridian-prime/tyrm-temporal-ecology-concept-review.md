@@ -1,7 +1,7 @@
 ---
 review_id: MP-TYRM-001
 title: "The Tyrm — Living Ark and Temporal Ecology"
-version: "2.0"
+version: "2.1"
 creator_review: "Eight foundational categories and nine additional developments approved for Proposal II on 2026-12-06"
 date: 2026-12-06
 status: "Creator-approved Proposal II development / sandbox / not promoted to canon"
@@ -14,7 +14,7 @@ tags: [temporal-extinction, mythic-rarity, temporal-mortality, chronal-spyhoppin
 # The Tyrm
 ## Living Ark and Temporal Ecology
 
-**Review ID:** MP-TYRM-001 | **Version:** 2.0 | **Status:** Creator-approved for Proposal II development; not main canon.
+**Review ID:** MP-TYRM-001 | **Version:** 2.1 | **Status:** Creator-approved for Proposal II development; not main canon.
 
 **Core proposition:** A Tyrm is a wild, mineral-armored, siphonophore-like colonial animal and living ark. It feeds on time crystals and inadvertently creates passages between ages and branching histories. Its death carries the biological inheritance necessary for a new Core: a dead, subterranean mineralized Tyrm supporting an ecological succession after deep-time burial. A Spire is a rare, partially mineralized, immobilized Tyrm capable of defending itself through extreme temporal confusion; withdrawal is the offending organism’s only defense. Given deep time, appropriate resources and obligate symbiosis, a Causal Worm lineage can produce another viable Tyrm. Creation is an unintended consequence of its existence.
 
@@ -236,7 +236,15 @@ A living Tyrm's body is not a feasible passage. Traversal is limited to the tunn
 
 **TBM restriction:** The TBM is designed to remain in the tunnel; its physical presence naturally restricts free movement. This is a practical bottleneck rather than a repeal of bidirectional physical permeability. Exact clearance, passing arrangements and deliberate blockade methods remain open. Pressurization and self-contained recycled air are preferred for hostile breach environments, not universal mandatory equipment. Independent spacecraft capability is no longer a First Age prerequisite.
 
-**Superseding First Age rule:** The expedition to the First Age of The Unremembered World is dream travel, not a required physical interstellar crossing. The earlier space-traversable TBM requirement is withdrawn. The First Age's historical existence and direct Tyrm-breach association, and Genesis's actual celestial journey, remain intact. Distinguish authentic memory content from hallucination: the creator has not yet specified whether this dream encounter is a faithful ancestral memory, an interpretive reconstruction or a mixture. Do not assert physical arrival, material exchange, intervention in the host planet's history, or a confirmed surviving physical ancestral tunnel through this dream. Exact dream access mechanism, fidelity, hazards and recovery remain under review. The established neurological dream-tunnel risks and rear-operator reversal rule remain applicable where relevant.
+**Approved First Age rule — Composite Dream:**
+
+> Composite dream assembled from Transgenerational epigenetic inheritance
+
+The First Age of The Unremembered World is encountered through a Composite Dream assembled from transgenerational epigenetically inherited memory material. This is a fictional extension of Tyrm biology: inherited ancestral memory fragments are interwoven with the dreaming Tyrm's own interpretations and hallucinations. The dream is not a literal recording, a newly created world, or physical travel to the original host planet. The actual historical world, its defining Tyrm breach, and Genesis's celestial journey remain real within the setting. No space-traversable TBM is required.
+
+**Preferred implementation, not an additional creator ruling:** Mnemoproteins, already approved as functional prion-like structures involved in memory and colonial coordination, may participate in the preservation and expression of inherited memory alongside epigenetic regulation. Do not equate prion-like inheritance with epigenetic inheritance generally, or claim that real epigenetics transmits detailed autobiographical memories. The exact carriers, transmission via reproductive stages and/or Core symbionts, persistence across generations, degree of distortion, and dream-access mechanism remain open. The Genesis Core's stasis inclusions may offer an independent ancestral evidence source, but are not established as necessary for the dream.
+
+The Seven Witnesses can potentially recognize real historical fragments without being able to certify every detail. Discovering the planet's actual name remains a narrative possibility, not a confirmed outcome. The existing dream-tunnel risks and rear-operator reversal rule remain applicable where relevant; no immunity or physical intervention in the First Age is granted.
 
 ### The Long Dream and Chronal Spyhopping
 
@@ -455,6 +463,8 @@ The creator's preceding explicit directions on native Meridian Prime Causal Worm
 - v1.9: Creator established physically bidirectional exchange with severe practical travel limitations, months-long TBM transit, Vault branch interpretation, natural collapse usually within weeks, and prohibition of feasible traversal through the Tyrm itself. Reconciliation of travel and collapse timescales remains open. No main-canon promotion.
 
 - v2.0: Creator established conditional decade-or-longer artificial reinforcement, Tyrm/Meridianquake/opposition failure hazards, tunnel-bound TBM access restriction, preferred pressurization and recycled air, and dream travel to Age I superseding space-traversable TBM requirement. Dream fidelity and detailed engineering remain open. No main-canon promotion.
+
+- v2.1: Creator selected the Composite Dream assembled from transgenerational epigenetic inheritance for First Age dream travel. Mnemoprotein contribution and exact memory transmission remain proposed. No main-canon promotion.
 
 **Final guiding principle:** The Tyrm is an animal, not a god, machine or obedient vessel. At every scale it depends upon cooperation, variation and competition. Its death can make another world traversable. A Core is a dead, mineralized subterranean Tyrm; a Spire is a rare immobilized, partially mineralized Tyrm that can still defend itself. Anti-life is the danger of denying a world the ability to change.
 
