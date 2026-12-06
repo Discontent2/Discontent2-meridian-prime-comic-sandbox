@@ -1,18 +1,18 @@
 ---
 review_id: MP-GENESIS-001
 title: "The Genesis Core: Biography of the First Ark"
-version: "1.2"
+version: "1.3"
 date: 2026-12-06
 status: "Creator-approved Proposal II direction; implementation details under review; non-canon"
 development_track: "Epic Development Proposal II"
 related: [tyrm-temporal-ecology-concept-review.md, seven-ages-breach-horizons.md]
-tags: [genesis-core, genesis-spire, celestial-core, exposed-core, destroyed-origin-planet, stellar-capture, first-ark, interstellar-time-crystal-meteorite, impact, panspermia, chronospermia, causal-phylogeny, tyrm, tyrmfall, living-ark, meridian-prime, severed-genesis, seven-witnesses, proposal-ii]
+tags: [unremembered-world, genesis-core, genesis-spire, celestial-core, exposed-core, destroyed-origin-planet, stellar-capture, first-ark, interstellar-time-crystal-meteorite, impact, panspermia, chronospermia, causal-phylogeny, tyrm, tyrmfall, living-ark, meridian-prime, severed-genesis, seven-witnesses, proposal-ii]
 ---
 
 # The Genesis Core
 ## Biography of the First Ark
 
-**Review ID:** MP-GENESIS-001 | **Version:** 1.2 | **Scope:** Proposal II only; no main-canon promotion.
+**Review ID:** MP-GENESIS-001 | **Version:** 1.3 | **Scope:** Proposal II only; no main-canon promotion.
 
 ### Creator decision, verbatim
 
@@ -26,7 +26,7 @@ The revised origin is an already formed celestial Core, not a complete living Ty
 
 ## 1. Identity and origin
 
-**Approved direction:** Genesis is the biologically ancestral Core in the Tyrm lineage, not necessarily the chronologically oldest occurrence. The first Tyrm arose naturally through the ancestors of Causal Worms, Æonotaxites and Chronotrophs, possibly following panspermia of earlier life. Its ancestral symbiotic habitat preceded the existence of true Cores. The preferred environment combines a primordial ocean and mineral-rich strata beneath it. The world of origin is not identified.
+**Approved direction:** Genesis is the biologically ancestral Core in the Tyrm lineage, not necessarily the chronologically oldest occurrence. The first Tyrm arose naturally through the ancestors of Causal Worms, Æonotaxites and Chronotrophs, possibly following panspermia of earlier life. Its ancestral symbiotic habitat preceded the existence of true Cores. The preferred environment combines a primordial ocean and mineral-rich strata beneath it. **CREATOR-APPROVED DESIGNATION:** The original host planet is called **The Unremembered World**. Its actual historical name remains unknown and reserved for possible discovery by the Seven Witnesses. The designation is not its confirmed native name.
 
 **Creator direction:** Genesis formed on its original planet before that world was destroyed. The celestial Core survived the destruction, wandered through deep space, was captured by the star of Meridian Prime, and subsequently by the planet itself. It impacted Meridian Prime and initially remained partially exposed. It was not a full Tyrm.
 
@@ -89,7 +89,7 @@ See [Seven Ages: Breach Horizons](seven-ages-breach-horizons.md) for the approve
 
 ## 6. Remaining decisions
 
-- Exact origin world and whether the Genesis individual is the literal first Tyrm or first Core-producing early Tyrm.
+- The Unremembered World’s actual historical name, location and whether the Genesis individual is the literal first Tyrm or first Core-producing early Tyrm.
 - Cause of origin-planet destruction, extent of the surviving Core fragment or body, transit duration, stellar and planetary capture mechanisms, survival of associated organisms.
 - Whether the exposed Core was historically named Genesis Spire; shape and residual temporal effects at the impact site; whether and how the local symbiotic ecosystem recovered.
 - Impact date, geography, pressure history, burial duration, fertility timeline, and indigenous life at arrival.
@@ -103,5 +103,7 @@ See [Seven Ages: Breach Horizons](seven-ages-breach-horizons.md) for the approve
 [Approved Tyrm concept](tyrm-temporal-ecology-concept-review.md) · [Seven Ages framework](seven-ages-breach-horizons.md) · [Master archive](README.md)
 
 **Revision history:** v1.0 proposed a living Tyrm surviving impact as a Spire. v1.1 supersedes this: Genesis was an already formed Core from a destroyed planet, wandered through deep space, was captured by the star and then Meridian Prime, and remained partially exposed after impact. The biological Spire distinction is preserved; cultural naming and ecological survival remain under review. v1.2 establishes the First Age as pre-Meridian prehistory, the theoretical ancestral host-world route, and the requirement for a space-traversable TBM.
+
+**v1.3:** Creator approved The Unremembered World as the designation for Genesis’s original host planet; its actual name remains a possible revelation for the Seven Witnesses.
 
 **Guiding image:** A world dies. Its buried inheritance crosses the darkness between stars and falls upon another world. The animal is long dead, but its legacy has not ended.
