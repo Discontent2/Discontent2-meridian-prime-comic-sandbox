@@ -1,7 +1,7 @@
 ---
 review_id: MP-TYRM-001
 title: "The Tyrm — Living Ark and Temporal Ecology"
-version: "1.8"
+version: "1.9"
 creator_review: "Eight foundational categories and nine additional developments approved for Proposal II on 2026-12-06"
 date: 2026-12-06
 status: "Creator-approved Proposal II development / sandbox / not promoted to canon"
@@ -14,7 +14,7 @@ tags: [temporal-extinction, mythic-rarity, temporal-mortality, chronal-spyhoppin
 # The Tyrm
 ## Living Ark and Temporal Ecology
 
-**Review ID:** MP-TYRM-001 | **Version:** 1.8 | **Status:** Creator-approved for Proposal II development; not main canon.
+**Review ID:** MP-TYRM-001 | **Version:** 1.9 | **Status:** Creator-approved for Proposal II development; not main canon.
 
 **Core proposition:** A Tyrm is a wild, mineral-armored, siphonophore-like colonial animal and living ark. It feeds on time crystals and inadvertently creates passages between ages and branching histories. Its death carries the biological inheritance necessary for a new Core: a dead, subterranean mineralized Tyrm supporting an ecological succession after deep-time burial. A Spire is a rare, partially mineralized, immobilized Tyrm capable of defending itself through extreme temporal confusion; withdrawal is the offending organism’s only defense. Given deep time, appropriate resources and obligate symbiosis, a Causal Worm lineage can produce another viable Tyrm. Creation is an unintended consequence of its existence.
 
@@ -217,6 +217,18 @@ Each Tyrm has **one Chronolith**, a crystal-concentrating Core-seed organ. It ac
 | Severance | Loss of physical connection, gradually or catastrophically; it can strand travelers without annihilating the unreachable world. |
 
 Natural closure may leave a Loom, fade entirely, or leave geological and biological traces. Catastrophic termination of artificial networks may sever previously linked ages and produce local physical disaster. Exact failure mechanisms remain proposed. Do not treat every Chrono-Loom as proven Tyrm activity or every historical catastrophe as Severance.
+
+### Physical permeability, travel duration and collapse
+
+**CREATOR DIRECTION (verbatim):**
+
+> Matter and organisms can cross freely but the  travel time naturally prohibits most crossings I could take months in a TBM to negotiate a tunnel and a quantum memory vault to interpret branch destinations so free travel would probably result in death or one way travel, collapse is almost always guaranteed within weeks. One cannot feasibly travel through a Tyrm only through the tunnels proceeding it current location.
+
+Physical passages permit matter and organisms to move in either direction; this is physical permeability, not practical free transit. Most unaided crossings are prevented by travel duration, navigation, survival requirements and collapse. A TBM journey through a tunnel may take months, with a Quantum Memory Vault needed to interpret branch destinations. Ordinary unsupported exploration would probably result in death or one-way travel. Natural collapse is almost always expected within weeks, not a universal exact deadline. No particular time reference for the weeks or months has yet been fixed.
+
+A living Tyrm's body is not a feasible passage. Traversal is limited to the tunnels associated with its current location, interpreted provisionally as the already excavated passages leading up to/behind the animal; the creator's exact wording above is retained pending confirmation of orientation. The animal is not itself a vehicle, a portal one can pass through, or a controllable guide.
+
+**Critical open engineering constraint:** A months-long journey ordinarily exceeds the natural weeks-long passage life. The established additive TBM reinforcement is a plausible way to prolong local passage viability, but whether and how it can sustain a complete route, preserve the entrance behind the crew or permit safe return remains unresolved. Do not silently assume different clocks, guaranteed stabilization, progressive renewal or an immortal tunnel. Rare longer-lived routes remain possible. The Vault interprets branch destinations; it does not guarantee reachability or physically maintain a passage. No new traversal mechanism has been approved here.
 
 ### The Long Dream and Chronal Spyhopping
 
@@ -431,6 +443,8 @@ The creator's preceding explicit directions on native Meridian Prime Causal Worm
 - v1.7: Recorded nine additional creator approvals, indigenous Causal Worms, stasis-fracture reanimation, lamprey-like feeding and migration, Long Dream, memory/dream passage distinction, Alpha potency and single Chronolith, Chronovore, Mnemoproteins, Crooked Dream and afflicted Cores. Unselected proposals and detailed mechanisms remain under review. No main-canon promotion.
 
 - v1.8: Creator established elevated mortality risk from temporal traversal, fluctuating abundance across ages and impossible true lineage extinction despite local absence. Exact demographic mechanisms remain under review. No main-canon promotion.
+
+- v1.9: Creator established physically bidirectional exchange with severe practical travel limitations, months-long TBM transit, Vault branch interpretation, natural collapse usually within weeks, and prohibition of feasible traversal through the Tyrm itself. Reconciliation of travel and collapse timescales remains open. No main-canon promotion.
 
 **Final guiding principle:** The Tyrm is an animal, not a god, machine or obedient vessel. At every scale it depends upon cooperation, variation and competition. Its death can make another world traversable. A Core is a dead, mineralized subterranean Tyrm; a Spire is a rare immobilized, partially mineralized Tyrm that can still defend itself. Anti-life is the danger of denying a world the ability to change.
 
