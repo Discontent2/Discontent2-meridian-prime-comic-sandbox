@@ -1,7 +1,7 @@
 ---
 review_id: MP-TYRM-001
 title: "The Tyrm — Living Ark and Temporal Ecology"
-version: "1.5"
+version: "1.6"
 creator_review: "All eight review categories approved for Proposal II development on 2026-12-06"
 date: 2026-12-06
 status: "Creator-approved Proposal II development / sandbox / not promoted to canon"
@@ -14,7 +14,7 @@ tags: [tyrm, trym, time-wyrm, time-worm, causal-worm, tyrmfall, living-ark, siph
 # The Tyrm
 ## Living Ark and Temporal Ecology
 
-**Review ID:** MP-TYRM-001 | **Version:** 1.5 | **Status:** Creator-approved for Proposal II development; not main canon.
+**Review ID:** MP-TYRM-001 | **Version:** 1.6 | **Status:** Creator-approved for Proposal II development; not main canon.
 
 **Core proposition:** A Tyrm is a wild, mineral-armored, siphonophore-like colonial animal and living ark. It feeds on time crystals and inadvertently creates passages between ages and branching histories. Its death carries the biological inheritance necessary for a new Core: a dead, subterranean mineralized Tyrm supporting an ecological succession after deep-time burial. A Spire is a rare, partially mineralized, immobilized Tyrm capable of defending itself through extreme temporal confusion; withdrawal is the offending organism’s only defense. Given deep time, appropriate resources and obligate symbiosis, a Causal Worm lineage can produce another viable Tyrm. Creation is an unintended consequence of its existence.
 
@@ -77,7 +77,7 @@ Visual direction: immense segmented body, hard articulated biomineral plates, or
 
 The first naturally evolved proto-Core ecosystem predates Tyrmfall-derived Cores biologically; “proto-Core” here means a precursor habitat, not a true Core under the revised mineralized-Tyrm definition. Later Tyrms can carry this ecology into historically earlier branches. An ecosystem may therefore be earlier by local calendar age while younger in biological ancestry.
 
-**APPROVED FOR PROPOSAL II:** Genesis is the biologically ancestral Core; the creator approved the Genesis biography direction and established its arrival on Meridian Prime as an interstellar time-crystal meteorite that existed first as a Spire. The living Spire later died, was buried under sufficient pressure, and mineralized into a Core. See [MP-GENESIS-001: The Genesis Core — Biography of the First Ark](genesis-core-biography.md). The first Tyrm evolved naturally. Under the new Core definition, a proto-Core that preceded the first Tyrm is an ancestral symbiotic habitat, not necessarily a mineralized Tyrm. **OPEN:** Whether Genesis is the mineralized remains of that first Tyrm, an early descendant, or another biologically ancestral Core; its exact impact location, present accessibility, precise individual pedigree and chronological relationship to other Cores are not established. The impact on Meridian Prime is established for Proposal II. Do not impose a bootstrap paradox.
+**APPROVED FOR PROPOSAL II:** Genesis is the biologically ancestral Core. The creator revised its arrival: an already formed celestial Core survived destruction of its original planet, wandered through deep space, was captured by Meridian Prime's star and subsequently by the planet, impacted, and initially remained partially exposed. It was not a full Tyrm. The previous living impact-Spire interpretation is superseded. Preferred nomenclature: an exposed Core rather than a true living Spire. Its potency half-life began at initial postmortem mineralization on the original world; later burial does not automatically reset it. See [MP-GENESIS-001: The Genesis Core — Biography of the First Ark](genesis-core-biography.md). The first Tyrm evolved naturally. Under the new Core definition, a proto-Core that preceded the first Tyrm is an ancestral symbiotic habitat, not necessarily a mineralized Tyrm. **OPEN:** Whether Genesis is the mineralized remains of that first Tyrm, an early descendant, or another biologically ancestral Core; its exact impact location, present accessibility, precise individual pedigree and chronological relationship to other Cores are not established. The impact on Meridian Prime is established for Proposal II. Do not impose a bootstrap paradox.
 
 ## 4. Three indispensable lineages
 
@@ -319,7 +319,7 @@ The creator explicitly approved all eight checklist categories for **Proposal II
 
 - [ ] Exact Causal Worm embryology, zooid budding, reproductive triggers, timescales and anatomical specifications.
 - [ ] Whether extreme environmental conditions can prevent a Tyrmfall from producing a Core; preserve the creator's stated successful succession premise.
-- [x] Genesis arrived on Meridian Prime as an interstellar time-crystal meteorite and existed first as a Spire.
+- [x] Genesis was already a celestial Core when its original planet was destroyed; it survived interstellar transit, stellar and planetary capture, and impact on Meridian Prime, remaining partially exposed initially. Not a full Tyrm.
 - [ ] Genesis Core's exact biological pedigree, impact site, present accessibility and chronology.
 - [x] Spire-to-Core transition requires death of the Tyrm and burial over deep time (creator clarification).
 - [x] Sufficient burial pressure initiates Core development; shallow occurrences develop more slowly than deep occurrences; potency half-life begins at initial Core mineralization.
@@ -342,6 +342,8 @@ The creator explicitly approved all eight checklist categories for **Proposal II
 - v1.4: Creator established persistent nonzero Core potency and identified Tyrm hunting of shallow Cores as the likeliest historical breach cause. Added cross-reference to the provisional Seven Ages breach-horizon framework. No main-canon promotion.
 
 - v1.5: Creator approved the Genesis biography direction and specified the interstellar time-crystal meteorite impact and original Spire phase on Meridian Prime. Linked MP-GENESIS-001; transit and impact-survival mechanisms remain proposed. No main-canon promotion.
+
+- v1.6: Creator revised Genesis from a living impact-Spire to an already formed celestial Core surviving its origin planet's destruction and arriving through stellar and planetary capture. The impact left it partially exposed. See MP-GENESIS-001 v1.1. Biological survival and cultural nomenclature remain under review. No main-canon promotion.
 
 **Final guiding principle:** The Tyrm is an animal, not a god, machine or obedient vessel. At every scale it depends upon cooperation, variation and competition. Its death can make another world traversable. A Core is a dead, mineralized subterranean Tyrm; a Spire is a rare immobilized, partially mineralized Tyrm that can still defend itself. Anti-life is the danger of denying a world the ability to change.
 
