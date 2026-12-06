@@ -1,7 +1,7 @@
 ---
 review_id: MP-EPIC-II-AGES-001
 title: "The Seven Ages: Breach Horizons"
-version: "0.6"
+version: "0.7"
 status: "Provisional Proposal II historical framework / creator review required / non-canon"
 development_track: "Epic Development Proposal II"
 related: [tyrm-temporal-ecology-concept-review.md, genesis-core-biography.md]
@@ -31,6 +31,23 @@ An age is distinguished by a major Tyrm-breach horizon, not necessarily a global
 A natural hunt occurs when a wild Tyrm seeks a shallow Core and its crystal-bearing deposits, inadvertently opens or exposes a temporal passage, and reveals evidence of the Core. A Core can be accessible without being particularly potent or fertile. A mechanical discovery may reveal an existing passage, reactivate a previously accessible interface, or destabilize Core-associated strata; the exact mechanism remains open. Ordinary excavation is not sufficient by itself to guarantee temporal transit. Natural shallow-Core hunting is the leading historical cause of Tyrm breaches, not the exclusive Tyrm behavior or circumstance capable of producing one. A Core discovery and breach need not occur in a rigid order.
 
 A breach is an opening, not automatically a disaster. Its closure may leave a Loom, cause Severance, or contribute to a physical catastrophe. The histories may remain in existence after losing access. A Core is the dead, mineralized subterranean Tyrm, not an arbitrary portal or a living Spire. It never becomes truly depleted, although its usable potency may diminish.
+
+## Dual mechanism of breach consequences
+
+**CREATOR-APPROVED DIRECTION (verbatim):**
+
+> both mechanisms exist, with the latter being responsible for more subtle and long-lasting historical consequences.
+
+The creator confirmed both mechanisms in response to the question of whether breaching itself releases destructive temporal energy or whether the severity primarily depends on what connected environments exchange. The seven defining horizons may differ by their dominant consequences. A minor initial disturbance can have immense long-term consequences, and a violent initial discharge need not establish a lasting exchange.
+
+- **Primary effects:** Direct physical or temporal consequences of opening, maintaining or closing a Tyrm passage. Destructive temporal energy release is approved in principle, not a mandatory outcome of each breach. Proposed manifestations include pressure differences, geological displacement, temporal distortion, collapse and residual Looms; exact mechanisms, scales and thresholds remain under review.
+- **Secondary effects:** Consequences arising from exchange between connected environments, potentially continuing long after the passage closes. The creator specifically identifies these as subtler and longer-lasting. Proposed exchanges include organisms and chronospermia, compatible pathological material, minerals, water or atmosphere, populations, knowledge, and technology. Transfer is possible, not guaranteed; biological compatibility, route viability and subsequent historical circumstances matter. Do not establish universal prion susceptibility or equate biological pathology with Causal Saturation.
+
+The Tyrm initiates the opportunity or disturbance; the subsequent decisions of inhabitants and ecological dynamics can amplify, mitigate or redirect the aftermath. Neither awareness of the breach nor a permanent Tyrm population is required. All seven defining events remain directly tied to Tyrm breaches. Real memory passages and neurological dream tunnels remain distinct; dream hallucinations do not constitute physical exchange with another world.
+
+### Working effect archetypes (not approved age assignments)
+
+Cataclysm (destruction), Proliferation (biological expansion), Revelation (resource discovery), Convergence (connection), Contamination (harmful exchange), Severance (loss of access), Reawakening (rediscovery) were offered as possible dominant historical effects, not mandatory breach types, mutually exclusive classes or definitive chronology. A single breach can exhibit several of these. The association of the First Age with the lost original host world is approved; its exact destructive mechanism remains open. Do not assign the remaining ages without creator review.
 
 ## Proposed seven landmark horizons
 
