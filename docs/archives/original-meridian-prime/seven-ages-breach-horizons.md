@@ -1,16 +1,16 @@
 ---
 review_id: MP-EPIC-II-AGES-001
 title: "The Seven Ages: Breach Horizons"
-version: "0.2"
+version: "0.3"
 status: "Provisional Proposal II historical framework / creator review required / non-canon"
 development_track: "Epic Development Proposal II"
-related: tyrm-temporal-ecology-concept-review.md
+related: [tyrm-temporal-ecology-concept-review.md, genesis-core-biography.md]
 tags: [seven-ages, buried-ages, breach-horizons, core-discovery, tyrm-hunt, shallow-core, natural-breach, mechanical-breach, genesis-core, severance, loom, ancient-traverse, time-wars, aquapolis, causal-saturation, proposal-ii]
 ---
 
 # The Seven Ages: Breach Horizons
 
-**Status:** Development proposal, not an approved chronology. Companion to MP-TYRM-001 v1.4.
+**Status:** Development proposal, not an approved chronology. Companion to MP-TYRM-001 and MP-GENESIS-001 v1.2. The First Age is approved as pre-Meridian prehistory; the other six age assignments remain provisional.
 
 ## Creator direction
 
@@ -32,7 +32,7 @@ The names below reuse the previously discussed Buried Ages in forward local hist
 
 | Age opened | Proposed landmark discovery / breach | Proposed aftermath and story opportunity |
 |---|---|---|
-| I. Unremembered | A feeding Tyrm exposes an early Core in a primordial history. | First accessible traces of temporal ecology; possible evidence toward Genesis, not proof of its location or the beginning of life. |
+| I. Unremembered (working name) | **Approved setting:** prehistory on Genesis’s original host world, preceding arrival on Meridian Prime. Proposed first catastrophic breach associated with planetary destruction; exact opening horizon and cause unresolved. | Natural Tyrm evolution and ancestral Core formation. A Genesis-Tyrm-derived passage might theoretically reach an earlier history of the host planet, requiring a space-traversable TBM. |
 | II. Giants | A Tyrm hunts a shallow Core amid immense primordial ecosystems. | Natural migrations become visible in the landscape; early peoples may later mythologize giant creatures and sacred remains. |
 | III. Iron | Excavators discover a Core-associated passage previously produced by natural activity. Mechanical intervention opens or exposes a major crossing. | Civilizations develop organized traversal, route engineering and trade. Exact builders and historical technology lineage remain unassigned. |
 | IV. Glass | Another Tyrm-driven shallow-Core breach reveals a crystal-rich historical region. | Prosperity and experimentation with permanent stabilization; the risk of Causal Saturation becomes apparent. The apparent perfect civilization is a proposed encounter, not a dated fact. |
@@ -40,7 +40,7 @@ The names below reuse the previously discussed Buried Ages in forward local hist
 | VI. Drowned | A coastal or submerged shallow Core is revealed through a Tyrm hunt. | Flood or loss of access becomes associated with a version of Aquapolis; possible rescue, exchange, or isolation stories. Do not identify this with the established A-30 catastrophe. |
 | VII. Remnants | A new Tyrm hunt reveals a shallow Core and opens access to otherwise lost worlds. | Survivors recover enough knowledge to assemble the mixed-species ancient Traverse; the expedition discovers earlier horizons in reverse. The modern era is not automatically this age. |
 
-Five natural-hunt horizons and two mechanical-discovery horizons are an illustrative distribution, not a required ratio or an approved sequence. All event names, settings, civilization identities, causes and consequences in the table remain under review.
+The natural/mechanical distribution is not fixed. Apart from the approved prehistoric setting and ancestral route possibility of Age I, individual event names, settings, civilization identities, causes and consequences remain under review.
 
 ## The fellowship's backward expedition
 
@@ -52,9 +52,16 @@ The recurring mystery is whether a civilization's records describe a natural hun
 
 The creator selected the second of two alternatives: seven significant breach events involving a potentially much smaller number of Cores, rather than seven distinct Core discoveries. This structural rule is approved for Proposal II development only. Individual age names, breach assignments, Core identities and chronology remain provisional.
 
+**Additional creator decision (verbatim):**
+
+> Yes the first age is from pre-history so tunnels deived from the Genesis Tyrm could connect to the original host planet in theory but travel would require a space traversable TBM.
+
+The original world’s destruction is accepted as associated with the proposed first catastrophic breach, without fixing whether the destruction opened or terminated Age I. The route is theoretical, not guaranteed. Genesis’s physical interstellar trajectory is distinct from any surviving Tyrm passage. A space-traversable TBM is required, but does not automatically create an ancestral passage. See [Genesis biography](genesis-core-biography.md) for the approved direction and provisional vehicle requirements.
+
 ## Open review
 
-- Is the Genesis Core associated with the earliest *known* horizon, or only discovered later by the fellowship?
+- What precise breach/discovery event defines the First Age, how does the destruction relate to it, and when is Genesis first discovered by the fellowship?
+- Can an ancestral passage be located and traversed by a space-capable TBM, and what are the vehicle’s operational limits?
 - Should each of the seven ages begin at a breach, end at a breach, or be a named interval between remembered horizons? The table uses opening horizons provisionally.
 - Are the seven horizons part of one remembered cultural chronology, or compiled from different histories?
 - Which events are natural hunts, mechanical discoveries, or combinations?
