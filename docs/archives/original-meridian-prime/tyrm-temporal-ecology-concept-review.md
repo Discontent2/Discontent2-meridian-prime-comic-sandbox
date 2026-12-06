@@ -1,20 +1,20 @@
 ---
 review_id: MP-TYRM-001
 title: "The Tyrm — Living Ark and Temporal Ecology"
-version: "1.6"
-creator_review: "All eight review categories approved for Proposal II development on 2026-12-06"
+version: "1.7"
+creator_review: "Eight foundational categories and nine additional developments approved for Proposal II on 2026-12-06"
 date: 2026-12-06
 status: "Creator-approved Proposal II development / sandbox / not promoted to canon"
 development_track: "Epic Development Proposal II"
 source_archive: README.md
 comparison_proposal: epic-development-proposal-01.md
-tags: [tyrm, trym, time-wyrm, time-worm, causal-worm, tyrmfall, living-ark, siphonophore, colonial-superorganism, aeonotaxites, chronotroph, threefold-quickening, core, genesis-core, grounded-tyrm, causal-decoupling, spire, mineralized-tyrm, spire-defense, temporal-confusion, withdrawal, chronospermia, chrono-loom, breach, severance, anti-life, causal-saturation, quantum-memory-vault, time-boring-machine, proposal-ii, epic-development, candidate-canon-review]
+tags: [chronal-spyhopping, long-dream, memory-passage, reverie-tunnel, fever-tunnel, nightmare-tunnel, rear-operator, alpha-core, beta-core, chronolith, chronovore, stasis-inclusions, mnemoproteins, crooked-dream, afflicted-core, tyrm, trym, time-wyrm, time-worm, causal-worm, tyrmfall, living-ark, siphonophore, colonial-superorganism, aeonotaxites, chronotroph, threefold-quickening, core, genesis-core, grounded-tyrm, causal-decoupling, spire, mineralized-tyrm, spire-defense, temporal-confusion, withdrawal, chronospermia, chrono-loom, breach, severance, anti-life, causal-saturation, quantum-memory-vault, time-boring-machine, proposal-ii, epic-development, candidate-canon-review]
 ---
 
 # The Tyrm
 ## Living Ark and Temporal Ecology
 
-**Review ID:** MP-TYRM-001 | **Version:** 1.6 | **Status:** Creator-approved for Proposal II development; not main canon.
+**Review ID:** MP-TYRM-001 | **Version:** 1.7 | **Status:** Creator-approved for Proposal II development; not main canon.
 
 **Core proposition:** A Tyrm is a wild, mineral-armored, siphonophore-like colonial animal and living ark. It feeds on time crystals and inadvertently creates passages between ages and branching histories. Its death carries the biological inheritance necessary for a new Core: a dead, subterranean mineralized Tyrm supporting an ecological succession after deep-time burial. A Spire is a rare, partially mineralized, immobilized Tyrm capable of defending itself through extreme temporal confusion; withdrawal is the offending organism’s only defense. Given deep time, appropriate resources and obligate symbiosis, a Causal Worm lineage can produce another viable Tyrm. Creation is an unintended consequence of its existence.
 
@@ -41,7 +41,7 @@ This document consolidates the Tyrm discussion in Epic Development Proposal II. 
 | Multiple Cores | CREATOR DIRECTION | Multiple Cores exist, including an unknown Genesis Core. |
 | Causal Worm development | CREATOR DIRECTION | Causal Worms consume Tyrm remains and potentially produce the final Tyrm stage; at least two other organisms required. |
 | Colonial anatomy | APPROVED FOR PROPOSAL II | Hardened siphonophore-like superorganism, arising from the creator's suggested model. |
-| Threefold Quickening | APPROVED FOR PROPOSAL II | Causal Worm + Æonotaxites + Chronotrophs within a mature Core. |
+| Threefold Quickening | APPROVED FOR PROPOSAL II | Causal Worm + Æonotaxites + Chronotrophs within a mature Core meeting minimum Alpha-grade potency. |
 | Grounding | APPROVED FOR PROPOSAL II | Temporal burrowing can fail without immediate death, as suggested by creator. |
 | Core identity | APPROVED FOR PROPOSAL II / CREATOR DIRECTION | A dead, subterranean mineralized Tyrm, with its associated symbiotic ecology. Death and deep-time burial are mandatory for a Spire to become a Core. Sufficient burial pressure initiates Core development; potency half-life begins at initial postmortem Core mineralization. Fertility varies; no Core ever becomes truly depleted. |
 | Spire | APPROVED FOR PROPOSAL II / CREATOR DIRECTION | Rare partially mineralized Tyrm immobilized in surrounding strata; defends itself through extreme temporal confusion. Withdrawal is the offending organism’s only defense. The original Book of Tenet Spire is interpreted accordingly in Proposal II. |
@@ -93,7 +93,7 @@ Causal Worms penetrate Tyrm remains and access organic and mineral resources wit
 
 Chronotrophs participate in fictional time-crystal biomineralization and establish the specialized physiology needed for temporal passage. They exploit real-style chemical gradients for ordinary metabolic energy. Time itself is not an unlimited fuel.
 
-**Threefold Quickening (working term):** A suitably developed Causal Worm occupies a mature Æonotaxites cradle and acquires compatible Chronotroph communities. The cradle provides sustained resources and developmental cues; microbial symbiosis enables crystal-bearing tissues; the founding worm buds a coordinated colonial body. Only a viable integration of all three permits maturation into a Tyrm. Absence of one partner prevents normal maturation. Exact triggers, duration, rarity and mechanisms remain OPEN. A mature Core can support development without necessarily taking millions of years for each new animal.
+**Threefold Quickening (working term):** A suitably developed Causal Worm occupies a mature Æonotaxites cradle and acquires compatible Chronotroph communities. The cradle provides sustained resources and developmental cues; microbial symbiosis enables crystal-bearing tissues; the founding worm buds a coordinated colonial body. Only a viable integration of all three at a Core meeting the minimum Alpha-grade potency permits maturation into a Tyrm. Potency is necessary but not sufficient. Absence of one partner prevents normal maturation. Exact triggers, duration, rarity and mechanisms remain OPEN. A mature Core can support development without necessarily taking millions of years for each new animal.
 
 ## 5. The Living Ark
 
@@ -113,6 +113,12 @@ A Tyrm transports living organisms and reproductive material rather than deliber
 
 The Tyrm's transported biological package makes Core succession the expected deep-time outcome of a suitable Tyrmfall. Creator stated that a Tyrm dying in a crystal-free age inevitably produces a Core; preserve that premise as the normal successful ecological outcome. Do not assume a sterile or hostile environment supplies unlimited resources, or that every Core is reproductively fertile. Whether genuinely failed Tyrmfalls occur under extreme conditions remains OPEN rather than silently weakening the creator's premise.
 
+### Indigenous ecology and Stasis Inclusions
+
+**CREATOR DIRECTION:** Fictional naturally occurring mineral time crystals and Causal Worms existed on Meridian Prime before Genesis arrived. The immense Genesis Core enabled growth to monstrous Tyrm proportions through the established Threefold Quickening; Genesis is an evolutionary catalyst rather than the origin of all native life. Naturally occurring mineral time crystals in this setting are speculative fiction, not a demonstrated terrestrial mineral or a real time-travel mechanism.
+
+During Core mineralization, associated organisms can occasionally become trapped in temporal stasis, their biological processes suspended rather than conventionally dormant. The impact of the celestial Genesis Core fractured its crystals and released/reanimated preserved lineages. This does not resurrect the original dead Tyrm. Stasis Inclusions is the working descriptive name. Which local and reanimated lineages supplied each developmental role, the distribution of inclusions, and their detailed physics remain open.
+
 ## 6. Supporting ecosystem and parasites
 
 The supporting ecology and parasite lineages are **APPROVED FOR PROPOSAL II**. The following working taxa are flexible ecological roles, not fixed species names or mandatory inhabitants of every Core.
@@ -131,6 +137,16 @@ The supporting ecology and parasite lineages are **APPROVED FOR PROPOSAL II**. T
 | Hollow Mold | Parasitic colonial growth damaging armor or displacing symbionts. |
 
 Not all supporting taxa must be carried by each Tyrm. Local organisms can fulfill equivalent functions. Parasites are a normal part of the ecology, not universally malicious or necessarily essential to every successful Core. Interactions may change after the host dies.
+
+### Chronovore and protein-based pathology
+
+**APPROVED FOR PROPOSAL II:** Chronovore is a rare specialized Tyrm predator that preferentially feeds upon the crystal-rich Core-seed organ (Chronolith) or its associated tissues. Preferred ecological niche: a predator associated with Core feeding grounds, exploiting a Tyrm's vulnerability during the Long Dream. Whether it has temporal mobility, exact anatomy, hunting methods, and consequences of partial or complete Chronolith destruction remain open. Starvation remains the predominant Tyrm mortality cause; predation is rare. The separate Hollow Root parasite, Crownbreaker and other predator alternatives remain unapproved proposals. Existing approved supporting organisms and parasites are unaffected.
+
+**APPROVED FOR PROPOSAL II:** Mnemoproteins are functional prion-like structures involved in maintaining coordination and memory across the Tyrm's colonial body. The precise memory encoding and inheritance mechanisms are fictional and open. Real prion biology is an inspiration, not a claim that actual prions encode historical memories or temporal coordinates.
+
+**The Crooked Dream** is an approved neurological disease involving pathological prion-like conformational propagation that disrupts the Tyrm's ability to distinguish memories from hallucinations and maintain temporal coordination. Proposed progression (not a mandatory symptom sequence): failure to recognize feeding grounds, confusion of memory and dream, abnormal torpor, erratic passages, possible Causal Decoupling and starvation or death. Disease does not automatically constitute Causal Saturation or explain all anti-life.
+
+**Afflicted Cores** may contain pathological protein material preserved in temporal stasis. Such material can persist after the host dies; it may threaten later organisms and potentially impair offspring. Transmission route, host compatibility, onset, pathology in other species and the exact relationship to reproductive failure are open. Affliction, stasis-bearing status, fertility and potency are overlapping characteristics, not exclusive taxonomic classes. A potent Alpha-grade Core can still be afflicted or sterile for ecological reasons.
 
 ## 7. Natural mortality and Tyrmfall
 
@@ -166,6 +182,12 @@ The Core's potency half-life clock begins at the onset of postmortem mineralizat
 
 **OPEN:** Threshold pressure, mineralization rate as a function of pressure, exact definition and measurement of potency, half-life duration, whether pressure changes the half-life itself as distinct from the onset and rate of mineralization, effects of changing pressure or exhumation, and the relation between potency and reproductive fertility. Do not impose numerical values, a decay law, a potency maximum or a guaranteed ordering of present-day potency. These are fictional ecological/geological rules, not established real-world geophysics.
 
+### Core feeding, dominance and the Chronolith
+
+**CREATOR DIRECTION / APPROVED FOR PROPOSAL II:** Tyrms feed on Cores in a lamprey-like, parasitic fashion. A sufficiently productive Core can theoretically sustain one Tyrm for its entire lifespan. Competition among multiple Tyrms at one Core can drive migration. Core potency and accessible nourishment diminish: an Alpha may abandon a Core whose remaining yield is unappealing, while a Beta may remain, fail to obtain enough nourishment, and starve. Such a Tyrmfall may eventually form another Core after death, burial, and sufficient pressure. No Core ever becomes truly depleted. Resource renewal and extraction rates remain open; do not assume infinite accessible food.
+
+Each Tyrm has **one Chronolith**, a crystal-concentrating Core-seed organ. It accumulates time crystals during life and seeds postmortem Core mineralization; a living Chronolith is not itself a Core. The potency half-life begins at initial postmortem mineralization, not formation of the living seed. Alpha Tyrms generally seed significantly stronger Cores initially than Betas because of their life history and feeding access. Alpha-grade potency is the minimum required for the Threefold Quickening; lower-potency Cores can retain temporal properties without supporting viable Tyrm reproduction. An initially Alpha-grade Core can decline below reproductive potency. Dominance as a dynamic rather than genetic rank is a preferred interpretation, not a fixed caste system. Exact threshold, organ anatomy, resource budget, and whether damage to the organ prevents or weakens later Core formation remain open.
+
 ## 8. Temporal behavior and traversal
 
 **CREATOR DIRECTION:** Tyrms are wild and cannot be controlled. They consume time crystals while burrowing, inadvertently opening passages. The animal may breach into another age. A traveler can follow its tunnels and emerge where a viable breach exists.
@@ -181,11 +203,28 @@ The Core's potency half-life clock begins at the onset of postmortem mineralizat
 
 Natural closure may leave a Loom, fade entirely, or leave geological and biological traces. Catastrophic termination of artificial networks may sever previously linked ages and produce local physical disaster. Exact failure mechanisms remain proposed. Do not treat every Chrono-Loom as proven Tyrm activity or every historical catastrophe as Severance.
 
+### The Long Dream and Chronal Spyhopping
+
+**CREATOR DIRECTION / APPROVED FOR PROPOSAL II:** Time-crystal feeding has drug-like effects on Tyrms. During feeding they enter torpor and dream (the Long Dream); dreaming permits connections across space and time. After feeding, hallucinations may be beautiful; as hunger and deprivation progress, they may become increasingly agitated and aggressive, with feverish or nightmarish hallucinations. Tyrms seek their next feeding opportunity. Exact cycle timing and physiological mechanisms remain open.
+
+Actual memories are required for Tyrm survival. **Chronal Spyhopping**, inspired by whales' spyhopping, is a memory-guided search for feeding sites, especially Spires. The easiest way to find a prospective Core is to spyhop for Spires, then wait for their eventual death and mineralization or tunnel through time to the eventual Core. This does not make a living Spire edible as a Core, and a Spire's death, burial and sufficient pressure remain mandatory. Route selection is natural animal behavior, not a controllable transport service.
+
+| Phenomenon | Approved nature | Danger / implications |
+|---|---|---|
+| Physical memory passage | Dream-associated connection to an actual historical place or state through the Tyrm's genuine memories. | Can support physical traversal if a viable route exists; no arbitrary destination or guaranteed access. |
+| Reverie Tunnel | Neurological hallucination associated with recent feeding and beautiful dreams. | Traversers enter the Tyrm's mind, may fall asleep at the controls or enter prolonged torpor and starve. |
+| Fever Tunnel | Neurological hallucination associated with hunger and distress. | Confusion, extreme stress and possible fatal cardiac events. |
+| Nightmare Tunnel | Neurological hallucination associated with severe hunger/withdrawal and terror. | Extreme terror and possible fatal cardiac events. |
+
+Hallucinated dream worlds are **not physical alternate realities or newly created universes**. A traverser experiences the Tyrm's mind; the body and vehicle remain subject to real-world physical needs. True memory routes can connect to actual histories; the dream-hallucination distinction supersedes the earlier proposed model in which beautiful or nightmarish worlds were existing branches selected by the animal's state. Physical interventions still follow the established branching-history rule. The exact interface between mind and tunnel, dream propagation, reliable discrimination and recovery mechanisms remain open.
+
+**Rear TBM operator and emergency reversal:** A designated operator stationed at the rear of the TBM normally provides the means of escaping dream tunnels by reversing the vehicle, ideally from outside the affected region. Forward and rear operating stations are a design requirement for the ancient Traverse. This is not guaranteed immunity, and it does not establish a technological bypass for a living Spire's withdrawal-only defense. The crew's precise protocols and instrument systems are future engineering details.
+
 ### Natural Core hunting and historical breaches
 
 **CREATOR DIRECTION (verbatim):** “Historically the most likely reason for a  breach was result of a shallow core being hunted by a Tyrm.”
 
-A wild Tyrm seeking a shallow Core is the leading historical explanation for natural breach events. Here hunting refers to foraging toward the mineralized remains and crystal-bearing ecology of a dead Tyrm, not predation upon a living Tyrm. A shallow occurrence is an accessible target, not necessarily the strongest or most mature Core. Proposed mechanism: the feeding animal opens or exposes a passage as it approaches and consumes crystal-bearing deposits associated with the Core. The exact sensing range, feeding effects on the Core ecosystem, and reasons shallow occurrences are disproportionately implicated remain under review. Mechanical discovery or opening of a Core-associated passage is also possible; a conventional excavation does not automatically become a time machine.
+A wild Tyrm seeking a shallow Core is the leading historical explanation for natural breach events. Here hunting refers to foraging toward the mineralized remains and crystal-bearing ecology of a dead Tyrm, not predation upon a living Tyrm. A shallow occurrence is an accessible target, not necessarily the strongest or most mature Core. Proposed mechanism: the feeding animal opens or exposes a passage as it approaches and consumes crystal-bearing deposits associated with the Core. Chronal Spyhopping and memory-guided pursuit of Spires that will become Cores are now approved. The exact sensing range, feeding effects on the Core ecosystem, and reasons shallow occurrences are disproportionately implicated remain under review. Mechanical discovery or opening of a Core-associated passage is also possible; a conventional excavation does not automatically become a time machine.
 
 The creator proposes the Seven Ages be aligned with major breach events coinciding with natural or mechanical discoveries of Cores. See [The Seven Ages: Breach Horizons](seven-ages-breach-horizons.md) for a provisional historical development framework. No individual age, event identity, Core count or fixed chronology is approved by this addition.
 
@@ -315,7 +354,30 @@ The creator explicitly approved all eight checklist categories for **Proposal II
 - [x] The Spire hypothesis, revised to a rare partially mineralized immobilized Tyrm with defensive temporal confusion and withdrawal as the only defense.
 - [x] Causal Saturation.
 
+### Additional creator approval — 2026-12-06
+
+> Approve and archive the following Tyrm developments for Proposal II only: Chronal Spyhopping and memory-guided feeding; Physical memory passages versus neurological dream tunnels; Rear TBM operator and emergency reversal; Alpha Core minimum potency for the Threefold Quickening; Single Chronolith per Tyrm; Chronovore as a rare specialized predator; Mnemoproteins as functional prion-like structures; The Crooked Dream as a neurological disease; Afflicted Cores and preservation through temporal stasis. Keep all remaining proposals under review.
+
+- [x] Chronal Spyhopping and memory-guided feeding.
+- [x] Physical memory passages versus neurological dream tunnels.
+- [x] Rear TBM operator and emergency reversal.
+- [x] Alpha Core minimum potency for the Threefold Quickening.
+- [x] Single Chronolith per Tyrm.
+- [x] Chronovore as a rare specialized predator.
+- [x] Mnemoproteins as functional prion-like structures.
+- [x] The Crooked Dream as a neurological disease.
+- [x] Afflicted Cores and preservation through temporal stasis.
+
+The creator's preceding explicit directions on native Meridian Prime Causal Worms and naturally occurring fictional crystals, Genesis impact-fracture reanimation, lamprey-like feeding, Long Dream, hunger/withdrawal behavior, and Alpha/Beta starvation ecology are incorporated. Unselected assistant proposals remain unapproved.
+
 ### Remaining under review
+
+- [ ] Hollow Root, Crownbreaker and other unselected predator alternatives.
+- [ ] Chronovore anatomy, behavior and effects of complete or partial Chronolith destruction on Core formation.
+- [ ] Detailed Mnemoprotein memory mechanism, Crooked Dream transmission/progression, host susceptibility, and stasis-mediated disease effects.
+- [ ] Resource replenishment and accessible yield under feeding, exact Alpha-grade threshold, dominance dynamics and Chronolith morphology.
+- [ ] Physical versus neurological passage interface, detection and emergency reversal operating procedures; no multiversal interpretation of hallucinations.
+- [ ] Exact stasis physics, inclusion distribution and which reanimated and local symbiotic lineages established Genesis's Meridian Prime ecology.
 
 - [ ] Exact Causal Worm embryology, zooid budding, reproductive triggers, timescales and anatomical specifications.
 - [ ] Whether extreme environmental conditions can prevent a Tyrmfall from producing a Core; preserve the creator's stated successful succession premise.
@@ -344,6 +406,8 @@ The creator explicitly approved all eight checklist categories for **Proposal II
 - v1.5: Creator approved the Genesis biography direction and specified the interstellar time-crystal meteorite impact and original Spire phase on Meridian Prime. Linked MP-GENESIS-001; transit and impact-survival mechanisms remain proposed. No main-canon promotion.
 
 - v1.6: Creator revised Genesis from a living impact-Spire to an already formed celestial Core surviving its origin planet's destruction and arriving through stellar and planetary capture. The impact left it partially exposed. See MP-GENESIS-001 v1.1. Biological survival and cultural nomenclature remain under review. No main-canon promotion.
+
+- v1.7: Recorded nine additional creator approvals, indigenous Causal Worms, stasis-fracture reanimation, lamprey-like feeding and migration, Long Dream, memory/dream passage distinction, Alpha potency and single Chronolith, Chronovore, Mnemoproteins, Crooked Dream and afflicted Cores. Unselected proposals and detailed mechanisms remain under review. No main-canon promotion.
 
 **Final guiding principle:** The Tyrm is an animal, not a god, machine or obedient vessel. At every scale it depends upon cooperation, variation and competition. Its death can make another world traversable. A Core is a dead, mineralized subterranean Tyrm; a Spire is a rare immobilized, partially mineralized Tyrm that can still defend itself. Anti-life is the danger of denying a world the ability to change.
 
