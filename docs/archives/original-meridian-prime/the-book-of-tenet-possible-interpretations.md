@@ -2,7 +2,7 @@
 archive_id: MP-TENET-INTERPRETATIONS
 title: "The Book of Tenet — Possible Interpretations Companion Archive"
 status: "Living development apocrypha / speculative / non-canon"
-source_coverage: "Original manuscript chapters 01–09 of expected 26"
+source_coverage: "Original manuscript chapters 01–11 of expected 26"
 created: 2026-12-06
 updated: 2026-12-06
 tags: [the-book-of-tenet, original-meridian-prime, meridian-apocrypha, mythic-cosmology, ancient-epics, seven-witnesses, apocryphal-traverse, spire, time-boring-machine, TBM, chronophage, deep-time-cataclysms, aquapolis, world-maw, chrono-loom, chronological-aftereffect, wayfinder, legacy-lore]
@@ -24,6 +24,7 @@ tags: [the-book-of-tenet, original-meridian-prime, meridian-apocrypha, mythic-co
 - [MP-ORIGINAL-002 — Chapters 04–05](manuscript-02-chapters-04-05.md)
 - [MP-ORIGINAL-003 — Chapters 06–07](manuscript-03-chapters-06-07.md)
 - [MP-ORIGINAL-004 — Chapters 08–09](manuscript-04-chapters-08-09.md)
+- [MP-ORIGINAL-005 — Chapters 10–11](manuscript-05-chapters-10-11.md)
 
 Evidence labels used throughout:
 - **SOURCE:** Explicitly present in the recovered original manuscript. This establishes what the text says, not whether its narrator is correct or whether the event is modern canon.
@@ -33,7 +34,7 @@ Evidence labels used throughout:
 - **HYPOTHESIS:** A speculative myth, mechanism, identity or historical reconstruction.
 - **PREDICTION:** An expectation to test against unrecovered chapters.
 
-**Coverage:** 9 of 26 chapters recovered. The TBM is creator-reported as central to the original book, but has not yet appeared explicitly in the recovered text. Its design, operation, crew, consequences and relationship to the Spire remain unverified. No prediction is missing manuscript text.
+**Coverage:** 11 of 26 chapters recovered. The TBM is creator-reported as central to the original book, but has not yet appeared explicitly in the recovered text. Its design, operation, crew, consequences and relationship to the Spire remain unverified. No prediction is missing manuscript text.
 
 ## 1. Creative excavation framework
 
@@ -441,3 +442,87 @@ Previous checkpoint section 13.5 preserved. The second beacon remains unidentifi
 Chapter 1: accuracy versus deliberate deviation. Chapter 7: consistency versus correspondence. Chapter 9: testimony versus authority, and choice versus apparent destiny. The story's emotional foundation remains the operator's wish to return to his wife and son. Preserve that ordinary purpose rather than reducing Tenet to an abstract cosmological figure.
 
 No decisions on the Seven Witnesses, deep-time cataclysms, Spire/TBM relationship, Chrono-Loom, Core or ancient historical truth are made. All new interpretations remain sandbox apocrypha.
+
+## 15. Tranche 05 — Chapters 10–11: The Calibration of the Witness
+
+### 15.1 Chapter 10 — Idle Hands
+
+**SOURCE:** Tenet dreams of surveying instruments operating anticipatorily: a grade rod extending into a ceilingless sky, a curved laser, incompatible but apparently precise readings, a bubble centering before adjustment, ground accommodating a tripod, and hundreds or thousands of flags representing decisions not yet made or already made. The optical lens seems to focus on him. On waking, diagnostics briefly display REFERENCE LOCK — ACTIVE, then return to normal. He reports status nominal to World Works despite known anomalies; the reply is "Maintain corridor. Continue within tolerance." He interprets the response as a lack of surprise, but this does not prove corporate foreknowledge. He prepares an e-bike, protective suit, provisions, batteries, ice melter and towable solar array. A crystalline storm rotates around the Spire, with gold, amber and fractured rainbow light. Memories include photos he remembers but has never seen, his mother's voice, and her unspecified underground career or activity. Music combining her apparent voice with a synthetic accompaniment becomes audible; he does not check its source.
+
+> As if the system wasn’t measuring the world anymore.  
+> It was measuring him.
+
+**INTERPRETATION:** The observer becomes the observed; the operator becomes a possible calibration target. The dream is not independently verified physical behavior. The apparent waking reference lock provides a reason to investigate without establishing a mechanism. The familiar music supplies comfort where his sister's earlier voice challenged him. The fact that he does not investigate it may indicate declining skepticism. His mother's "underground" activity is unresolved; music scene, subterranean work or other meaning cannot be selected yet.
+
+### 15.2 Chapter 11 — Calibration
+
+**SOURCE:** Tenet rides through the rotating storm and describes apparent ultraviolet and later infrared/thermal perception. He remembers a middle-school eye injury, two weeks of blindness and ongoing unusually good recovery. This is fictional subjective testimony, not evidence of ordinary human spectral abilities or a confirmed supernatural mechanism. He places three flags, finds a fourth ahead that appears to be his, then places another while counting four; five are present. His rangefinder repeatedly gives 312 meters despite travel. He describes all instruments agreeing, but no additional independent readings are specified. Bike-tread marks form ahead, apparently match his speed, and stop with him except for one last imprint. When he turns back, the first flag appears ahead while an identical line is behind. Both directions seem to lead to the same beginning. He experiences the world as complete rather than broken, and concludes something has already selected his path.
+
+> Because disagreement meant error.  
+> Agreement like this…  
+> Meant something had decided the answer.
+
+**INTERPRETATION:** Chapter 7 taught the danger of incompatible measurements; Chapter 11 teaches the danger of perfectly correlated agreement. Independent confirmation is not equivalent to multiple displays reporting one imposed value. The recurring extra marker from Chapters 8–9 has a stronger narrative analogue here: an explicit unexpected flag. It does not prove that the earlier six-count discrepancy was intentional. The apparent spectral perception may represent enhanced senses, suit-mediated information, altered perception, anomalous fields or some other mechanism. The earlier injury is explicit; whether it caused or predisposed Tenet to these experiences is not established.
+
+### 15.3 Reference lock: competing mechanisms
+
+**HYPOTHESIS:** A reference-lock system could (A) anchor an observer or instrument to a particular temporal frame, (B) impose common readings across formerly independent instruments, (C) predict and guide behavior, (D) maintain a continuity corridor against external anomalies, or (E) be a mundane subsystem unrelated to the storm. The lock's purpose, operator, existence before Chapter 10, relation to World Works, Spire, Core and TBM remain open. The UI string alone does not demonstrate corporate control.
+
+Possible religious descendants of the Doctrine of Correction: **The Perfect Measure**, a tradition that prizes universal agreement; **The Independent Witness**, a counter-tradition that prizes genuinely independent evidence; **The First Reference**, preservation of the initial observation before synchronization. These are proposed philosophies, not new canon factions. The operator's desire for a responsive world could make surrender of agency feel like mastery.
+
+### 15.4 The ancient storm and the tracks that came first
+
+**HYPOTHESIS:** The Spire-centered crystal storm becomes **The Golden Turning**, **The Storm of Unmade Roads**, or **The First Calibration**. The flags and anticipatory tire prints become **The Road Before the Traveler**, a motif in which evidence of a journey precedes its traveler. A trail might be a prediction, an earlier traversal, a loop, a trace of another frame or a process influencing the observer's next decision. Do not decide whether the apparent route is fixed or selectable.
+
+**TBM connection (speculative):** A boring machine that excavates temporal strata might leave its passage before its physical arrival, just as the bike tracks appear ahead of Tenet. An ancient civilization could find a tunnel or buried architecture from an event not yet experienced. The Chronophage could be feared for the consequences that herald it, rather than only the destruction in its wake. The TBM has not explicitly appeared in Chapters 1–11; no design or capability is established. The storm is not confirmed to be its wake.
+
+### 15.5 The Witnesses: a unifying possibility, not a seventh forced theory
+
+The six earlier identity hypotheses remain open. The new evidence supports a possible common structure: a being or crew may observe a world in several frames and experience a process that aligns them to one reference. Their distinctive testimonies, if preserved independently, become safeguards against false consensus. One individual with several modes of perception is compatible with the Seven Who Were One or Seven Frames; a crew with different instruments is compatible with the Apocryphal Traverse; linked records are compatible with Seven Reports. No number of wavelengths, flag count, repeated 312 or other numerical motif establishes a sevenfold system. Do not identify Tenet or family members with Witness names.
+
+**Proposed theological question:** If all seven Witnesses agree, are they seven independent witnesses or one source speaking seven times? The Witnesses might be revered for preserving the differences among their testimonies rather than for achieving perfect agreement. This develops the earlier Aquapolis archivist concept and may echo existing Bridge Script contradiction themes without changing the latter's functions.
+
+### 15.6 New mythic motifs
+
+| Source motif | Proposed interpretation |
+|---|---|
+| Survey instruments anticipate their operator in a dream | The Instruments That Awoke / The Living Measure |
+| Grade rod reaching into a ceilingless sky | The Staff Without End |
+| Curved laser in dream | The Bent Light |
+| Lens apparently measures Tenet | The Eye That Measures the Witness |
+| REFERENCE LOCK — ACTIVE | The Binding of the Reference |
+| Maintain corridor / continue within tolerance | The Law of Tolerance |
+| Spire-centered crystal vortex | The Golden Turning / Storm of Unmade Roads |
+| Mother's apparent voice over synthetic music | The Song of the First Home / The Mother Song |
+| Photos remembered but never seen | The Memories Without Origin |
+| Eye injury, blindness and spectral perception | The Wounded Eye / The Second Sight |
+| Repeated rangefinder reading of 312 m | The Unchanging Measure |
+| Unplaced flag | The Uncounted Marker (new explicit analogue) |
+| Tracks forming ahead of the bike | The Road Before the Traveler |
+| Identical paths to the beginning | The Road That Returns to Itself |
+
+### 15.7 Three ancient epic episodes
+
+**Human — The Road Before the Traveler:** The Wayfinder discovers his own tracks in untouched ground. He follows a road that remembers his journey before he makes it. Some versions praise a sacred road that protects travelers; others warn against confusing guidance with captivity.
+
+**Aeonolacertian — The Mountain That Measured the Pilgrim:** A craftsman enters the belly of the great beast and discovers that every pressure gauge agrees even as movement continues. The walls shape themselves to the instruments. The lesson could be that a living world cannot be understood solely by forcing it to conform. The ordinary pressure craft remains culturally central; no literal living Craton or ancient machine is confirmed.
+
+**Antisapien — The Song Before the Singer:** An archivist hears a familiar voice in an untraceable signal accompanied by a rhythm unknown to the present age. Some believe the song is a preserved memory; others say it is a future message or a signal designed to bring the listener into alignment. The Aquapolis tradition may preserve independent channels so that resonance does not erase disagreement.
+
+### 15.8 Prediction checkpoint after Chapter 11
+
+Previous checkpoints retained. The refusal test remains unresolved: Tenet physically attempts retreat, but does not yet deliberately disobey a specific future-dated instruction. No second physical module, confirmed second observer, authenticated family transmission or TBM encounter. The sister's transmission metadata and original offset have not been independently checked in these chapters.
+
+| ID | Status after Chapter 11 |
+|---|---|
+| P01 | Strongly supported: Spire-centered storm is now described; mechanism unknown. |
+| P02 | Partial: World Works response and reference-lock display warrant investigation; survey fleet fate remains unknown. |
+| P03 | Open: TBM still absent explicitly. |
+| P04 | Strong support: unplaced marker, anticipatory tracks, invariant range and looping routes. No mechanism proven. |
+| P05 | Developing: sister and mother motifs intersect with anomaly; family displacement unconfirmed. |
+
+**New predictions for Chapter 12 onward:** Tenet may change direction or make a deliberately unanticipated choice to test the tracks; examine the reference lock or try to restore an independent standard; compare his perception through helmet/onboard instruments versus unaided senses; discover the Spire's physical interface, structure or evidence of prior expeditions; investigate the music's provenance, his mother's history or eye injury. Watch for whether he can choose to remain idle or whether the path continues without him. No new chapter text is reconstructed.
+
+### 15.9 Editorial checkpoint
+
+The original thematic arc now progresses from holding an honest line, to choosing between references, to fulfilling a future record, to questioning whether his ability to choose is being replaced by a system that anticipates him. The Spire may be an invariant landmark, a machine, an observer-dependent phenomenon or something else. The vivid storm, music and sensory expansion provide a possible source for the myth of an ecstatic initiation. Maintain the difference between the dream, subjective observation, recorded diagnostics and authenticated evidence. All interpretations remain speculative sandbox material.
