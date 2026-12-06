@@ -1,7 +1,7 @@
 ---
 review_id: MP-TYRM-001
 title: "The Tyrm — Living Ark and Temporal Ecology"
-version: "1.1"
+version: "1.2"
 creator_review: "All eight review categories approved for Proposal II development on 2026-12-06"
 date: 2026-12-06
 status: "Creator-approved Proposal II development / sandbox / not promoted to canon"
@@ -14,9 +14,9 @@ tags: [tyrm, trym, time-wyrm, time-worm, causal-worm, tyrmfall, living-ark, siph
 # The Tyrm
 ## Living Ark and Temporal Ecology
 
-**Review ID:** MP-TYRM-001 | **Version:** 1.1 | **Status:** Creator-approved for Proposal II development; not main canon.
+**Review ID:** MP-TYRM-001 | **Version:** 1.2 | **Status:** Creator-approved for Proposal II development; not main canon.
 
-**Core proposition:** A Tyrm is a wild, mineral-armored, siphonophore-like colonial animal and living ark. It feeds on time crystals and inadvertently creates passages between ages and branching histories. Its death carries the biological inheritance necessary for a new Core: a subterranean mineralized Tyrm supporting an ecological succession. A Spire is a rare, partially mineralized, immobilized Tyrm capable of defending itself through extreme temporal confusion; withdrawal is the offending organism’s only defense. Given deep time, appropriate resources and obligate symbiosis, a Causal Worm lineage can produce another viable Tyrm. Creation is an unintended consequence of its existence.
+**Core proposition:** A Tyrm is a wild, mineral-armored, siphonophore-like colonial animal and living ark. It feeds on time crystals and inadvertently creates passages between ages and branching histories. Its death carries the biological inheritance necessary for a new Core: a dead, subterranean mineralized Tyrm supporting an ecological succession after deep-time burial. A Spire is a rare, partially mineralized, immobilized Tyrm capable of defending itself through extreme temporal confusion; withdrawal is the offending organism’s only defense. Given deep time, appropriate resources and obligate symbiosis, a Causal Worm lineage can produce another viable Tyrm. Creation is an unintended consequence of its existence.
 
 This document consolidates the Tyrm discussion in Epic Development Proposal II. It does not replace Proposal I, rewrite the original manuscript or settle the protected cosmology of the modern universe. Proposal II as a whole is still in development.
 
@@ -43,7 +43,7 @@ This document consolidates the Tyrm discussion in Epic Development Proposal II. 
 | Colonial anatomy | APPROVED FOR PROPOSAL II | Hardened siphonophore-like superorganism, arising from the creator's suggested model. |
 | Threefold Quickening | APPROVED FOR PROPOSAL II | Causal Worm + Æonotaxites + Chronotrophs within a mature Core. |
 | Grounding | APPROVED FOR PROPOSAL II | Temporal burrowing can fail without immediate death, as suggested by creator. |
-| Core identity | APPROVED FOR PROPOSAL II / CREATOR DIRECTION | A subterranean mineralized Tyrm, with its associated symbiotic ecology. Fertility varies. |
+| Core identity | APPROVED FOR PROPOSAL II / CREATOR DIRECTION | A dead, subterranean mineralized Tyrm, with its associated symbiotic ecology. Death and deep-time burial are mandatory for a Spire to become a Core. Fertility varies. |
 | Spire | APPROVED FOR PROPOSAL II / CREATOR DIRECTION | Rare partially mineralized Tyrm immobilized in surrounding strata; defends itself through extreme temporal confusion. Withdrawal is the offending organism’s only defense. The original Book of Tenet Spire is interpreted accordingly in Proposal II. |
 | Severance and Looms | CREATOR DIRECTION / PREFERRED MODEL | Ending a temporal passage can separate ages catastrophically or leave residual Looms; exact mechanisms are proposed below. |
 | Anti-life | APPROVED FOR PROPOSAL II | Causal Saturation: artificially imposed constraints suppress adaptation and divergence. |
@@ -136,7 +136,7 @@ Not all supporting taxa must be carried by each Tyrm. Local organisms can fulfil
 
 **CREATOR DIRECTION:** Tyrms can die from all ordinary natural causes. Starvation is most common; other causes are rare. Typical starvation scenario: breach into a world or age without accessible time crystals. Senescence, injury, disease, parasitism, entrapment, toxicity and predation are possible. No numerical frequencies established.
 
-A Tyrmfall is the death of the colonial organism and the succession surrounding its carcass. Death does not instantly create a mature Core. A Core is specifically a subterranean mineralized Tyrm, not an arbitrary crystal ecosystem or machine. The surrounding symbiotic ecology is the Core ecosystem, sustained by and integrated with the mineralized body. The carcass provides organic matter, protected structures, residual crystals and the Living Ark's propagules.
+A Tyrmfall is the death of the colonial organism and the succession surrounding its carcass. Death does not instantly create a mature Core. A Core is specifically a dead, subterranean mineralized Tyrm, not an arbitrary crystal ecosystem or machine. A Spire can become a Core only after its Tyrm colony dies and its remains are buried over deep time. The surrounding symbiotic ecology is the Core ecosystem, sustained by and integrated with the mineralized body. The carcass provides organic matter, protected structures, residual crystals and the Living Ark's propagules.
 
 | Stage | Process | Indicative relative duration |
 |---|---|---|
@@ -194,7 +194,7 @@ The Vault may misidentify reconstructed memories as actual history, providing na
 | Permanent grounding | A surviving population might adapt to non-temporal ecological niches. |
 | Tyrmfall | Death and ordinary succession. |
 
-There is no fixed count of functional zooids required for travel. A grounded animal in a crystal-rich environment might survive; one stranded without suitable food is likely to starve. A Spire is a rare immobilized, partially mineralized Tyrm that retains defensive temporal activity. Whether some non-Spire Cores retain viable original zooids or whether a Spire later becomes a Core remains OPEN; this does not replace the ordinary Tyrmfall model.
+There is no fixed count of functional zooids required for travel. A grounded animal in a crystal-rich environment might survive; one stranded without suitable food is likely to starve. A Spire is a rare immobilized, partially mineralized Tyrm that retains defensive temporal activity. A living Spire cannot become a Core. The original Tyrm must die and its remains must be buried over deep time; associated symbiotic organisms can remain alive and undergo succession. This rule excludes a living Tyrm becoming a Core by immobilization alone.
 
 ## 11. Anti-life: temporal ecological pathology
 
@@ -220,10 +220,16 @@ This supersedes the looser v1.0 definition of a Core as any mature symbiotic eco
 |---|---|---|
 | Mobile Tyrm | Living armored colonial animal | Naturally burrows through time while feeding. |
 | Grounded Tyrm | Tyrm that has lost temporal mobility | Ordinary survival or geological movement may remain possible. |
-| Core | Subterranean mineralized Tyrm and its associated ecological succession | Supports temporal ecology; may be fertile or sterile. |
+| Core | Dead, subterranean mineralized Tyrm and its associated ecological succession | Supports temporal ecology; may be fertile or sterile. |
 | Spire | Rare partially mineralized Tyrm immobilized in its surrounding strata | Retains the capacity to defend itself by inducing extreme temporal confusion in offending organisms. |
 
-A Spire is not merely a dead fossil, inert monolith or controlled gateway. Its partial mineralization and immobilization do not abolish defensive temporal function. Not every Grounded Tyrm becomes a Spire, and a Spire need not be presumed to become a Core. The trigger, duration, range, energetic cost, degree of residual life and ultimate fate of a Spire remain OPEN.
+A Spire is not merely a dead fossil, inert monolith or controlled gateway. Its partial mineralization and immobilization do not abolish defensive temporal function. Not every Grounded Tyrm becomes a Spire. A Spire can become a Core only after the Tyrm dies and its mineralized remains are buried over deep time. Death and burial are necessary; whether a particular site completes succession or becomes fertile remains subject to ecological conditions. The trigger, duration, range and energetic cost of Spire defense remain OPEN.
+
+**CREATOR DIRECTION, 2026-12-06 (verbatim):**
+
+> Spires can only become cores once the Tyrm dies and eventually over deep time it is buried.
+
+The mandatory sequence is living Spire → death (Tyrmfall) → deep-time burial and mineralization → Core. The symbiotic ecosystem may live on, but the original Tyrm is dead. The active defensive response of a living Spire is distinct from residual temporal phenomena associated with its remains and later Core ecology.
 
 ### Defensive temporal confusion
 
@@ -292,7 +298,8 @@ The creator explicitly approved all eight checklist categories for **Proposal II
 - [ ] Exact Causal Worm embryology, zooid budding, reproductive triggers, timescales and anatomical specifications.
 - [ ] Whether extreme environmental conditions can prevent a Tyrmfall from producing a Core; preserve the creator's stated successful succession premise.
 - [ ] Genesis Core's exact biological pedigree, location and chronology.
-- [ ] Whether any mineralized subterranean Core retains original viable Tyrm zooids; whether a Spire eventually becomes a Core.
+- [x] Spire-to-Core transition requires death of the Tyrm and burial over deep time (creator clarification).
+- [ ] Exact burial mechanisms and duration; residual temporal properties of dead remains and later Core ecology.
 - [ ] Spire threat detection, defensive manifestations, extent, duration and recovery following withdrawal. The withdrawal-only defense rule is approved and must not be undermined.
 - [ ] Exact passage, branch, Vault-navigation and anti-life mechanics; relationship to the species-associated use of anti-life.
 - [ ] Full Proposal II epic structure and any later separate main-canon review.
@@ -302,5 +309,7 @@ The creator explicitly approved all eight checklist categories for **Proposal II
 - v1.0: Finalized concept for review; proposed the colonial model, ecology and Spire hypothesis.
 - v1.1: Creator approved all eight development categories; redefined Core as subterranean mineralized Tyrm, established rare Spire as partially mineralized immobilized Tyrm and approved its extreme temporal-confusion defense. Clarified that original first-Tyrm ancestral habitat is not necessarily a true Core; distinguished defensive confusion from Saturation and Decoupling. No main-canon promotion.
 
-**Final guiding principle:** The Tyrm is an animal, not a god, machine or obedient vessel. At every scale it depends upon cooperation, variation and competition. Its death can make another world traversable. A Core is a mineralized subterranean Tyrm; a Spire is a rare immobilized, partially mineralized Tyrm that can still defend itself. Anti-life is the danger of denying a world the ability to change.
+- v1.2: Creator established death and deep-time burial as mandatory for Spire-to-Core succession; removed the living-Core alternative and resolved the transition question. No main-canon promotion.
+
+**Final guiding principle:** The Tyrm is an animal, not a god, machine or obedient vessel. At every scale it depends upon cooperation, variation and competition. Its death can make another world traversable. A Core is a dead, mineralized subterranean Tyrm; a Spire is a rare immobilized, partially mineralized Tyrm that can still defend itself. Anti-life is the danger of denying a world the ability to change.
 
