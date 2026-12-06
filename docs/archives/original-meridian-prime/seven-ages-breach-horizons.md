@@ -1,7 +1,7 @@
 ---
 review_id: MP-EPIC-II-AGES-001
 title: "The Seven Ages: Breach Horizons"
-version: "0.8"
+version: "0.9"
 status: "Provisional Proposal II historical framework / creator review required / non-canon"
 development_track: "Epic Development Proposal II"
 related: [tyrm-temporal-ecology-concept-review.md, genesis-core-biography.md]
@@ -10,7 +10,7 @@ tags: [unremembered-world, seven-ages, buried-ages, breach-horizons, core-discov
 
 # The Seven Ages: Breach Horizons
 
-**Status:** Development proposal, not an approved chronology. Companion to MP-TYRM-001 v1.9 and MP-GENESIS-001 v1.4. The First Age is approved as pre-Meridian prehistory; the other six age assignments remain provisional.
+**Status:** Development proposal, not an approved chronology. Companion to MP-TYRM-001 v2.0 and MP-GENESIS-001 v1.5. The First Age is approved as pre-Meridian prehistory; the other six age assignments remain provisional.
 
 ## Creator direction
 
@@ -55,7 +55,15 @@ Physical passages permit matter and organisms to move in either direction; this 
 
 A living Tyrm's body is not a feasible passage. Traversal is limited to the tunnels associated with its current location, interpreted provisionally as the already excavated passages leading up to/behind the animal; the creator's exact wording above is retained pending confirmation of orientation. The animal is not itself a vehicle, a portal one can pass through, or a controllable guide.
 
-**Critical open engineering constraint:** A months-long journey ordinarily exceeds the natural weeks-long passage life. The established additive TBM reinforcement is a plausible way to prolong local passage viability, but whether and how it can sustain a complete route, preserve the entrance behind the crew or permit safe return remains unresolved. Do not silently assume different clocks, guaranteed stabilization, progressive renewal or an immortal tunnel. Rare longer-lived routes remain possible. The Vault interprets branch destinations; it does not guarantee reachability or physically maintain a passage. No new traversal mechanism has been approved here.
+**CREATOR DIRECTION (verbatim):**
+
+> Artificial reinforcement can hold strong for at least a decade if it is not compromised by a Tyrm, large meridianquake, or opposing forces that want to restrict, control or destroy travel. The presence of the TBM naturally restricts free travel as it isn't designed to leave the tunnel. On another note travel to the first age would be considered dream travel so space hardiness of a TBM is no longer a prerequisite although pressurization and self contained recycled air are preferable for a TBM just in case you breach into a hostile environment.
+
+**Approved reinforcement rule:** Artificial reinforcement can hold for at least a decade if uncompromised by a Tyrm, a large Meridianquake, or opposing forces seeking to restrict, control or destroy travel. This resolves the basic weeks-versus-months engineering tension: natural passages usually collapse within weeks, but reinforced passages can support months-long journeys. A decade is a conditional minimum capability, not a fixed expiry or guaranteed safe return. Durability beyond that, repair, continuity, maintenance and failure mechanics remain open. Routine reinforcement alone is not Causal Saturation; coercive or excessive stabilization remains a risk under the previously approved model.
+
+**TBM restriction:** The TBM is designed to remain in the tunnel; its physical presence naturally restricts free movement. This is a practical bottleneck rather than a repeal of bidirectional physical permeability. Exact clearance, passing arrangements and deliberate blockade methods remain open. Pressurization and self-contained recycled air are preferred for hostile breach environments, not universal mandatory equipment. Independent spacecraft capability is no longer a First Age prerequisite.
+
+**Superseding First Age rule:** The expedition to the First Age of The Unremembered World is dream travel, not a required physical interstellar crossing. The earlier space-traversable TBM requirement is withdrawn. The First Age's historical existence and direct Tyrm-breach association, and Genesis's actual celestial journey, remain intact. Distinguish authentic memory content from hallucination: the creator has not yet specified whether this dream encounter is a faithful ancestral memory, an interpretive reconstruction or a mixture. Do not assert physical arrival, material exchange, intervention in the host planet's history, or a confirmed surviving physical ancestral tunnel through this dream. Exact dream access mechanism, fidelity, hazards and recovery remain under review. The established neurological dream-tunnel risks and rear-operator reversal rule remain applicable where relevant.
 
 Historical implications (proposed): a breach is not an instantaneous portal or a reliable road for trade. Local transfer near an opening, material transported by the Tyrm's Living Ark, short routes, exceptional persistent routes, and prepared TBM expeditions may have very different historical effects. Do not assume an organism or fluid necessarily traverses an entire long tunnel merely because the opening permits passage. Long-distance migration, sustained trade or cultural contact require a credible route, travel time and means of surviving collapse. A successful one-way crossing may have lasting ecological effects despite permanent loss of access. These are constraints on the seven age assignments, not approval of any specific migration or network.
 
@@ -69,7 +77,7 @@ The names below reuse the previously discussed Buried Ages in forward local hist
 
 | Age opened | Proposed landmark discovery / breach | Proposed aftermath and story opportunity |
 |---|---|---|
-| I. Unremembered (working name) | **Approved setting:** prehistory on **The Unremembered World**, Genesis’s original host planet, preceding arrival on Meridian Prime. Proposed first catastrophic breach associated with planetary destruction; exact opening horizon and cause unresolved. | Natural Tyrm evolution and ancestral Core formation. A Genesis-Tyrm-derived passage might theoretically reach an earlier history of the host planet, requiring a space-traversable TBM. |
+| I. Unremembered (working name) | **Approved setting:** prehistory on **The Unremembered World**, Genesis’s original host planet, preceding arrival on Meridian Prime. Proposed first catastrophic breach associated with planetary destruction; exact opening horizon and cause unresolved. | Natural Tyrm evolution and ancestral Core formation. The First Age is encountered through dream travel; physical arrival at the host planet and space-capable TBM are no longer required. Dream fidelity and mechanism remain open. |
 | II. Giants | A Tyrm hunts a shallow Core amid immense primordial ecosystems. | Natural migrations become visible in the landscape; early peoples may later mythologize giant creatures and sacred remains. |
 | III. Iron | Excavators discover a Core-associated passage previously produced by natural activity. Mechanical intervention opens or exposes a major crossing. | Civilizations develop organized traversal, route engineering and trade. Exact builders and historical technology lineage remain unassigned. |
 | IV. Glass | Another Tyrm-driven shallow-Core breach reveals a crystal-rich historical region. | Prosperity and experimentation with permanent stabilization; the risk of Causal Saturation becomes apparent. The apparent perfect civilization is a proposed encounter, not a dated fact. |
@@ -99,14 +107,14 @@ The creator selected the second of two alternatives: seven significant breach ev
 
 > Yes the first age is from pre-history so tunnels deived from the Genesis Tyrm could connect to the original host planet in theory but travel would require a space traversable TBM.
 
-The original world’s destruction is accepted as associated with the proposed first catastrophic breach, without fixing whether the destruction opened or terminated Age I. The route is theoretical, not guaranteed. Genesis’s physical interstellar trajectory is distinct from any surviving Tyrm passage. A space-traversable TBM is required, but does not automatically create an ancestral passage. See [Genesis biography](genesis-core-biography.md) for the approved direction and provisional vehicle requirements.
+The original world’s destruction is accepted as associated with the proposed first catastrophic breach, without fixing whether the destruction opened or terminated Age I. The route is theoretical, not guaranteed. Genesis’s physical interstellar trajectory is distinct from any surviving Tyrm passage. The quoted space-traversable TBM requirement is superseded by the creator's subsequent dream-travel decision. See the current [Genesis biography](genesis-core-biography.md).
 
 **Creator-approved designation:** Genesis’s original host planet is The Unremembered World. Its actual historical name remains unknown, reserved for possible discovery by the Seven Witnesses. This does not fix the First Age’s exact event boundary.
 
 ## Open review
 
 - What precise breach/discovery event defines the First Age, how does the destruction relate to it, and when is Genesis first discovered by the fellowship?
-- Can an ancestral passage be located and traversed by a space-capable TBM, and what are the vehicle’s operational limits?
+- How is the First Age dream accessed, what is its historical fidelity, and how can the fellowship distinguish authentic memory from hallucination?
 - Should each of the seven ages begin at a breach, end at a breach, or be a named interval between remembered horizons? The table uses opening horizons provisionally.
 - Are the seven horizons part of one remembered cultural chronology, or compiled from different histories?
 - Which Tyrm behaviors or circumstances produce the defining breaches, and which are subsequently discovered or affected by mechanical intervention?
