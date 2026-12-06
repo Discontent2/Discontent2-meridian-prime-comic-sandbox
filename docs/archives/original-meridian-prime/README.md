@@ -15,19 +15,20 @@
 | MP-ORIGINAL-004 | 08–09 | Red Flags; The Correction | [Manuscript 04 — Chapters 08–09](manuscript-04-chapters-08-09.md) | Received 2026-12-06 |
 | MP-ORIGINAL-005 | 10–11 | Idle Hands; Calibration | [Manuscript 05 — Chapters 10–11](manuscript-05-chapters-10-11.md) | Received 2026-12-06 |
 | MP-ORIGINAL-006 | 12–13 | The Reference Frame; Home | [Manuscript 06 — Chapters 12–13](manuscript-06-chapters-12-13.md) | Received 2026-12-06 |
+| MP-ORIGINAL-007 | 14–15 | The Palindrome; Retrograde | [Manuscript 07 — Chapters 14–15](manuscript-07-chapters-14-15.md) | Received 2026-12-06 |
 
-Chapters 14–26: not yet supplied. Do not invent or reconstruct missing manuscript text.
+Chapters 16–26: not yet supplied. Do not invent or reconstruct missing manuscript text.
 
 ## The Book of Tenet — companion archive
 
-[The Book of Tenet: Possible Interpretations Companion Archive](the-book-of-tenet-possible-interpretations.md) (MP-TENET-INTERPRETATIONS) collects the mythology, chapter analysis, competing hypotheses and prediction ledger through chapters 01–13. The creator's working title is The Book of Tenet. The companion is speculative development apocrypha, separate from the verbatim historical manuscript; extend it as new tranches arrive.
+[The Book of Tenet: Possible Interpretations Companion Archive](the-book-of-tenet-possible-interpretations.md) (MP-TENET-INTERPRETATIONS) collects the mythology, chapter analysis, competing hypotheses and prediction ledger through chapters 01–15. The creator's working title is The Book of Tenet. The companion is speculative development apocrypha, separate from the verbatim historical manuscript; extend it as new tranches arrive.
 
 ## Search index
 
 - The Book of Tenet / Book of Tenet / possible interpretations companion archive / MP-TENET-INTERPRETATIONS / Seven Who Were One / Seven Who Became One / Seven Iterations / Apocryphal Traverse / Seven Buried Ages / Chronophage / Eternal Pillar / Longest Dusk / Chronological Aftereffect / Seven Drownings of Aquapolis / Voyage of the Seventh Horizon / Belly of the World
 
 - Original Meridian Prime novel / original 26-chapter book / first Meridian Prime manuscript / legacy novel / original manuscript / notes app
-- Time Boring Machine / TBM / time-boring machinery (creator-reported subject of the original novel; not yet present in Chapters 01–13)
+- Time Boring Machine / TBM / time-boring machinery (creator-reported subject of the original novel; not yet present in Chapters 01–15)
 - Tenet Noctsid / Noctsid’s Meridian / The Tenet / The Weight of a Crooked Line / The Distance
 - Khepri-9 / Oort Cloud / ice moons / helium-3 / asteroid belt / iridium / intercontinental superhighway
 - Survey satellites / missing survey fleet / 43-second satellite window / 0.7-degree orbital deviation / two-degree traverse error / wire sight ring / optical level / grade rod / geometric integrity / crooked line
@@ -45,6 +46,8 @@ Chapters 14–26: not yet supplied. Do not invent or reconstruct missing manuscr
 - Idle Hands / Calibration / REFERENCE LOCK — ACTIVE / continue within tolerance / golden crystal storm / Golden Turning / Storm of Unmade Roads / ultraviolet / infrared / wounded eye / middle-school blindness / mother's music / Mother Song / 312 meters / Uncounted Marker / anticipatory bike tracks / Road Before the Traveler / Independent Witness / Perfect Measure (hypotheses labeled in companion)
 
 - The Reference Frame / Home / 184 meters / Great Stillness / Threshold Without a Door / Refusal of Perfection / Paradise Without Purpose / Imperfect Meridian / Scars of Testimony / Thousand Homes / Riderless Steed / naturally occurring time crystals / Stones of Unfinished Time / Three Offers / Fourth Answer / homecoming (hypotheses labeled in companion)
+
+- The Palindrome / Retrograde / closed paths / backstep / seven-minute future timestamp / RETURN — SUCCESSFUL / YOU’VE ALREADY STAYED / apparent duplicate Tenet / out-of-phase hands / welding visor / Veil of the Witness / time wars / deep-field satellite trackers / relay stations / grandfather paradox / Eternal Ancestor / Palindromic Line / messages to son / Letters Before the Birth (hypotheses labeled in companion)
 
 ## Archival rules
 
