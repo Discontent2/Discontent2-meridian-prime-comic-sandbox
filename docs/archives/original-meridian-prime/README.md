@@ -2,7 +2,8 @@
 
 **Archive ID:** MP-ORIGINAL  
 **Status:** Historical creator-supplied manuscript; sandbox only; not current canon.  
-**Expected length:** 26 chapters, as reported by the creator.  
+**Earlier estimated length:** 26 chapters, as reported by the creator.  
+**Supplied coverage:** Chapters 01–20, ending with Chapter 20 / Epilogue. Additional material or alternate versions unconfirmed.  
 **Purpose:** Preserve the original novel in sequential, independently findable master files as the creator supplies notes-app transcriptions; support later mythic and legacy-lore mining without retroactive canonization.
 
 ## Tranche register
@@ -18,12 +19,13 @@
 | MP-ORIGINAL-007 | 14–15 | The Palindrome; Retrograde | [Manuscript 07 — Chapters 14–15](manuscript-07-chapters-14-15.md) | Received 2026-12-06 |
 | MP-ORIGINAL-008 | 16–17 | The Family Moto; Ghost in the Machine | [Manuscript 08 — Chapters 16–17](manuscript-08-chapters-16-17.md) | Received 2026-12-06 |
 | MP-ORIGINAL-009 | 18 | Constraint | [Manuscript 09 — Chapter 18](manuscript-09-chapter-18.md) | Received 2026-12-06 |
+| MP-ORIGINAL-010 | 19–20 | Means of Egress; A way through (Epilogue) | [Manuscript 10 — Chapters 19–20 / Epilogue](manuscript-10-chapters-19-20.md) | Received 2026-12-06 |
 
-Chapters 19–26: not yet supplied. Do not invent or reconstruct missing manuscript text.
+Chapters 01–20 are archived consecutively, including the supplied epilogue. Chapters 21–26 were previously anticipated but have not been supplied; their existence is unconfirmed. Do not invent or reconstruct additional manuscript text.
 
 ## The Book of Tenet — companion archive
 
-[The Book of Tenet: Possible Interpretations Companion Archive](the-book-of-tenet-possible-interpretations.md) (MP-TENET-INTERPRETATIONS) collects the mythology, chapter analysis, competing hypotheses and prediction ledger through chapters 01–18. The creator's working title is The Book of Tenet. The companion is speculative development apocrypha, separate from the verbatim historical manuscript; extend it as new tranches arrive.
+[The Book of Tenet: Possible Interpretations Companion Archive](the-book-of-tenet-possible-interpretations.md) (MP-TENET-INTERPRETATIONS) collects the mythology, chapter analysis, competing hypotheses and prediction ledger through chapters 01–20 / Epilogue. The creator's working title is The Book of Tenet. The companion is speculative development apocrypha, separate from the verbatim historical manuscript; extend it as new tranches arrive.
 
 ## Search index
 
@@ -54,6 +56,8 @@ Chapters 19–26: not yet supplied. Do not invent or reconstruct missing manuscr
 - The Family Moto / Ghost in the Machine / repeatable geometry / built until they held / Time Boring Machine / TBM / segmented body / smooth tapered extrusion nozzle / crucible / partially melted crystalline regolith / light cone / INJECTION VECTOR — READY / temporal injection / sector-wide stabilization / validation into existence / Worm That Wrote the World / Great Narrowing / First Meridian / seven independent anchors (hypotheses labeled in companion)
 
 - Constraint / anti-life / absence of change / structural anchor / Thomas Noctsid / operator ID / extrusion head wear / silent warning / preselected light cone / continued line extension / Worm That Would Not Stop / dormant encrypted channels / son responses / Children of Every Tomorrow / Margin of Life / Perfect Death (hypotheses labeled in companion)
+
+- Means of Egress / A way through / epilogue / unfinished line / quantum tunnel / 20 percent battery / ringing in ears / snow-dusted walkway / nine-year-old son / model rover / last photograph / laughter outside the frame / homecoming / Two Completions / Ring of Remembrance / Feast of Ordinary Things / three-epic synthesis (hypotheses labeled in companion)
 
 ## Archival rules
 
