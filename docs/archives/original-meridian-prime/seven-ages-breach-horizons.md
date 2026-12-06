@@ -1,7 +1,7 @@
 ---
 review_id: MP-EPIC-II-AGES-001
 title: "The Seven Ages: Breach Horizons"
-version: "0.1"
+version: "0.2"
 status: "Provisional Proposal II historical framework / creator review required / non-canon"
 development_track: "Epic Development Proposal II"
 related: tyrm-temporal-ecology-concept-review.md
@@ -28,7 +28,7 @@ A breach is an opening, not automatically a disaster. Its closure may leave a Lo
 
 ## Proposed seven landmark horizons
 
-The names below reuse the previously discussed Buried Ages in forward local historical order for convenience. The ancient fellowship encounters their evidence in reverse. These are seven remembered major horizons, not exactly seven Cores, Tyrms, breaches or mutually exclusive histories. Their chronology and association with existing mythic names remain open.
+The names below reuse the previously discussed Buried Ages in forward local historical order for convenience. The ancient fellowship encounters their evidence in reverse. **CREATOR-APPROVED STRUCTURAL RULE:** The Seven Ages represent seven significant breach events involving a potentially smaller number of distinct Cores, not the discovery of seven separate Cores. A single Core may be discovered, exploited, lost and rediscovered across multiple ages. The number of distinct Cores and their event assignments remain open. These are seven remembered major horizons, not the total number of breaches, Tyrms or mutually exclusive histories. Their chronology and association with existing mythic names remain open.
 
 | Age opened | Proposed landmark discovery / breach | Proposed aftermath and story opportunity |
 |---|---|---|
@@ -47,6 +47,10 @@ Five natural-hunt horizons and two mechanical-discovery horizons are an illustra
 At each horizon the fellowship can encounter ruins, earlier periods of prosperity and the foundational discovery itself. The same civilization can appear in multiple ages, and its rise and fall may span several breach horizons. The Vault reconstructs possible outcomes but does not prove them. The TBM traverses/stabilizes Tyrm routes; it cannot freely select arbitrary dates. Intervening in a historical event creates another accessible history rather than overwriting the source.
 
 The recurring mystery is whether a civilization's records describe a natural hunt, an artificial crossing, a catastrophic separation, or different interpretations of a single event. Geological strata, residual Looms, Core remains, dead Tyrms, route evidence, memory records and oral traditions provide independent witnesses.
+
+## Creator decision record
+
+The creator selected the second of two alternatives: seven significant breach events involving a potentially much smaller number of Cores, rather than seven distinct Core discoveries. This structural rule is approved for Proposal II development only. Individual age names, breach assignments, Core identities and chronology remain provisional.
 
 ## Open review
 
