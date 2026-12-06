@@ -1,7 +1,7 @@
 ---
 review_id: MP-GENESIS-001
 title: "The Genesis Core: Biography of the First Ark"
-version: "1.3"
+version: "1.4"
 date: 2026-12-06
 status: "Creator-approved Proposal II direction; implementation details under review; non-canon"
 development_track: "Epic Development Proposal II"
@@ -12,7 +12,7 @@ tags: [unremembered-world, genesis-core, genesis-spire, celestial-core, exposed-
 # The Genesis Core
 ## Biography of the First Ark
 
-**Review ID:** MP-GENESIS-001 | **Version:** 1.3 | **Scope:** Proposal II only; no main-canon promotion.
+**Review ID:** MP-GENESIS-001 | **Version:** 1.4 | **Scope:** Proposal II only; no main-canon promotion.
 
 ### Creator decision, verbatim
 
@@ -34,7 +34,7 @@ The revised origin is an already formed celestial Core, not a complete living Ty
 
 The potency half-life began with initial postmortem mineralization on the original planet, not the impact on Meridian Prime. It never reaches true depletion. Burial on Meridian Prime may permit renewed ecological development if the necessary lineages survive; it does not create the ancestral Core anew or automatically reset its potency clock.
 
-**Proposed bridge:** Some dormant biological passengers might survive within protected mineral cavities, enabling the existing Core to develop a new associated ecosystem when buried under suitable conditions. Survival of the three indispensable lineages, whether through sheltered propagules or compatible local partners, remains to be explained. The exact cause of the original planet's destruction, extent of surviving Core material, duration of transit, shielding, capture mechanism, orbit history and impact energetics remain open. Ordinary gravitational capture into a bound orbit requires an energy exchange or loss; a multi-body interaction or gas drag in a young system is a possible fictional-history detail, not an approved mechanism. No routine spacefaring Tyrm physiology or arbitrary spatial time travel is implied.
+**Proposed bridge:** Some dormant biological passengers might survive within protected mineral cavities, enabling the existing Core to develop a new associated ecosystem when buried under suitable conditions. **Superseding creator-approved explanation:** During growth, Genesis trapped associated symbiotic organisms in temporal stasis within its crystal structures. Impact fractured these Stasis Inclusions, releasing and reanimating preserved lineages. Causal Worms and naturally occurring fictional mineral time crystals already existed on Meridian Prime before the impact; the megalithic Genesis Core catalyzed growth to Tyrm proportions through the Threefold Quickening. Which indigenous and reanimated lineages supplied each developmental role remains open. Genesis did not revive its original dead Tyrm. The exact cause of the original planet's destruction, extent of surviving Core material, duration of transit, shielding, capture mechanism, orbit history and impact energetics remain open. Ordinary gravitational capture into a bound orbit requires an energy exchange or loss; a multi-body interaction or gas drag in a young system is a possible fictional-history detail, not an approved mechanism. No routine spacefaring Tyrm physiology or arbitrary spatial time travel is implied.
 
 ## 2. The biography
 
@@ -47,15 +47,15 @@ These are biological chapters, not the Seven Ages. A chapter can span immense ti
 | III. First Crossing | Natural feeding inadvertently opens temporal passages. The lineage begins accessing other histories. Whether the individual that becomes Genesis was literally the first Tyrm or an early founder remains to be resolved. |
 | IV. The First Tyrmfall | An early Tyrm dies on the origin world. Burial and sufficient pressure initiate mineralization and the potency half-life. The ancestral Core forms and can support a fertile ecology. |
 | V. The Lost World | The original planet is destroyed. The mineralized Genesis Core survives as an interstellar body; the original Tyrm is already dead. |
-| VI. The Celestial Wanderer | Genesis travels through deep space. Its potency persists despite decay; survival of associated organisms remains to be explained. |
+| VI. The Celestial Wanderer | Genesis travels through deep space. Its potency persists despite decay; some associated lineages survive in temporal stasis. |
 | VII. The Captured Star | Meridian Prime's star captures the wandering Core; subsequent gravitational evolution leads to capture by the planet and impact. |
-| VIII. The Exposed Genesis | The impact leaves the celestial Core partially exposed at the surface. It may resemble a pillar, but is not biologically a living Spire. Later burial and ecological reestablishment on Meridian Prime are the preferred continuation, subject to conditions. |
+| VIII. The Exposed Genesis | The impact leaves the celestial Core partially exposed at the surface. It may resemble a pillar, but is not biologically a living Spire. Impact fractures release and reanimate preserved symbiotic lineages. Later burial and ecological reestablishment, in conjunction with indigenous Causal Worms, support the emergence of megalithic Tyrms. |
 | IX. Return of the Children | Descendant Tyrms may hunt the ancestral Core's crystal-bearing deposits, producing natural breaches. Shallow Core hunting remains the leading historical breach cause; Genesis's depth and exposure history must support any specific hunt. A renewed nursery could contribute further Tyrm descendants if all three keystone lineages are viable. |
 | X. Discovery and Separation | One or more civilizations discover Genesis naturally or mechanically, possibly flourish around it, and later lose access. The preferred prior direction is a forgotten Genesis in a severed history, potentially a Meridian Prime history inaccessible from the present route network. Its precise modern relationship and current accessibility remain open. |
 
 ## 3. The impact and the planet
 
-The impact is an extraordinary founding event of Meridian Prime's Tyrm-associated temporal ecology. It does not automatically establish the origin of all life, all native peoples, every time-crystal deposit, the entire planet or every Core. Indigenous life may predate the arrival; exact native evolutionary history is open. The impact carries an interstellar biological inheritance and potentially a later cross-history dispersal lineage. Panspermia and chronospermia are distinct but may intersect through Genesis.
+The impact is an extraordinary founding event of Meridian Prime's Tyrm-associated temporal ecology. It does not automatically establish the origin of all life, all native peoples, every time-crystal deposit, the entire planet or every Core. Indigenous Causal Worms and naturally occurring fictional mineral time crystals predate the arrival; the rest of native evolutionary history is open. The impact carries an interstellar biological inheritance and potentially a later cross-history dispersal lineage. Panspermia and chronospermia are distinct but may intersect through Genesis.
 
 **Proposed traces for later story development:** an ancient buried impact structure, anomalous crystalline fragments, mineralized colonial anatomy mistaken for extraterrestrial rock, and discontinuous deposits or records associated with the Core's residual temporal influence. Do not assert confirmed crater dimensions, global extinction, dates, locations, orbit changes or a named modern landmark. The impact need not itself be a traversable breach; whether a major breach coincides with the impact or a later discovery is open.
 
@@ -90,8 +90,8 @@ See [Seven Ages: Breach Horizons](seven-ages-breach-horizons.md) for the approve
 ## 6. Remaining decisions
 
 - The Unremembered World’s actual historical name, location and whether the Genesis individual is the literal first Tyrm or first Core-producing early Tyrm.
-- Cause of origin-planet destruction, extent of the surviving Core fragment or body, transit duration, stellar and planetary capture mechanisms, survival of associated organisms.
-- Whether the exposed Core was historically named Genesis Spire; shape and residual temporal effects at the impact site; whether and how the local symbiotic ecosystem recovered.
+- Cause of origin-planet destruction, extent of the surviving Core fragment or body, transit duration, stellar and planetary capture mechanisms, distribution of stasis inclusions and survival of individual associated organisms.
+- Whether the exposed Core was historically named Genesis Spire; shape and residual temporal effects at the impact site; details of local symbiotic ecosystem reestablishment.
 - Impact date, geography, pressure history, burial duration, fertility timeline, and indigenous life at arrival.
 - Precise First Age breach event, the relationship of planetary destruction to it, and whether impact or later rediscovery belongs to another landmark horizon.
 - Whether ancestral tunnels remain physically accessible, how they span separated planetary locations, and design/limits of the required space-traversable TBM.
@@ -105,5 +105,7 @@ See [Seven Ages: Breach Horizons](seven-ages-breach-horizons.md) for the approve
 **Revision history:** v1.0 proposed a living Tyrm surviving impact as a Spire. v1.1 supersedes this: Genesis was an already formed Core from a destroyed planet, wandered through deep space, was captured by the star and then Meridian Prime, and remained partially exposed after impact. The biological Spire distinction is preserved; cultural naming and ecological survival remain under review. v1.2 establishes the First Age as pre-Meridian prehistory, the theoretical ancestral host-world route, and the requirement for a space-traversable TBM.
 
 **v1.3:** Creator approved The Unremembered World as the designation for Genesis’s original host planet; its actual name remains a possible revelation for the Seven Witnesses.
+
+**v1.4:** Creator established temporal-stasis preservation and impact-fracture reanimation, indigenous pre-impact Causal Worms and fictional time crystals, and Genesis as the catalyst for megalithic Tyrms. Alpha-grade potency is required for successful Threefold Quickening together with all three lineages; see MP-TYRM-001 v1.7. Exact potency thresholds and individual symbiont origins remain open.
 
 **Guiding image:** A world dies. Its buried inheritance crosses the darkness between stars and falls upon another world. The animal is long dead, but its legacy has not ended.
