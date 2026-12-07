@@ -1,7 +1,7 @@
 ---
 review_id: MP-GENESIS-001
 title: "The Genesis Core: Biography of the First Ark"
-version: "1.7"
+version: "1.8"
 date: 2026-12-06
 status: "Creator-approved Proposal II direction; implementation details under review; non-canon"
 development_track: "Epic Development Proposal II"
@@ -12,7 +12,7 @@ tags: [unremembered-world, genesis-core, genesis-spire, celestial-core, exposed-
 # The Genesis Core
 ## Biography of the First Ark
 
-**Review ID:** MP-GENESIS-001 | **Version:** 1.7 | **Scope:** Proposal II only; no main-canon promotion.
+**Review ID:** MP-GENESIS-001 | **Version:** 1.8 | **Scope:** Proposal II only; no main-canon promotion.
 
 ### Creator decision, verbatim
 
@@ -111,10 +111,20 @@ The Great Convergence is the defining Tyrm-breach event of Age I: multiple Tyrms
 
 See [Age I dossier](age-01-the-unremembered-world.md) for the historical development. Genesis was already a Core before the catastrophe, and its physical escape into interstellar space is distinct from the later Composite Dream.
 
+### Tunnel-dependent memories of the Unmaking
+
+**Creator decision (verbatim):**
+
+> Obscure, The great convergence is remembered as B and/or C depending on the Tyrm who built the tunnel you currently inhabit and their specific inherited memories from Genesis core.
+
+The exact astronomical catastrophe is deliberately obscured, not a question requiring definitive resolution during development. The Great Convergence and planetary instability, coincident astronomical catastrophe, planetary destruction and Genesis's survival remain established. The Composite Dream of these events differs according to the Tyrm that excavated the currently inhabited tunnel and the specific transgenerational epigenetic memories it inherited from the Genesis Core lineage. The dream may depict tidal disruption (option B), stellar catastrophe (option C), or both. Neither account is confirmed as objective history, nor is their combination proof both events occurred. Working descriptive names proposed by the assistant: The Sundering (tidal imagery) and The Burning (stellar imagery); names not separately approved.
+
+The Genesis Tyrm was already dead before the Unmaking. Inherited catastrophe memories associated with Genesis need not be firsthand memories of that animal: their exact provenance in the Core's associated biological inheritance remains unresolved. The dream can contain authentic fragments, distortions and hallucinations. No new physical route, memory transmission mechanism, confirmed civilization or guaranteed access to a dream is implied. The differing accounts are not separate physical universes. The Seven Witnesses may compare them, but the Vault cannot automatically settle their historical truth.
+
 ## 6. Remaining decisions
 
 - The Unremembered World’s actual historical name, location and whether the Genesis individual is the literal first Tyrm or first Core-producing early Tyrm.
-- Specific astronomical catastrophe and interaction with Great Convergence instability, extent of the surviving Core fragment or body, transit duration, stellar and planetary capture mechanisms, distribution of stasis inclusions and survival of individual associated organisms.
+- Deliberately obscured astronomical catastrophe; interaction with Great Convergence instability, extent of the surviving Core fragment or body, transit duration, stellar and planetary capture mechanisms, distribution of stasis inclusions and survival of individual associated organisms.
 - Whether the exposed Core was historically named Genesis Spire; shape and residual temporal effects at the impact site; details of local symbiotic ecosystem reestablishment.
 - Impact date, geography, pressure history, burial duration, fertility timeline, and indigenous life at arrival.
 - Precise Great Convergence breach sequence and mechanism of interaction with the astronomical catastrophe, and whether impact or later rediscovery belongs to another landmark horizon.
@@ -137,5 +147,7 @@ See [Age I dossier](age-01-the-unremembered-world.md) for the historical develop
 **v1.6:** Creator established the First Age Composite Dream assembled from transgenerational epigenetic inheritance. Historical fidelity of particular details, molecular carriers and discovery of the true name remain open.
 
 **v1.7:** Creator approved the Great Convergence as the source of planetary instability preceding a coincident astronomical catastrophe. Specific astronomical event and Genesis survival physics remain open.
+
+**v1.8:** Creator established tunnel-builder-dependent inherited accounts depicting tidal disruption and/or stellar catastrophe. Objective astronomical cause deliberately remains obscure.
 
 **Guiding image:** A world dies. Its buried inheritance crosses the darkness between stars and falls upon another world. The animal is long dead, but its legacy has not ended.
