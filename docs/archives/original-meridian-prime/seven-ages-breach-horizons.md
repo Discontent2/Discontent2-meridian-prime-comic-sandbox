@@ -1,7 +1,7 @@
 ---
 review_id: MP-EPIC-II-AGES-001
 title: "The Seven Ages: Breach Horizons"
-version: "0.19"
+version: "0.20"
 status: "Provisional Proposal II historical framework / creator review required / non-canon"
 development_track: "Epic Development Proposal II"
 related: [tyrm-temporal-ecology-concept-review.md, genesis-core-biography.md]
@@ -153,9 +153,19 @@ Early saurian populations emerged during the transition between widespread Tyrm 
 
 **Age III direction:** See [Age III: Revelation](age-03-revelation.md) (MP-EPIC-II-AGE-III-001 v0.1). Creator approved B+D (early industrial and uneven development), the Tyrm-derived origin of the pressure/heat/rhythm triad and combined Interrupted Hunt/Returning Expedition direction; hybrid pressure-caste and Age-Signs are working concepts. The four explicitly deferred tasks are central civilization, defining breach detail, triad philosophy/science, and faction names.
 
-**Age IV direction:** [Age IV: Convergence](age-04-convergence.md) (MP-EPIC-II-AGE-IV-001 v0.2) records the unfamiliar people encounter, proposed future Antisapien descendants with saurian ancestry and contact-derived phenotype, contradictory origin accounts (D), and eventual revelation to the Seven Witnesses (C). Main canon compatibility remains conditional; precise stranding, proof and relationship to modern Antisapiens remain open.
+**Age IV direction:** [Age IV: Convergence](age-04-convergence.md) (MP-EPIC-II-AGE-IV-001 v0.3) records the unfamiliar people encounter, proposed future Antisapien descendants with saurian ancestry and contact-derived phenotype, contradictory origin accounts (D), and eventual revelation to the Seven Witnesses (C). Main canon compatibility remains conditional; precise stranding, proof and relationship to modern Antisapiens remain open.
 
 **Age IV arrival update:** Creator approved the combined Exodus and Double Traverse scenario and raised the possibility of human companions or leaders among the future Antisapien refugees. Human participation and its continuity reconciliation remain open. See the Age IV dossier for guardrails.
+
+## The Twilight of Convergence: secrecy and the proposed dark age
+
+**Creator direction (verbatim):**
+
+> refugees deliberately withhold this knowledge, attempting to prevent the Time Wars. Withholding knowledge eventually leads to distrust. Which leads to a dark age where knowledge is so sequestered that nearly everything is forgotten?
+
+The refugees deliberately withhold knowledge of the Time Wars in an attempt to prevent those wars in their receiving history. The withholding eventually produces distrust. This is the selected transition out of Age IV. A dark age characterized by extreme sequestration of knowledge and widespread forgetting is the creator-raised preferred consequence, to be developed as the proposed Age V direction; its exact placement relative to the Time Wars and defining Tyrm breach remain open. No automatic causal loop, inevitable repetition of the source future, or confirmed human involvement is implied.
+
+**Proposed development:** Initially selective restrictions protect dangerous temporal information while beneficial knowledge is exchanged. Over generations the original rationale is lost; competing institutions restrict access, segregate archives and technical expertise, and distrust one another. An archive may survive while the knowledge of how to read, maintain or apply it disappears. A Tyrm-related breach or ensuing Severance could isolate knowledge-bearing populations and render the fragmented system unrecoverable. The exact event, which knowledge survives, and whether war precedes, accompanies or follows the dark age are not yet approved. The dark age is epistemic and institutional, not necessarily universal technological regression, Causal Saturation or literal memory erasure. No specific faction, villain or future catastrophe is confirmed.
 
 ## Open review
 
