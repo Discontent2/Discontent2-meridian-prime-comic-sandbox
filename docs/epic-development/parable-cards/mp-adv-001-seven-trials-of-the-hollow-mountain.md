@@ -1,7 +1,7 @@
 ---
 story_id: MP-ADV-001
 title: "The Seven Trials of the Hollow Mountain"
-version: "0.17"
+version: "0.18"
 date: 2026-12-06
 status: "Creator-approved quest, protagonist, dual temptation, Enchantress, guardian creature and fertility/life-cycle crisis directions; details under development; sandbox only; non-canon"
 related: [../epic-architecture/mythic-adventure-cycle.md, ../README.md]
@@ -109,3 +109,8 @@ Approves the preceding seven-trial sequence: (I) Gate of Breath, violent pressur
 > A+B+C+D
 
 Approves all four proposed outcomes: (A) the Beast-Keeper and his beloved remain together and accept the possibility of not producing biological offspring; (B) they eventually adopt and raise an orphaned child; (C) in later years the temporal disturbance subsides, allowing natural reproduction; (D) under circumstances to be developed in a later story, they become guardians of the Enchantress's child, unknowingly raising the Returning Betrayer's biological offspring. These outcomes can coexist in a chronological arc. The recommended working integration is that B and D describe the same adopted child unless the creator later distinguishes them; this is an interpretation, not a separately confirmed detail. D necessarily implies the Enchantress successfully produces viable offspring, but exact conception, egg deposition, hatching, her subsequent fate, and how the child becomes an orphan or enters their care remain open. C allows natural reproduction and does not independently establish a specific number of biological children or guarantee a particular pregnancy. The couple's commitment is not conditional on reproductive success. Option E, historically contradictory accounts of their fate, was not selected. The three proposed epilogue scenes (full disclosure on homecoming, the Enchantress's egg, the Burrow Queen retrieving and returning her egg to dormancy) are compatible but not all explicitly approved by this selection; egg recovery and dormancy remain pending confirmation. The child's later independent adventures and incorporation into composite Wanderer lore remain development possibilities. No main canon changes.
+
+## Creator decision: Enchantress's final journey and independent sequel (v0.18)
+> I agree with your suggestion
+
+Approves C+E (fatal temporal pathology due to prolonged egg exposure, and departure after the Chronovore abandons the mountain, followed by the Enchantress's death during her journey with her child). Develop in [The Child of the Sleeping Mountain](mp-adv-002-the-child-of-the-sleeping-mountain.md), a separate adventure linked by the child's eventual adoption. Exact pathology, migration trigger, egg recovery, death and adoption logistics remain open. No main canon changes.
