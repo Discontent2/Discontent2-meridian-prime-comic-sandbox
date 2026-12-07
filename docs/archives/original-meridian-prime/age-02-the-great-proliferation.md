@@ -1,7 +1,7 @@
 ---
 review_id: MP-EPIC-II-AGE-II-001
 title: "Age II: The Great Proliferation / The Age of Giants"
-version: "0.2"
+version: "0.3"
 date: 2026-12-06
 status: "Creator-approved Proposal II direction; detailed chronology, ecology and species relationships under review; non-canon"
 related: [age-01-the-unremembered-world.md, genesis-core-biography.md, tyrm-temporal-ecology-concept-review.md, seven-ages-breach-horizons.md]
@@ -51,13 +51,21 @@ Tyrms are relatively abundant in Age II, unlike ages of local absence or mythic 
 
 > Early saurian populations emerged in-between proliferation and rarity.
 
-Early saurian populations emerged during the transition between widespread Tyrm proliferation and increasing rarity. Their emergence is neither fixed at the peak of Tyrm abundance nor placed after Tyrms became entirely absent. This qualifies the previous broad statement that intelligence developed after the Great Proliferation: the preferred setting is its declining phase, when direct encounters may still occur. The pace, geographical distribution, cause of the decline, degree of early saurian intelligence, and whether rare Tyrms coexist with later civilizations remain open. Local rarity does not imply true lineage extinction. The relationship of these populations to modern Aeonolacertians remains subject to canon review. Early saurian populations may observe Tyrms and acquire pressure-, rhythm- or geological-ecology adaptations over deep time. The preferred connection to early ancestors of Aeonolacertians is subject to canon review; do not assert the modern species arose on Meridian Prime rather than elsewhere, or that any specific lineage is a confirmed ancestor. The Tyrms may later inspire myths of mountain builders, but no particular myth is proven factual.
+Early saurian populations emerged during the transition between widespread Tyrm proliferation and increasing rarity. Their emergence is neither fixed at the peak of Tyrm abundance nor placed after Tyrms became entirely absent. This qualifies the previous broad statement that intelligence developed after the Great Proliferation: the preferred setting is its declining phase, when direct encounters may still occur. The pace, geographical distribution, specific ecological drivers of the migration, degree of early saurian intelligence, and whether rare Tyrms coexist with later civilizations remain open. Local rarity does not imply true lineage extinction. The relationship of these populations to modern Aeonolacertians remains subject to canon review. Early saurian populations may observe Tyrms and acquire pressure-, rhythm- or geological-ecology adaptations over deep time. The preferred connection to early ancestors of Aeonolacertians is subject to canon review; do not assert the modern species arose on Meridian Prime rather than elsewhere, or that any specific lineage is a confirmed ancestor. The Tyrms may later inspire myths of mountain builders, but no particular myth is proven factual.
 
 The Seven Witnesses could physically encounter Age II if a navigable passage is available; unlike Age I, dream travel is not a mandatory access method. Existing constraints on natural collapse, reinforcement, transit time, navigation and tunnel-bound TBMs remain in force. No guaranteed route or survival.
 
+## Deep-time vertical migration
+
+**Creator direction (verbatim):**
+
+> I think natural ecological processes cause diel vertical migration through the planet over deep time cycles
+
+The transition from Tyrm proliferation to rarity is a natural ecological process involving vertical migration through Meridian Prime over deep-time cycles, analogous to diel vertical migration in marine ecology. Here the analogue operates on geological rather than literal day/night timescales; no fixed period, synchronous planetwide cycle, depth limit, direction at any particular age or return schedule is established. Surface-accessible and shallow Tyrm populations may become rare as animals migrate to deeper habitats, while later movements may bring Tyrms toward shallower regions again. Rarity in the experience of a civilization need not imply a decline of the entire lineage. Temporal migration and elevated traversal mortality remain distinct, complementary established processes. The exact ecological cues, relationship between Core potency and burial pressure, energetic constraints, and habitat requirements remain under review. The creator's direction does not establish that early saurians caused the decline. Proposed working term: **Deep-Time Vertical Migration**.
+
 ## Next decisions
 
-- What drove the transition from Tyrm proliferation to rarity?
+- What ecological cues drive the vertical migration cycle, and how does it affect the accessibility of Cores to early saurians?
 
 - Which ecological or geological region received the first major migration, and was it an earlier or later history relative to Genesis's impact?
 - What made the migrant's eventual Core sufficiently fertile and potent to become a major satellite nursery?
