@@ -1,7 +1,7 @@
 ---
 review_id: MP-EPIC-II-AGES-001
 title: "The Seven Ages: Breach Horizons"
-version: "0.20"
+version: "0.21"
 status: "Provisional Proposal II historical framework / creator review required / non-canon"
 development_track: "Epic Development Proposal II"
 related: [tyrm-temporal-ecology-concept-review.md, genesis-core-biography.md]
@@ -10,7 +10,7 @@ tags: [unremembered-world, seven-ages, buried-ages, breach-horizons, core-discov
 
 # The Seven Ages: Breach Horizons
 
-**Status:** Development proposal, not an approved chronology. Companion to MP-TYRM-001 v2.2 and MP-GENESIS-001 v1.8. Age I and the broad Age II and III directions are creator-approved for Proposal II; Age IV's encounter and ancestry mystery are selected; its precise breach and Ages V–VII remain provisional.
+**Status:** Development proposal, not an approved chronology. Companion to MP-TYRM-001 v2.2 and MP-GENESIS-001 v1.8. Age I and the broad Age II and III directions are creator-approved for Proposal II; Age IV's encounter and ancestry mystery are selected; Age V's Silence and revised Time Wars/Reawakening progression are approved directions; precise later-age events remain under review.
 
 ## Creator direction
 
@@ -89,9 +89,9 @@ The names below reuse the previously discussed Buried Ages in forward local hist
 | II. Great Proliferation / Giants | **Approved direction:** a Meridian-born Tyrm migrates from the Genesis ecosystem, breaches into a resource-poor region/history, disperses its Living Ark and eventually dies, enabling a new Core. | Genesis arrives before intelligent life develops; subsequent Tyrm abundance and diversification, followed by early saurian emergence during the transition to Tyrm rarity, distinguish Age II. Exact evolutionary relationships, Core fertility and chronology remain open. |
 | III. Revelation / Iron | **Approved direction:** a shallow-Core excavation intersects a natural Tyrm hunt and breach following pressure, heat and rhythm anomalies; an early expedition returns with extraordinary evidence. | Uneven early industrial saurian cultures develop Age-Signs, the pressure/heat/rhythm principle and early temporal science. Mature traversal technology, detailed event and factions remain under review. |
 | IV. Convergence / Glass | **Selected direction:** Tyrm-derived contact with apparently unfamiliar people; future Antisapien descendants stranded in Age IV are the preferred explanation. Approved Exodus + Double Traverse: refugees fleeing a future catastrophe meet an ancient saurian expedition in connected Tyrm tunnels after losing their return route. Exact mechanics remain open. | Contradictory ancestry accounts, shared saurian ancestry as a later epic revelation, possible cultural exchange and prosperity. Preserve Àæonos-contact origins and independent true conjugate-life civilization. |
-| V. Ash | A Tyrm breach is directly associated with a mechanically exploited route and major connection crisis. | Rival access claims, Time Wars, and catastrophic Severance. The war's exact origin and date remain open. |
-| VI. Drowned | A coastal or submerged shallow Core is revealed through a Tyrm hunt. | Flood or loss of access becomes associated with a version of Aquapolis; possible rescue, exchange, or isolation stories. Do not identify this with the established A-30 catastrophe. |
-| VII. Remnants | A new Tyrm hunt reveals a shallow Core and opens access to otherwise lost worlds. | Survivors recover enough knowledge to assemble the mixed-species ancient Traverse; the expedition discovers earlier horizons in reverse. The modern era is not automatically this age. |
+| V. Silence | **Approved direction:** Broken Network + Forbidden Breach; a new Tyrm breach threatens to expose concealed knowledge, while natural route disruption and attempts to restrict access contribute to collapse. | The Great Forgetting: fragmented, sequestered archives and expertise become inaccessible. Uneven regression, loss of practical knowledge. |
+| VI. Time Wars | **Approved broad placement:** after Age V; specific defining Tyrm breach remains open. | Conflicts over recovery and control of lost knowledge. Earlier Drowned and Aquapolis ideas remain optional subordinate motifs, not confirmed age assignments; do not conflate with A-30. |
+| VII. Reawakening / Remnants | A new Tyrm hunt reveals a shallow Core and opens access to otherwise lost worlds. | Survivors recover enough knowledge to assemble the mixed-species ancient Traverse; the expedition discovers earlier horizons in reverse. The modern era is not automatically this age. |
 
 The distribution of natural breach circumstances and associated mechanical discoveries or interventions is not fixed; all seven horizons must be directly tied to Tyrm breaches. Apart from the approved prehistoric setting and ancestral route possibility of Age I, individual event names, settings, civilization identities, causes and consequences remain under review.
 
@@ -163,9 +163,11 @@ Early saurian populations emerged during the transition between widespread Tyrm 
 
 > refugees deliberately withhold this knowledge, attempting to prevent the Time Wars. Withholding knowledge eventually leads to distrust. Which leads to a dark age where knowledge is so sequestered that nearly everything is forgotten?
 
-The refugees deliberately withhold knowledge of the Time Wars in an attempt to prevent those wars in their receiving history. The withholding eventually produces distrust. This is the selected transition out of Age IV. A dark age characterized by extreme sequestration of knowledge and widespread forgetting is the creator-raised preferred consequence, to be developed as the proposed Age V direction; its exact placement relative to the Time Wars and defining Tyrm breach remain open. No automatic causal loop, inevitable repetition of the source future, or confirmed human involvement is implied.
+The refugees deliberately withhold knowledge of the Time Wars in an attempt to prevent those wars in their receiving history. The withholding eventually produces distrust. This is the selected transition out of Age IV. A dark age characterized by extreme sequestration of knowledge and widespread forgetting is the creator-raised preferred consequence, now approved as Age V preceding the Time Wars; see the Age V dossier for the defining breach direction. No automatic causal loop, inevitable repetition of the source future, or confirmed human involvement is implied.
 
 **Proposed development:** Initially selective restrictions protect dangerous temporal information while beneficial knowledge is exchanged. Over generations the original rationale is lost; competing institutions restrict access, segregate archives and technical expertise, and distrust one another. An archive may survive while the knowledge of how to read, maintain or apply it disappears. A Tyrm-related breach or ensuing Severance could isolate knowledge-bearing populations and render the fragmented system unrecoverable. The exact event, which knowledge survives, and whether war precedes, accompanies or follows the dark age are not yet approved. The dark age is epistemic and institutional, not necessarily universal technological regression, Causal Saturation or literal memory erasure. No specific faction, villain or future catastrophe is confirmed.
+
+**Age V direction:** [Age V: The Age of Silence](age-05-the-age-of-silence.md) (MP-EPIC-II-AGE-V-001 v0.1) records the creator-approved Great Forgetting, combined Broken Network/Forbidden Breach, dark age before the Time Wars, and later Reawakening. The Seven Witnesses originate from a post-Forgetting civilization; exact origin is open. Age V Ash and Age VI Drowned are superseded as primary assignments. Detailed Age VI and VII breaches remain to be developed.
 
 ## Open review
 
