@@ -27,8 +27,8 @@ Suno song index
 
 | Song | Artist | Album / Project | Status | Style | Notes |
 |---|---|---|---|---|---|
-| Private Transmission | Sable Sail (Tenet's mother; sandbox) | TBD | Creator praised; prompt archived | Hypnagogic pop / psychedelic darkwave / dub disco | 106 BPM target; 65% Weirdness, 85% Style Influence, Medium Variety suggested. [Full artist file and lyrics](collectives/tenets-mother-sable-venn.md#track-01--private-transmission). |
-| False Intimacy | Sable Sail (Tenet's mother; sandbox) | TBD | Creator requested archival; prompt archived | Psychedelic disco / dub-infused minimal house | 114 BPM target; 70% Weirdness, 85% Style Influence, Medium Variety suggested. [Full artist file and lyrics](collectives/tenets-mother-sable-venn.md#track-02--false-intimacy). |
+| Private Transmission | Sable Sail (Tenet's mother; sandbox) | TBD; Night Bloom Records (artist label) | Creator praised; prompt archived | Hypnagogic pop / psychedelic darkwave / dub disco | 106 BPM target; 65% Weirdness, 85% Style Influence, Medium Variety suggested. [Full artist file and lyrics](collectives/tenets-mother-sable-venn.md#track-01--private-transmission). |
+| False Intimacy | Sable Sail (Tenet's mother; sandbox) | TBD; Night Bloom Records (artist label) | Creator requested archival; prompt archived | Psychedelic disco / dub-infused minimal house | 114 BPM target; 70% Weirdness, 85% Style Influence, Medium Variety suggested. [Full artist file and lyrics](collectives/tenets-mother-sable-venn.md#track-02--false-intimacy). |
 | The Second Light That Follows | Gentrification | Creature Tracks | Drafted in chat | Underground Beach Goth | Split-Lantern Tyranoslug song. False-refuge lights and roadside dread. |
 | The Soft Alarm | Gentrification | Creature Tracks | Drafted in chat | Underground Beach Goth | Shrineclad War-Krab song. Memory-call bell shell and sanctuary-edge mood. |
 | Virus Lizard | Gentrification | Creature Tracks | Drafted in chat | Underground Beach Goth | Latchback Sorrow-Drake song. Trash-shell mourner and false-sanctuary aftermath. |
