@@ -1,7 +1,7 @@
 ---
 development_id: MP-MYTH-LAB-001
 title: "The Twelve Echoes — Foundational Parable Development"
-version: "0.1"
+version: "0.2"
 date: 2026-12-06
 status: "Creator-approved sandbox development direction; individual historical details and final texts remain provisional; non-canon"
 source_sandbox_revision: 687abb9fad9714811a7225e87d7bc402115ca8a1
@@ -72,3 +72,13 @@ This README is the master register. Create subdirectories when material exists: 
 
 ## First development
 MP-PAR-004 The Three Wrong Gauges: ordinary workers from different periods of Age III become one widely circulated parable. Start with their historical individuality, then construct the later combined account. The precise interval, professions beyond instrument domains, social ties, stakes, outcomes, and how evidence survives are creator decisions. Preserve age-defining breach and Age III deferred tasks.
+
+## Active Wanderer development — Hollow Mountain Trilogy
+
+**Retrieval hub:** [Hollow Mountain Trilogy and Nest-Siblings Adventure Cycle](epic-architecture/hollow-mountain-trilogy-and-nest-siblings.md) (MP-MYTH-HM-001). Start here for the creator-approved continuity summary, indexed story records, open questions and future adventure directions.
+
+- [MP-ADV-001: The Seven Trials of the Hollow Mountain](parable-cards/mp-adv-001-seven-trials-of-the-hollow-mountain.md) — integrity.
+- [MP-ADV-002: The Child of the Sleeping Mountain](parable-cards/mp-adv-002-the-child-of-the-sleeping-mountain.md) — compassion.
+- [MP-ADV-003: The Inheritance of the Nameless](parable-cards/mp-adv-003-the-inheritance-of-the-nameless.md) — identity, chosen kinship and the origin of the ongoing young Beast-Keeper / juvenile Chronovore partnership.
+
+Creator-approved future directions: lost-world adventures, frontier rescues, monster-route adventures (A+B+C). Search aliases: Wanderer Cycle, First Garden, Nest-Siblings, orphaned Chronovore, Burrow Queen, Enchantress, Sanctuary of the Last Breath. Individual story cards and later creator approvals take precedence over earlier preliminary seeds. [Original adventure architecture](epic-architecture/mythic-adventure-cycle.md) remains available. All are sandbox development, not main canon.
