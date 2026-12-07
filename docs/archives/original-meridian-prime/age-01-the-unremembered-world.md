@@ -1,7 +1,7 @@
 ---
 review_id: MP-EPIC-II-AGE-I-001
 title: "Age I: The Unremembered World"
-version: "0.3"
+version: "0.4"
 date: 2026-12-06
 status: "Proposal II development; approved uncertainty of inhabitants and Great Convergence catastrophe model; implementation under review; non-canon"
 related: [genesis-core-biography.md, tyrm-temporal-ecology-concept-review.md, seven-ages-breach-horizons.md]
@@ -56,6 +56,10 @@ The Great Convergence is the defining Tyrm-breach event of Age I: multiple Tyrms
 The exact astronomical catastrophe is deliberately obscured, not a question requiring definitive resolution during development. The Great Convergence and planetary instability, coincident astronomical catastrophe, planetary destruction and Genesis's survival remain established. The Composite Dream of these events differs according to the Tyrm that excavated the currently inhabited tunnel and the specific transgenerational epigenetic memories it inherited from the Genesis Core lineage. The dream may depict tidal disruption (option B), stellar catastrophe (option C), or both. Neither account is confirmed as objective history, nor is their combination proof both events occurred. Working descriptive names proposed by the assistant: The Sundering (tidal imagery) and The Burning (stellar imagery); names not separately approved.
 
 The Genesis Tyrm was already dead before the Unmaking. Inherited catastrophe memories associated with Genesis need not be firsthand memories of that animal: their exact provenance in the Core's associated biological inheritance remains unresolved. The dream can contain authentic fragments, distortions and hallucinations. No new physical route, memory transmission mechanism, confirmed civilization or guaranteed access to a dream is implied. The differing accounts are not separate physical universes. The Seven Witnesses may compare them, but the Vault cannot automatically settle their historical truth.
+
+## Cross-age hypothesis: a prior conjugate catastrophe
+
+The creator asks whether knowledge of antimatter life and its long-term potential for world collapse could explain what happened to Genesis's original host planet in Age I, in light of the Age VI Last Transmission warning. This is an open cosmological hypothesis, not an approved causal explanation. The Great Convergence (interacting Tyrm breaches and planetary instability) and coincident astronomical catastrophe remain established. Whether an indigenous intelligent civilization existed, whether a conjugate counterpart existed or was accessed, whether intervention amplified the instability or astronomical event, and whether dream imagery is a later inherited overlay remain deliberately unresolved. Neither a literal repeat of the Age VI event nor a specific tidal or stellar cause is confirmed. The Genesis Core was already mineralized before destruction; any authentic later catastrophe memories must have another provenance. The Composite Dream remains neurological/inherited, not physical travel. No actual scientific claim that knowledge of antimatter life causes planetary collapse is made.
 
 ## Next historical decisions
 
