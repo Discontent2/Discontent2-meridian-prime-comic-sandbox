@@ -1,7 +1,7 @@
 ---
 review_id: MP-EPIC-II-AGES-001
 title: "The Seven Ages: Breach Horizons"
-version: "0.22"
+version: "0.23"
 status: "Provisional Proposal II historical framework / creator review required / non-canon"
 development_track: "Epic Development Proposal II"
 related: [tyrm-temporal-ecology-concept-review.md, genesis-core-biography.md]
@@ -90,7 +90,7 @@ The names below reuse the previously discussed Buried Ages in forward local hist
 | III. Revelation / Iron | **Approved direction:** a shallow-Core excavation intersects a natural Tyrm hunt and breach following pressure, heat and rhythm anomalies; an early expedition returns with extraordinary evidence. | Uneven early industrial saurian cultures develop Age-Signs, the pressure/heat/rhythm principle and early temporal science. Mature traversal technology, detailed event and factions remain under review. |
 | IV. Convergence / Glass | **Selected direction:** Tyrm-derived contact with apparently unfamiliar people; future Antisapien descendants stranded in Age IV are the preferred explanation. Approved Exodus + Double Traverse: refugees fleeing a future catastrophe meet an ancient saurian expedition in connected Tyrm tunnels after losing their return route. Exact mechanics remain open. | Contradictory ancestry accounts, shared saurian ancestry as a later epic revelation, possible cultural exchange and prosperity. Preserve Àæonos-contact origins and independent true conjugate-life civilization. |
 | V. Silence | **Approved direction:** Broken Network + Forbidden Breach; a new Tyrm breach threatens to expose concealed knowledge, while natural route disruption and attempts to restrict access contribute to collapse. | The Great Forgetting: fragmented, sequestered archives and expertise become inaccessible. Uneven regression, loss of practical knowledge. |
-| VI. Time Wars | **Approved direction:** the Conjugate Breach; accelerationists amplify a natural Tyrm-associated breach, inadvertently establishing or intensifying access to independently existing Àæonos. | Competition for recovered knowledge and intervention; an already ancient true Absconditian civilization enters the accessible historical and political experience. Precise war onset, mechanisms and ending remain open. Do not conflate with A-30. |
+| VI. Time Wars | **Approved direction:** the Conjugate Breach; accelerationists amplify a natural Tyrm-associated breach, inadvertently establishing or intensifying access to independently existing Àæonos. | Competition for recovered knowledge and intervention; an already ancient true Absconditian civilization enters the accessible historical and political experience. Approved ending direction: Stillness, Severance, Exodus and Last Transmission warning to Earth; precise events and transmission path remain open. Do not conflate with A-30. |
 | VII. Reawakening / Remnants | A new Tyrm hunt reveals a shallow Core and opens access to otherwise lost worlds. | Survivors recover enough knowledge to assemble the mixed-species ancient Traverse; the expedition discovers earlier horizons in reverse. The modern era is not automatically this age. |
 
 The distribution of natural breach circumstances and associated mechanical discoveries or interventions is not fixed; all seven horizons must be directly tied to Tyrm breaches. Apart from the approved prehistoric setting and ancestral route possibility of Age I, individual event names, settings, civilization identities, causes and consequences remain under review.
@@ -125,7 +125,7 @@ The original world’s destruction is accepted as associated with the proposed f
 
 **Creator-approved designation:** Genesis’s original host planet is The Unremembered World. Its actual historical name remains unknown, reserved for possible discovery by the Seven Witnesses. This does not fix the First Age’s exact event boundary.
 
-**Age I inhabitants:** Creator selected Option D, The Uncertain Inhabitants. Evidence suggestive of intelligent life appears within the Composite Dream, but its authenticity remains unresolved; no civilization or absence of civilization is confirmed. See [Age I: The Unremembered World](age-01-the-unremembered-world.md) (MP-EPIC-II-AGE-I-001 v0.3). Great Convergence and coincident astronomical catastrophe are now approved; environmental motifs and precise mechanisms remain under review.
+**Age I inhabitants:** Creator selected Option D, The Uncertain Inhabitants. Evidence suggestive of intelligent life appears within the Composite Dream, but its authenticity remains unresolved; no civilization or absence of civilization is confirmed. See [Age I: The Unremembered World](age-01-the-unremembered-world.md) (MP-EPIC-II-AGE-I-001 v0.4). Great Convergence and coincident astronomical catastrophe are now approved; environmental motifs and precise mechanisms remain under review.
 
 **Creator-approved catastrophe model (verbatim):**
 
@@ -169,7 +169,9 @@ The refugees deliberately withhold knowledge of the Time Wars in an attempt to p
 
 **Age V direction:** [Age V: The Age of Silence](age-05-the-age-of-silence.md) (MP-EPIC-II-AGE-V-001 v0.1) records the creator-approved Great Forgetting, combined Broken Network/Forbidden Breach, dark age before the Time Wars, and later Reawakening. The Seven Witnesses originate from a post-Forgetting civilization; exact origin is open. Age V Ash and Age VI Drowned are superseded as primary assignments. Age VI Conjugate Breach direction is now recorded below; detailed Age VII breach remains to be developed.
 
-**Age VI direction:** [Age VI: The Time Wars](age-06-the-time-wars.md) (MP-EPIC-II-AGE-VI-001 v0.1) records the creator-approved Cosmological Revelation + Awakening, an ancient independently evolved true Absconditian civilization, accelerationist amplification of a natural Tyrm breach, and Cosmological Creation as a disputed in-world hypothesis only. The five ideological designations remain provisional. Exact connection physics, war causation, participants and ending remain open; preserve the distinction between true Absconditians and matter-compatible Antisapiens and do not conflate the Conjugate Breach with A-30.
+**Age VI direction:** [Age VI: The Time Wars](age-06-the-time-wars.md) (MP-EPIC-II-AGE-VI-001 v0.2) records the creator-approved Cosmological Revelation + Awakening, an ancient independently evolved true Absconditian civilization, accelerationist amplification of a natural Tyrm breach, and Cosmological Creation as a disputed in-world hypothesis only. The five ideological designations remain provisional. Exact connection physics, war causation, participants and ending mechanics remain open; preserve the distinction between true Absconditians and matter-compatible Antisapiens and do not conflate the Conjugate Breach with A-30.
+
+**Age VI ending update:** Creator approved the combined Stillness/Severance/Exodus ending and the Last Transmission, explicitly a warning about the long-term danger of knowledge of antimatter life. The preferred Earth-response sequence includes classified reconnaissance and a hidden acquisition objective for the Lodestar while preserving A-200/A-30/A0 and the late-Traverse origin of World Works. See Age VI v0.2. The creator also raises the possibility that the original host planet of Genesis suffered an analogous catastrophe; Age I v0.4 retains this as an unresolved hypothesis, preserving the Great Convergence and deliberately obscured astronomical event and inhabitants.
 
 ## Open review
 
