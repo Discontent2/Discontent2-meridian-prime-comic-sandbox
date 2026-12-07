@@ -1,7 +1,7 @@
 ---
 story_id: MP-ADV-003
 title: "The Inheritance of the Nameless"
-version: "0.3"
+version: "0.6"
 status: "Creator-approved third adventure premise; development sandbox; non-canon"
 related: [mp-adv-001-seven-trials-of-the-hollow-mountain.md, mp-adv-002-the-child-of-the-sleeping-mountain.md]
 ---
@@ -27,3 +27,18 @@ Approves A+D+F: the Young Beast-Keeper, Restless Adventurer and Reluctant Heir. 
 > Agreed
 
 Approves A+B+F: temporal sensitivity (instinctive detection of nearby temporal disturbances), developmental resistance (increased resistance to certain temporal biological afflictions), and Chronovore recognition (residual biological signatures associated with prenatal exposure produce an unusual response in Chronovores). These are subtle biological characteristics associated with the Enchantress's prolonged egg exposure and the child's prenatal development, not supernatural powers, universal immunity, genetic moral destiny or automatic control over animals. Specific sensory mechanism, resistance scope, inheritance versus prenatal transfer, limits, and Chronovore behavior remain open. The recommended encounter with the now-grown Chronovore offspring whose egg survived MP-ADV-001 remains a preferred dramatic direction; its circumstances and outcome are undecided. No literal reincarnation, telepathy, predestination or fixed Witness identification. Proposed legendary titles remain provisional. No main canon changes.
+
+## Creator decision: the two children of the First Garden (v0.4)
+> The young adult after learning its past is compelled to visit it birthplace only to find an orphaned chronovore the one that shared a nest. Chorovors age considerably slower than Saurasapiens. They form a friendship based on their quick sibling like attitudes toward each other.
+
+The young adult returns to their birthplace after learning their ancestry and encounters the same Chronovore that hatched from the egg spared in MP-ADV-001. Chronovores age considerably more slowly than Saurasapiens; the creature remains juvenile despite the protagonist reaching adulthood. The two shared the First Garden nest environment early in life, not biological parentage. They form a rapid, reciprocal, sibling-like friendship. Creature-handling skill, shared temperament and approved prenatal biological recognition may support the bond; no supernatural control, telepathy or domestication is implied. This intimate reunion supersedes the earlier proposed hunter/industrial/next-generation-egg conflict as the central premise. Those threats remain optional seeds only.
+
+## Creator decision: orphaning and lifelong adventure partnership (v0.5)
+> A + D the two go on to experience many adventures together.
+
+Approves the Burrow Queen dying while protecting her offspring, during a geological/temporal collapse that separates them and leaves the juvenile isolated. This follows the previously approved migration; when and how the Chronovores returned to the Hollow Mountain before the collapse remain open. The young adult finds the surviving juvenile at their birthplace. The meeting launches an ongoing partnership and many adventures, rather than ending with a single rescue. Their relationship is sibling-like, not master/pet or rider/mount. Exact cause and chronology of collapse, rescue mechanics, surviving garden ecology, names, gender, lifespan ratios and mutual communication remain open. Suggested five-act structure (return, ruined garden, reunion, first adventures, open road) is a working outline, not locked encounter choreography.
+
+## Creator decision: subsequent adventure families (v0.6)
+> A+B+C and save all this to the sandbox and make it findable
+
+Approves A (lost-world adventures: ancient valleys, buried gardens, fossil forests and forgotten nests), B (frontier rescues: settlements, caravans, children and creatures in danger), C (monster-route adventures following Tyrm and Chronovore ecological paths). Ruin/relic quests as a dominant direction were not selected. The partnership becomes an ongoing mythic adventure cycle with independent stories that later traditions may compress into one composite Wanderer and companion. See [Hollow Mountain trilogy and Nest-Siblings adventure index](../epic-architecture/hollow-mountain-trilogy-and-nest-siblings.md) for retrieval and future story seeds. The term Nest-Siblings is a working indexing label, not an approved in-world title. No main canon promotion.
