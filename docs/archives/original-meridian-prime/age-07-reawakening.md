@@ -1,7 +1,7 @@
 ---
 review_id: MP-EPIC-II-AGE-VII-001
 title: "Age VII: Reawakening"
-version: "0.2"
+version: "0.3"
 date: 2026-12-06
 status: "Creator-approved broad age and expedition motivation; precise breach, cast and events under review; non-canon"
 related: [seven-ages-breach-horizons.md, age-06-the-time-wars.md, genesis-core-biography.md, tyrm-temporal-ecology-concept-review.md]
@@ -20,7 +20,7 @@ This selects the following three-stage motivation from the preceding discussion:
 - **A — Scientific continuation:** investigate the newly emerged Tyrm and its passages. The scientific investigation sustains the expedition regardless of whether the original personal recovery objective succeeds, fails, or remains unresolved.
 - **C — Emergent existential stakes:** discover why Meridian Prime is exhibiting signs reminiscent of the destruction of the Genesis homeworld. This larger threat is discovered during the expedition, not its original objective. Its exact nature, causal mechanism and evidence remain open.
 
-The missing man's broad relationship and eventual identity are established below; his species, name, partner, disappearance circumstances and exact fate after the revelation remain open. The scientific continuation does not depend on the original search succeeding.
+The missing man's broad relationship and eventual identity are established below; his name, partner, disappearance circumstances and exact fate after the revelation remain open. The scientific continuation does not depend on the original search succeeding.
 
 The earlier humanitarian rescue of an isolated civilization (B) and archaeological recovery of lost knowledge (D) are not selected as primary motivations, though they can remain possible secondary outcomes.
 
@@ -30,7 +30,14 @@ The earlier humanitarian rescue of an isolated civilization (B) and archaeologic
 
 Interpreted as selecting B (spouse or lover) and E (former expedition companion) from the missing-individual table, with the explicit fate of remaining unfound until he emerges as the Mad Cartographer. He is the original personal catalyst for the Witnesses' Traverse and ultimately its principal antagonist. This is a delayed identity revelation, not a successful early recovery, confirmed death, or separate antagonist who happens to know the missing man. The inevitability describes the selected character arc; it does not establish deterministic time, a closed causal loop, or a fixed mechanism of transformation.
 
-The missing man's romantic partner and former expedition companions have personal reasons for the search. Exact partner identity, species, name, prior expedition, duration and subjective chronology of separation, surviving traces, causes of his transformation, and moment of recognition remain open. The original search continues alongside or yields narrative priority to scientific investigation, with existential stakes emerging later, as previously approved. No specific mental illness, biological corruption, or causal pathology is established. The existing proposal that the Cartographer seeks to align severed histories through Genesis remains a possible motivation, not a proven capability or finalized backstory.
+The missing man's romantic partner and former expedition companions have personal reasons for the search. Exact partner identity, personal name, prior expedition, duration and subjective chronology of separation, surviving traces, causes of his transformation, and moment of recognition remain open. The original search continues alongside or yields narrative priority to scientific investigation, with existential stakes emerging later, as previously approved. No specific mental illness, biological corruption, or causal pathology is established. The existing proposal that the Cartographer seeks to align severed histories through Genesis remains a possible motivation, not a proven capability or finalized backstory.
+
+## Creator decision: the Cartographer's species
+
+> C
+> Antisapien
+
+The missing man who becomes the Mad Cartographer is an Antisapien: a matter-compatible, organic blue-skinned individual of the Meridian Prime phenotype, not a true Àæonos-origin Absconditian. His personal expertise in memory, signal resonance and navigation is a promising character direction, not an automatic species-wide capability or a confirmed profession. His particular ancestry, name, romantic partner, prior expedition role, transformation mechanism, and eventual fate remain open. His antagonist arc arises from his experiences and choices, not an inherent species trait. The proposed lost lifetime, false homecomings, recovered accelerationist research and perfect-history temptation remain unapproved options.
 
 ## Setting and defining horizon
 
