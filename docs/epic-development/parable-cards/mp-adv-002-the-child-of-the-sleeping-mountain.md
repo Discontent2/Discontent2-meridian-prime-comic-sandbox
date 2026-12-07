@@ -1,7 +1,7 @@
 ---
 story_id: MP-ADV-002
 title: "The Child of the Sleeping Mountain"
-version: "0.5"
+version: "0.6"
 status: "Creator-approved sequel premise; development sandbox; non-canon"
 related: [mp-adv-001-seven-trials-of-the-hollow-mountain.md]
 ---
@@ -37,3 +37,8 @@ Approves the Silent Pilgrim (a solitary traveler who recognizes the Enchantress'
 > Agreed
 
 Approves preceding recommendation to keep the Silent Pilgrim and Wandering Physician as separate individuals, and D+E for the Pilgrim: a former physician who embraced an ancient philosophical tradition of silence and contemplation after a devastating failure to save someone important. The Pilgrim communicates primarily through gestures and actions, representing compassion and acceptance of mortality; the Physician is an early Age III investigator of temporal phenomena, representing inquiry and preservation of life. Their approaches can complement one another without caricaturing either. The Pilgrim sees a reflection of their former self in the Physician. The exact tragedy, identity of the lost person, their tradition and whether the Pilgrim breaks silence remain undecided. Potential later composite Witness associations (Umbrielor and Chronal respectively) are proposals only, not literal or fixed historical identifications. The Enchantress's death and the child's eventual adoption remain established outcomes; exact circumstances not yet determined. No main canon changes.
+
+## Creator decision: central locations, migration and sanctuary (v0.6)
+> Agreed
+
+Approves A+D+E: the Valley of Fallen Giants (ancient Tyrmfall ecology among enormous mineralized remains), the Great Migration (renewed Tyrm activity prompts a spectacular movement of native species), and the Sanctuary of the Last Breath (isolated community sheltering travelers with incurable temporal afflictions). The journey begins amid the migration through the valley. The Chronovore mother and offspring eventually separate from the travelers to follow Tyrm activity. The Wandering Physician investigates the Enchantress's condition while the Silent Pilgrim guides the party to the sanctuary, a prospective setting for the Enchantress's final moments and transition to her child's independent story. Compassion is the primary thematic virtue, complementing integrity in MP-ADV-001. Exact route, migration species, location of sanctuary, settlement institutions, final death scene, guardianship transfer, the Pilgrim's original tragedy and possible Witness associations remain open. The Good Samaritan, mustard-seed parable, Aeneas, Moses and the Ship of Theseus remain comparative inspiration candidates; not direct adaptations or historical identifications. No main canon changes.
