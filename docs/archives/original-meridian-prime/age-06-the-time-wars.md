@@ -1,7 +1,7 @@
 ---
 review_id: MP-EPIC-II-AGE-VI-001
 title: "Age VI: The Time Wars"
-version: "0.2"
+version: "0.3"
 date: 2026-12-06
 status: "Creator-approved Proposal II direction; detailed war and cosmology mechanics under review; non-canon"
 related: [age-04-convergence.md, age-05-the-age-of-silence.md, seven-ages-breach-horizons.md, tyrm-temporal-ecology-concept-review.md]
@@ -69,6 +69,22 @@ Preferred sequence: a warning from the ancient survivors reaches Earth before A-
 Sources inspiring this direction: original manuscript Chapter 15 (deep-field satellite trackers and relay stations coping with anomalous drift; archival, not current canon); canonical timeline (pre-launch target selection, A-200 departure, A-30 contact, A0 arrival); canonical Bible (single-shot mission, Skelton's hidden legacy and late-Traverse World Works origins). No existing source confirms the Last Transmission or an advance probe mission.
 
 The creator raises a possible analogous cause of the destruction of Genesis's original host planet in Age I. This is a hypothesis only, not a resolution of that age's deliberate uncertainty. See the Age I dossier.
+
+## Intrinsic Genesis–Àæonos connection
+
+**Creator decision (verbatim):**
+
+> I think Àæonos is intrinsically connected to the Genesis core and I agree with your suggestions
+
+The intrinsic connection between Àæonos and the Genesis Core is creator-approved for Proposal II. The connection is fundamental to Genesis, not merely an accidental result of the Age VI accelerationists' intervention. Age VI reveals or intensifies access to an independently ancient conjugate world; the accelerationists do not create Àæonos or its inhabitants. The original planet's possible conjugate counterpart may be suggested by traces in the Age I Composite Dream, but its identity, existence as a separate world, continuity with present Àæonos, and fate remain deliberately uncertain. Whether the Genesis connection predates mineralization, extends through the interstellar transit, is inherited by descendant Cores, establishes a new relationship with Aeonos after impact, or merely permits access to an existing entanglement remains open. Do not infer that the Core contains Àæonos, that Genesis is alive, that all Tyrms have conjugate counterparts, or that matter and antimatter can mix safely. This relationship is fictional cosmology, not real-world quantum entanglement as a communication or travel mechanism.
+
+The previous planet's destruction may have followed a conjugate-contact escalation analogous to the Time Wars, but no intelligent inhabitants or actual cause of the astronomical catastrophe are confirmed. Preserve the Great Convergence, the coincident obscure astronomical event, variable inherited tidal/stellar dream accounts, and the already mineralized Genesis Core's survival.
+
+## The Conjugate Threshold
+
+The creator's agreement with the preceding suggestions approves the broad Conjugate Threshold concept as a working fictional hazard model: knowledge of conjugate life can enable escalating interaction and exploitation that, over sufficient time, threatens planetary survival. The proposed seven-stage sequence is observation → communication → interaction → dependency → interference → instability → collapse. This is a conceptual escalation, not a deterministic law, fixed timetable, or claim that awareness alone destroys planets. Both matter and conjugate civilizations are vulnerable. Distinguish this hazard from Causal Saturation and direct matter-antimatter annihilation. The mechanism and reversibility of individual stages remain open.
+
+The Great Convergence of Age I, Age VI Time Wars, and A-30 Catastrophic Interaction may exhibit recurring patterns, not necessarily identical causes. The Age I parallel remains an unresolved hypothesis. The Last Transmission warns Earth against seeking conjugate knowledge; its exact text remains a draft. The Witnesses may recognize related signs in the Composite Dream, but later inherited overlays or hallucinations remain alternative explanations. No main-canon revisions are implied.
 
 ## Open development
 
