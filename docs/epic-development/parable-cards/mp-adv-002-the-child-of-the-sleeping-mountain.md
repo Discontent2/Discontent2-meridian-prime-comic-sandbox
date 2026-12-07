@@ -1,7 +1,7 @@
 ---
 story_id: MP-ADV-002
 title: "The Child of the Sleeping Mountain"
-version: "0.7"
+version: "0.8"
 status: "Creator-approved sequel premise; development sandbox; non-canon"
 related: [mp-adv-001-seven-trials-of-the-hollow-mountain.md]
 ---
@@ -47,3 +47,8 @@ Approves A+D+E: the Valley of Fallen Giants (ancient Tyrmfall ecology among enor
 > Agreed
 
 Approves A+B+D+E: the Sanctuary comprises the Order of Silence (contemplation and compassionate service), the Physicians (including practitioners who recognized the limits of their knowledge; treatment, observation and care), the Keepers of Names (preserving personal histories and identities against temporal disorientation), and the Guardians of Tomorrow (caring for and placing orphaned children with families). Their functions complement each other; the Sanctuary is centered on care rather than extracting temporal resources or guaranteeing cures. The Sanctuary can provide the institutional bridge for the Enchantress's child to be adopted by the Beast-Keeper and his beloved without their knowing the child's biological ancestry. Exact placement circumstances, archive contents, privacy practices, record survival, and eventual archaeological discovery remain to be developed. Its potential recurring role within the Wanderer Cycle and later Witness associations do not establish a fixed historical identification. No main canon changes.
+
+## Creator decision: final wishes and third adventure (v0.8)
+> Agreed and approved
+
+Approves all five final wishes A+B+C+D+E. During a final lucid period, the Enchantress confesses the truth of the Betrayer, her vengeance and the child's conception; requests that the child grow up without the moral burden of parental wrongdoing; specifically asks that the Beast-Keeper and his beloved be considered as adoptive parents without revealing her identity to them; entrusts her history to the Keepers of Names for discovery upon adulthood; and leaves a preserved Flower of the First Garden as a personal keepsake, not medicine. Earlier testimony may be fragmented due to temporal disorientation. Her final confession is the intended complete account, but corroboration and precise archival medium remain open. Adoption should not imply the child inherits guilt or is permanently denied their history. Approves the third independent adventure [The Inheritance of the Nameless](mp-adv-003-the-inheritance-of-the-nameless.md), in which the grown adopted child discovers their ancestry and confronts questions of identity. The trilogy's themes are integrity, compassion and identity. Exact death scene, disclosure arrangements, adoption logistics and later mythic compression remain under development. No main canon changes.
