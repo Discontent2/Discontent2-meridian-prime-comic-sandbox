@@ -1,7 +1,7 @@
 ---
 review_id: MP-GENESIS-001
 title: "The Genesis Core: Biography of the First Ark"
-version: "1.8"
+version: "1.9"
 date: 2026-12-06
 status: "Creator-approved Proposal II direction; implementation details under review; non-canon"
 development_track: "Epic Development Proposal II"
@@ -120,6 +120,16 @@ See [Age I dossier](age-01-the-unremembered-world.md) for the historical develop
 The exact astronomical catastrophe is deliberately obscured, not a question requiring definitive resolution during development. The Great Convergence and planetary instability, coincident astronomical catastrophe, planetary destruction and Genesis's survival remain established. The Composite Dream of these events differs according to the Tyrm that excavated the currently inhabited tunnel and the specific transgenerational epigenetic memories it inherited from the Genesis Core lineage. The dream may depict tidal disruption (option B), stellar catastrophe (option C), or both. Neither account is confirmed as objective history, nor is their combination proof both events occurred. Working descriptive names proposed by the assistant: The Sundering (tidal imagery) and The Burning (stellar imagery); names not separately approved.
 
 The Genesis Tyrm was already dead before the Unmaking. Inherited catastrophe memories associated with Genesis need not be firsthand memories of that animal: their exact provenance in the Core's associated biological inheritance remains unresolved. The dream can contain authentic fragments, distortions and hallucinations. No new physical route, memory transmission mechanism, confirmed civilization or guaranteed access to a dream is implied. The differing accounts are not separate physical universes. The Seven Witnesses may compare them, but the Vault cannot automatically settle their historical truth.
+
+## Intrinsic Genesis–Àæonos connection
+
+**Creator decision (verbatim):**
+
+> I think Àæonos is intrinsically connected to the Genesis core and I agree with your suggestions
+
+The intrinsic connection between Àæonos and the Genesis Core is creator-approved for Proposal II. The connection is fundamental to Genesis, not merely an accidental result of the Age VI accelerationists' intervention. Age VI reveals or intensifies access to an independently ancient conjugate world; the accelerationists do not create Àæonos or its inhabitants. The original planet's possible conjugate counterpart may be suggested by traces in the Age I Composite Dream, but its identity, existence as a separate world, continuity with present Àæonos, and fate remain deliberately uncertain. Whether the Genesis connection predates mineralization, extends through the interstellar transit, is inherited by descendant Cores, establishes a new relationship with Aeonos after impact, or merely permits access to an existing entanglement remains open. Do not infer that the Core contains Àæonos, that Genesis is alive, that all Tyrms have conjugate counterparts, or that matter and antimatter can mix safely. This relationship is fictional cosmology, not real-world quantum entanglement as a communication or travel mechanism.
+
+The previous planet's destruction may have followed a conjugate-contact escalation analogous to the Time Wars, but no intelligent inhabitants or actual cause of the astronomical catastrophe are confirmed. Preserve the Great Convergence, the coincident obscure astronomical event, variable inherited tidal/stellar dream accounts, and the already mineralized Genesis Core's survival.
 
 ## 6. Remaining decisions
 
