@@ -10,7 +10,7 @@ source_continuity: "The Book of Tenet / original Meridian Prime manuscript"
 location_candidate: "The Lodestar"
 venue_candidate: "The Cereus"
 genre: [hypnagogic pop, psychedelic disco, underground darkwave, ethereal gothic electronica, dub-infused minimal house]
-tags: [tenet, tenets-mother, tenet-noctsid, sable-sail, sable-venn, mother-song, song-before-the-singer, lodestar, underground-discotheque, the-cereus, night-bloom-records, residual-pop, private-transmission, false-intimacy, suno, maria-minerva, la-vampires, spire-tapes]
+tags: [tenet, tenets-mother, tenet-noctsid, sable-sail, sable-venn, mother-song, song-before-the-singer, lodestar, underground-discotheque, the-cereus, night-bloom-records, residual-pop, private-transmission, false-intimacy, suno, maria-minerva, la-vampires, chelsea-wolfe, geneva-jacuzzi, spire-tapes]
 created: 2026-12-07
 ---
 
@@ -32,9 +32,24 @@ Artist should have an independent emotional and artistic life, not be defined so
 
 ## Career and founding history (creator-established sandbox facts)
 
-Sable Sail was a live performer, DJ and one of the founding members of The Cereus. She no longer performs or DJs, but her music remains popular in the underground scene and she continues as a founding member alongside her record label, **[Night Bloom Records](../labels/night-bloom-records.md)**, which shares in the venue's founding history. This is not a retirement from the community, and does not establish whether she still makes new recordings. Reasons for retirement, dates, exact current responsibilities, label ownership/founders and other venue founders remain open.
+Sable Sail was a live performer, DJ and one of the founding members of The Cereus. She no longer performs or DJs, but her music remains popular in the underground scene and she continues as a founding member alongside her record label, **[Night Bloom Records](../labels/night-bloom-records.md)**, which shares in the venue's founding history. This is not a retirement from the community. Creator confirmed that she continues recording privately and releasing new material through Night Bloom Records without performing live or DJing. Her newer records are darker, more personal and intimate; contemporary singles retain a more disco-darkwave character. Reasons for retirement, dates, exact current responsibilities, label ownership/founders and other venue founders remain open.
 
 Proposed, not established: younger DJs might play her records without recognizing her in the room. The label could support limited-run physical recordings, electronic singles, DJ mixes and collaborations. No commercial success, catalogue number or specific release history is assumed.
+
+## Later recording career: albums and singles (creator-established direction)
+
+Sable Sail continues to make and release music through Night Bloom Records after retiring from live performance and DJing. Her newer records are darker, more personal and intimate, with Chelsea Wolfe as an external creative reference; singles are more disco-darkwave, with Geneva Jacuzzi as an external creative reference. These directions coexist rather than replacing her earlier Maria Minerva / LA Vampires-inspired underground sound.
+
+### Proposed production lanes (not fixed release history)
+
+- Early Cereus-era sound: hypnagogic pop, lo-fi psychedelic disco, dub-infused minimal house, breathy vocals, tape degradation. Private Transmission and False Intimacy remain the two archived foundational songs; their actual in-world release dates are not fixed.
+- Later album lane: close-miked intimate female vocals, confessional writing, sparse piano or acoustic guitar, dark folk, subdued industrial drones, gothic electronics, restrained percussion, fragile harmonies, dynamic contrast. Suggested tempo 60–90 BPM.
+- Contemporary single lane: minimal synth, eccentric disco-darkwave, vintage drum machines, clipped synth bass, deadpan spoken-sung delivery, playful angular hooks, theatrical unease without arena-scale production. Suggested tempo 112–125 BPM.
+- Preserve Sable's recognizable vocal identity across all lanes. Artist references are research context only; Suno prompts should describe original musical characteristics rather than name artists or copy songs.
+
+External reference reading: [Chelsea Wolfe interview, New Noise](https://newnoisemagazine.com/interviews/interview-chelsea-wolfe-talks-she-reaches-out-to-she-reaches-out-to-she/); [Geneva Jacuzzi interview, The FADER](https://www.thefader.com/2024/08/28/geneva-jacuzzi-triple-flame-interview). These are aesthetic reference points, not evidence of in-universe events.
+
+No new album name, song title, lyrics, biography, release date, retirement motive or personal trauma established by this update. All development remains sandbox-only.
 
 ## Lodestar discothèque connection
 
