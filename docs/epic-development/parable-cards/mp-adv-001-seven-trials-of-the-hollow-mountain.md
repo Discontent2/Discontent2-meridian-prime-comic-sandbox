@@ -1,9 +1,9 @@
 ---
 story_id: MP-ADV-001
 title: "The Seven Trials of the Hollow Mountain"
-version: "0.4"
+version: "0.7"
 date: 2026-12-06
-status: "Creator-approved quest, protagonist, dual temptation and Enchantress direction; details under development; sandbox only; non-canon"
+status: "Creator-approved quest, protagonist, dual temptation, Enchantress, guardian creature and fertility/life-cycle crisis directions; details under development; sandbox only; non-canon"
 related: [../epic-architecture/mythic-adventure-cycle.md, ../README.md]
 ---
 # The Seven Trials of the Hollow Mountain
@@ -39,3 +39,19 @@ Approves the combination of Keeper of the Garden, Forgotten Traveler and Mistres
 > C + A
 
 Approves C (the Abandoned Companion) and A (the Failed Lover). The Enchantress originally entered the Hollow Mountain seeking the medicinal Flower of the First Garden to save someone she loved. Members of her expedition betrayed and abandoned her to die. The mountain's creatures indirectly enabled her survival, and she gradually came to trust them more than her own people. By the time she found the flower, she believed it was too late to return; the actual fate of her former lover remains unresolved. She subsequently became the ecosystem's guardian and accomplished creature-keeper, as previously approved. Her recognition of herself in the Beast-Keeper can deepen their genuine attraction and conflict. The betrayal's motive, perpetrators, exact sequence, injuries, rescue mechanism, time elapsed and whether she ever attempted to return are unresolved. Option E (a promise to protect a dying creature's offspring) was not selected and remains an alternative only; do not establish it as her motivation. No main canon changes.
+
+## Creator decision: betrayal circumstances (v0.5)
+> Agree
+
+In response to the explicit recommendation C + D, this approves the Coward's Choice and Unrequited Lover. During a dangerous creature encounter, a companion whose unrequited affection has become possessive and jealous helps persuade the others to abandon the Enchantress for their own escape. Fear and jealousy are intertwined; exact actions, individual culpability and aftermath remain open. The feared creature indirectly enables her survival. Possessive, tempted-but-devoted, and wounded/transformed love are contrasting thematic strands. The betrayer as recurring mythic antagonist remains optional.
+
+## Creator decision: guardian creature (v0.6)
+> A+B+C+D
+
+Combine all four creature concepts into one guardian: Great Nest-Mother, Wounded Colossus, Blind Burrower, Fossil Regent. Colossal ancient subterranean female beast associated with the Last Egg's lineage, wounded in the earlier expedition encounter, blind or nearly blind, burrowing and sensing pressure, heat and rhythm; mineral-encrusted fossil-like appearance and protective rather than malicious behavior. The Enchantress and creature survive through mutual assistance/tolerance, not magical control. Specific anatomy, species, sensory mechanisms, exact age, reproduction and ecology remain open. Later religious and folk traditions may turn her into a mountain queen or deity; no objective divinity or immortality. Suggested titles Burrow Queen and Regent Beneath Stone, and alternative Nest-Mother of Hollow Mountain and Old Blind Majesty, are not explicitly selected. Suggested reveal sequence (rumor, traces, betrayal account, final encounter) remains provisional. Do not equate this animal with a Tyrm or establish a living Tyrm as traversable.
+
+## Creator decision: lover's predicament (v0.7)
+> D
+> You have write access
+
+D refers to the immediately preceding option D, fertility/life-cycle crisis, rather than the assistant's recommended wasting illness/environmental affliction. This selects reproductive/renewal stakes with potentially communal consequences. Earlier descriptions of a dying or gravely ill lover are superseded as a required premise; personal mortality, infertility, failure of offspring development, environmental cause, extent of community impact, and the precise nature of a remedy remain open. The Enchantress's earlier quest for her own lover and belief it was too late remain approved, but the exact condition and whether the two quests involve the same reproductive crisis are not decided. Preserve the Flower and Last Egg, the dual temptations, and the parallel between the settlement's future and the threatened creature lineage. Do not presume biological fertility defines personal worth or that a particular individual must reproduce. No canon promotion.
