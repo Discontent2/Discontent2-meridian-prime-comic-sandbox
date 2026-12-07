@@ -1,7 +1,7 @@
 ---
 story_id: MP-ADV-001
 title: "The Seven Trials of the Hollow Mountain"
-version: "0.16"
+version: "0.17"
 date: 2026-12-06
 status: "Creator-approved quest, protagonist, dual temptation, Enchantress, guardian creature and fertility/life-cycle crisis directions; details under development; sandbox only; non-canon"
 related: [../epic-architecture/mythic-adventure-cycle.md, ../README.md]
@@ -104,3 +104,8 @@ In response to the preceding recommendation A+B+D, approves maternal desperation
 > Agreed
 
 Approves the preceding seven-trial sequence: (I) Gate of Breath, violent pressure fluctuations and geothermal eruptions, patience versus recklessness; (II) Crystal Mire, submerged predator and unstable mineral swamp, observation versus aggression; (III) Blind Colony, vibration-sensitive territorial creatures, restraint versus violence; (IV) Hall of the Fallen Tyrm, ancient remains supporting a subterranean ecosystem, curiosity versus exploitation; (V) Regent Beneath Stone, Chronovore encounter, understanding/compassion versus fear; (VI) Garden of Desire, Enchantress's invitation, fidelity versus infidelity; (VII) Last Nest, renunciation/integrity versus possession. The Beast-Keeper and Returning Betrayer face corresponding trials with contrasting responses. First five emphasize physical adventure and final two psychological/moral choices. Their exact route, encounter choreography, temporal spacing, other creature identities and consequences remain under development. The mountain reveals character rather than literally judging it. Individual trials may become independent fables in later transmission and the whole adventure may form part of the composite Wanderer cycle; exact transmission history remains open. The Enchantress's conception, egg recovery and Beast-Keeper's homecoming remain undecided; no main canon changes.
+
+## Creator decision: the Beast-Keeper's family after the expedition (v0.17)
+> A+B+C+D
+
+Approves all four proposed outcomes: (A) the Beast-Keeper and his beloved remain together and accept the possibility of not producing biological offspring; (B) they eventually adopt and raise an orphaned child; (C) in later years the temporal disturbance subsides, allowing natural reproduction; (D) under circumstances to be developed in a later story, they become guardians of the Enchantress's child, unknowingly raising the Returning Betrayer's biological offspring. These outcomes can coexist in a chronological arc. The recommended working integration is that B and D describe the same adopted child unless the creator later distinguishes them; this is an interpretation, not a separately confirmed detail. D necessarily implies the Enchantress successfully produces viable offspring, but exact conception, egg deposition, hatching, her subsequent fate, and how the child becomes an orphan or enters their care remain open. C allows natural reproduction and does not independently establish a specific number of biological children or guarantee a particular pregnancy. The couple's commitment is not conditional on reproductive success. Option E, historically contradictory accounts of their fate, was not selected. The three proposed epilogue scenes (full disclosure on homecoming, the Enchantress's egg, the Burrow Queen retrieving and returning her egg to dormancy) are compatible but not all explicitly approved by this selection; egg recovery and dormancy remain pending confirmation. The child's later independent adventures and incorporation into composite Wanderer lore remain development possibilities. No main canon changes.
