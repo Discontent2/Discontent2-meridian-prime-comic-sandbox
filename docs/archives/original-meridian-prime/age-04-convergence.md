@@ -1,7 +1,7 @@
 ---
 review_id: MP-EPIC-II-AGE-IV-001
 title: "Age IV: Convergence / Age of Glass"
-version: "0.2"
+version: "0.3"
 date: 2026-12-06
 status: "Proposal II development; unfamiliar people encounter and contradictory ancestry accounts creator-selected; future-descendant origin candidate approved direction subject to continuity review; other details provisional; non-canon"
 related: [age-03-revelation.md, seven-ages-breach-horizons.md, tyrm-temporal-ecology-concept-review.md]
@@ -47,6 +47,16 @@ The creator approves combining the Exodus (B) and Double Traverse (C) arrival sc
 The stranded Antisapiens have contradictory origin accounts and lack a reliable consensus about their ancestry. Their appearance and signal culture make them seem unrelated to the saurian people they encounter. The Seven Witnesses later uncover a shared saurian ancestry for the future-descendant lineage as a major revelation. Exact proof, discovery age, witnesses' reactions, origin-story details and causes of historical uncertainty remain open. Different historical records need not imply deliberate deception, biological pathology or alternate physical origins. Do not treat the conjectural mechanism as scientifically established real-world evolution.
 
 Suggested narrative progression: apparent interspecies contact → conflicting accounts → clues to continuity in cultural principles, biology or archival evidence → revelation supported by multiple independent kinds of evidence. Language or similarity of customs alone cannot prove ancestry. The Vault is not infallible. Contrast the intentionally obscured Age I catastrophe with the possibility of a well-supported Age IV ancestry discovery.
+
+## The Twilight of Convergence: secrecy and the proposed dark age
+
+**Creator direction (verbatim):**
+
+> refugees deliberately withhold this knowledge, attempting to prevent the Time Wars. Withholding knowledge eventually leads to distrust. Which leads to a dark age where knowledge is so sequestered that nearly everything is forgotten?
+
+The refugees deliberately withhold knowledge of the Time Wars in an attempt to prevent those wars in their receiving history. The withholding eventually produces distrust. This is the selected transition out of Age IV. A dark age characterized by extreme sequestration of knowledge and widespread forgetting is the creator-raised preferred consequence, to be developed as the proposed Age V direction; its exact placement relative to the Time Wars and defining Tyrm breach remain open. No automatic causal loop, inevitable repetition of the source future, or confirmed human involvement is implied.
+
+**Proposed development:** Initially selective restrictions protect dangerous temporal information while beneficial knowledge is exchanged. Over generations the original rationale is lost; competing institutions restrict access, segregate archives and technical expertise, and distrust one another. An archive may survive while the knowledge of how to read, maintain or apply it disappears. A Tyrm-related breach or ensuing Severance could isolate knowledge-bearing populations and render the fragmented system unrecoverable. The exact event, which knowledge survives, and whether war precedes, accompanies or follows the dark age are not yet approved. The dark age is epistemic and institutional, not necessarily universal technological regression, Causal Saturation or literal memory erasure. No specific faction, villain or future catastrophe is confirmed.
 
 ## Deferred questions
 
