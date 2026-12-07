@@ -1,7 +1,7 @@
 ---
 review_id: MP-EPIC-II-AGES-001
 title: "The Seven Ages: Breach Horizons"
-version: "0.11"
+version: "0.12"
 status: "Provisional Proposal II historical framework / creator review required / non-canon"
 development_track: "Epic Development Proposal II"
 related: [tyrm-temporal-ecology-concept-review.md, genesis-core-biography.md]
@@ -85,7 +85,7 @@ The names below reuse the previously discussed Buried Ages in forward local hist
 
 | Age opened | Proposed landmark discovery / breach | Proposed aftermath and story opportunity |
 |---|---|---|
-| I. Unremembered (working name) | **Approved setting:** prehistory on **The Unremembered World**, Genesis’s original host planet, preceding arrival on Meridian Prime. Proposed first catastrophic breach associated with planetary destruction; exact opening horizon and cause unresolved. | Natural Tyrm evolution and ancestral Core formation. The First Age is encountered through a Composite Dream assembled from transgenerational epigenetic inheritance. Physical arrival and a space-capable TBM are not required. Particular memories' fidelity and the detailed access mechanism remain open. |
+| I. Unremembered (working name) | **Approved setting:** prehistory on **The Unremembered World**, Genesis’s original host planet, preceding arrival on Meridian Prime. **Approved:** Great Convergence of Tyrm breaches produces planetary instability that eventually coincides with an astronomical catastrophe; exact celestial event and opening/closing horizon unresolved. | Natural Tyrm evolution and ancestral Core formation. The First Age is encountered through a Composite Dream assembled from transgenerational epigenetic inheritance. Physical arrival and a space-capable TBM are not required. Particular memories' fidelity and the detailed access mechanism remain open. |
 | II. Giants | A Tyrm hunts a shallow Core amid immense primordial ecosystems. | Natural migrations become visible in the landscape; early peoples may later mythologize giant creatures and sacred remains. |
 | III. Iron | Excavators discover a Core-associated passage previously produced by natural activity. Mechanical intervention opens or exposes a major crossing. | Civilizations develop organized traversal, route engineering and trade. Exact builders and historical technology lineage remain unassigned. |
 | IV. Glass | Another Tyrm-driven shallow-Core breach reveals a crystal-rich historical region. | Prosperity and experimentation with permanent stabilization; the risk of Causal Saturation becomes apparent. The apparent perfect civilization is a proposed encounter, not a dated fact. |
@@ -119,11 +119,17 @@ The original world’s destruction is accepted as associated with the proposed f
 
 **Creator-approved designation:** Genesis’s original host planet is The Unremembered World. Its actual historical name remains unknown, reserved for possible discovery by the Seven Witnesses. This does not fix the First Age’s exact event boundary.
 
-**Age I inhabitants:** Creator selected Option D, The Uncertain Inhabitants. Evidence suggestive of intelligent life appears within the Composite Dream, but its authenticity remains unresolved; no civilization or absence of civilization is confirmed. See [Age I: The Unremembered World](age-01-the-unremembered-world.md) (MP-EPIC-II-AGE-I-001 v0.1). All new catastrophe mechanisms and environmental motifs remain under review.
+**Age I inhabitants:** Creator selected Option D, The Uncertain Inhabitants. Evidence suggestive of intelligent life appears within the Composite Dream, but its authenticity remains unresolved; no civilization or absence of civilization is confirmed. See [Age I: The Unremembered World](age-01-the-unremembered-world.md) (MP-EPIC-II-AGE-I-001 v0.2). Great Convergence and coincident astronomical catastrophe are now approved; environmental motifs and precise mechanisms remain under review.
+
+**Creator-approved catastrophe model (verbatim):**
+
+> The great convergence created planetary instability that eventually coincided with an astronomical catastrophe.
+
+The Great Convergence is the defining Tyrm-breach event of Age I: multiple Tyrms converge on feeding grounds, and their interacting breaches produce planetary instability. An astronomical catastrophe eventually coincides with this instability, culminating in the destruction of The Unremembered World. The concurrence is established; whether the instability amplified the astronomical event, reduced the planet's resilience, or affected Genesis's release is not yet established. Do not claim the Tyrms caused the astronomical event or that a single breach alone destroyed the planet. The exact celestial event, timescale, geophysical mechanisms, involvement of possible inhabitants and survival mechanism of the already formed Genesis Core remain unresolved.
 
 ## Open review
 
-- What precise breach/discovery event defines the First Age, how does the destruction relate to it, and when is Genesis first discovered by the fellowship?
+- What precise interacting breaches constitute the Great Convergence, what astronomical catastrophe coincided with the instability, and when is Genesis first discovered by the fellowship?
 - How is the First Age dream accessed, what is its historical fidelity, and how can the fellowship distinguish authentic memory from hallucination?
 - Should each of the seven ages begin at a breach, end at a breach, or be a named interval between remembered horizons? The table uses opening horizons provisionally.
 - Are the seven horizons part of one remembered cultural chronology, or compiled from different histories?
