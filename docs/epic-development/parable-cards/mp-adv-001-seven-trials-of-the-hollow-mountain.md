@@ -1,7 +1,7 @@
 ---
 story_id: MP-ADV-001
 title: "The Seven Trials of the Hollow Mountain"
-version: "0.3"
+version: "0.4"
 date: 2026-12-06
 status: "Creator-approved quest, protagonist, dual temptation and Enchantress direction; details under development; sandbox only; non-canon"
 related: [../epic-architecture/mythic-adventure-cycle.md, ../README.md]
@@ -34,3 +34,8 @@ Approves A (the Enchantress) plus D (the Sacrifice of Innocence) from the preced
 > B + C + D
 
 Approves the combination of Keeper of the Garden, Forgotten Traveler and Mistress of Beasts. The Enchantress was once an adventurer who entered the Hollow Mountain pursuing a quest of her own, failed or abandoned that quest, and subsequently became a guardian of the mountain's ecosystem and an exceptionally accomplished creature-keeper. Her shared interests with the Beast-Keeper create genuine attraction; her hospitality and offer of companionship are sincere, rather than a supernatural trap or inherently malicious seduction. She knows the danger of destroying the Last Egg and may oppose the protagonist's destructive choices, becoming a moral adversary rather than a conventional villain. The precise circumstances of her former quest, why she stayed, her identity and species, the extent of her knowledge, the protagonist's response and the eventual outcome are still open. Later traditions may develop a composite Enchantress identity, but no historical or Witness attribution is fixed. Calypso, Circe, Medea and the Hesperides are comparative inspiration candidates, not direct adaptations or in-world connections. No main canon changes.
+
+## Creator decision: Enchantress's original quest
+> C + A
+
+Approves C (the Abandoned Companion) and A (the Failed Lover). The Enchantress originally entered the Hollow Mountain seeking the medicinal Flower of the First Garden to save someone she loved. Members of her expedition betrayed and abandoned her to die. The mountain's creatures indirectly enabled her survival, and she gradually came to trust them more than her own people. By the time she found the flower, she believed it was too late to return; the actual fate of her former lover remains unresolved. She subsequently became the ecosystem's guardian and accomplished creature-keeper, as previously approved. Her recognition of herself in the Beast-Keeper can deepen their genuine attraction and conflict. The betrayal's motive, perpetrators, exact sequence, injuries, rescue mechanism, time elapsed and whether she ever attempted to return are unresolved. Option E (a promise to protect a dying creature's offspring) was not selected and remains an alternative only; do not establish it as her motivation. No main canon changes.
