@@ -1,7 +1,7 @@
 ---
 story_id: MP-ADV-001
 title: "The Seven Trials of the Hollow Mountain"
-version: "0.7"
+version: "0.8"
 date: 2026-12-06
 status: "Creator-approved quest, protagonist, dual temptation, Enchantress, guardian creature and fertility/life-cycle crisis directions; details under development; sandbox only; non-canon"
 related: [../epic-architecture/mythic-adventure-cycle.md, ../README.md]
@@ -55,3 +55,12 @@ Combine all four creature concepts into one guardian: Great Nest-Mother, Wounded
 > You have write access
 
 D refers to the immediately preceding option D, fertility/life-cycle crisis, rather than the assistant's recommended wasting illness/environmental affliction. This selects reproductive/renewal stakes with potentially communal consequences. Earlier descriptions of a dying or gravely ill lover are superseded as a required premise; personal mortality, infertility, failure of offspring development, environmental cause, extent of community impact, and the precise nature of a remedy remain open. The Enchantress's earlier quest for her own lover and belief it was too late remain approved, but the exact condition and whether the two quests involve the same reproductive crisis are not decided. Preserve the Flower and Last Egg, the dual temptations, and the parallel between the settlement's future and the threatened creature lineage. Do not presume biological fertility defines personal worth or that a particular individual must reproduce. No canon promotion.
+
+## Creator decision: Unfinished Generation and predator egg ecology (v0.8)
+> D 
+>
+> The creature is a Tyrn predator its food of choice is the Tyrn time crystal seeding organ so those qualities are concentrated in its eggs allowing for eternal fertilized egg dormancy or  immediate organism development progression depending on the temperature.
+
+D selects The Unfinished Generation: an unusual temporal disturbance interrupts offspring development, preventing completion of the natural developmental cycle. Exact disturbance, source, onset, scope, reproductive stage and reversibility remain open; no new age-defining breach or Causal Saturation mechanism is established. The Burrow Queen is a Tyrm predator that preferentially consumes the Tyrm's time-crystal-seeding organ, the established Chronolith. Its temporal qualities are concentrated in the predator's fertilized eggs, permitting potentially eternal dormancy or immediate developmental progression depending on temperature. This is fictional temporal biology. Temperature polarity, thresholds, reversibility, actual speed and endpoint of development, energy and material requirements, survival conditions and vulnerability remain open. Dormancy is not automatically invulnerability or adult immortality. Existing approved Chronovore ecology matches this feeding niche; the assistant recommends identifying the creature as a Chronovore or a member of that lineage, but precise taxonomic identity remains subject to creator confirmation. Starvation remains the predominant Tyrm mortality cause, and the Chronolith is not a living Core. The relationship between the Flower and egg, potential transfer of developmental properties to affected offspring, and consequences of harvesting remain unresolved. The Last Egg is not confirmed to be the only viable egg in existence. No main canon changes.
+
+Reference: [The Tyrm: Living Ark and Temporal Ecology](../../archives/original-meridian-prime/tyrm-temporal-ecology-concept-review.md), sections Chronovore and protein-based pathology and Core feeding, dominance and the Chronolith.
