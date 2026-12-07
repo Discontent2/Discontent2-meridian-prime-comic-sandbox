@@ -1,7 +1,7 @@
 ---
 review_id: MP-EPIC-II-AGE-IV-001
 title: "Age IV: Convergence / Age of Glass"
-version: "0.1"
+version: "0.2"
 date: 2026-12-06
 status: "Proposal II development; unfamiliar people encounter and contradictory ancestry accounts creator-selected; future-descendant origin candidate approved direction subject to continuity review; other details provisional; non-canon"
 related: [age-03-revelation.md, seven-ages-breach-horizons.md, tyrm-temporal-ecology-concept-review.md]
@@ -28,9 +28,19 @@ Antisapiens are Meridian Prime-produced, matter-compatible áæbsconditian pheno
 
 ## Proposed defining breach and historical setting
 
-Age IV's dominant effect is connection. Previous recommendation combined a prepared successful Traverse (A) and meeting of civilizations (B), with crystal renaissance (C) a possible consequence. Creator chose the unfamiliar people encounter, but the exact defining breach, which expedition reaches whom, and whether these are the same event as the stranding remain undecided. All seven horizons must be directly tied to Tyrm breaches. A TBM follows and reinforces an existing Tyrm passage; the Vault interprets branches. Reinforced tunnels can last at least a decade when uncompromised, but Tyrms, major Meridianquakes and deliberate interference threaten them. Collapse/Severance can strand travelers; the source history persists. No bootstrap loop required.
+Age IV's dominant effect is connection. Previous recommendation combined a prepared successful Traverse (A) and meeting of civilizations (B), with crystal renaissance (C) a possible consequence. Creator chose the unfamiliar people encounter and subsequently approved the Exodus + Double Traverse direction below. All seven horizons must be directly tied to Tyrm breaches. A TBM follows and reinforces an existing Tyrm passage; the Vault interprets branches. Reinforced tunnels can last at least a decade when uncompromised, but Tyrms, major Meridianquakes and deliberate interference threaten them. Collapse/Severance can strand travelers; the source history persists. No bootstrap loop required.
 
 Proposed setting: recognizable early Traverse organizations, Vaults, tunnel reinforcement and pressure-crystal infrastructure. Early versions may originate in Age III. Trade, resource access, cultural exchange and technological prosperity possible, not guaranteed. The Age III four-task development docket remains deferred.
+
+## Approved defining encounter: Exodus + Double Traverse
+
+> Agreed combination of B and C.
+>
+> Possible human(s) escaped with/led the Antisapiens?
+
+The creator approves combining the Exodus (B) and Double Traverse (C) arrival scenarios. Future Antisapien refugees deliberately flee an unspecified catastrophe through a Tyrm-derived passage, lose viable access to their home history, and encounter an ancient saurian expedition undertaking its first successful organized Traverse within a connected tunnel system. The two groups possess complementary capabilities: the refugees bring more advanced temporal technology and knowledge, while the ancient expedition has a viable return route to Age IV. Their cooperation is the preferred foundation of the Age of Glass. The significant Tyrm breach directly associated with this encounter defines Age IV. Exact Tyrm, branch topology, cause of Severance, population size, technology transfers and destination remain open. The tunnel-bound nature of TBMs, capacity, transit duration, life support and return-route viability constrain the exodus.
+
+**Human involvement is a creator-raised possibility, not yet approved as an actual population or leadership arrangement.** Humans from a future source history after human arrival could accompany, help evacuate or lead the refugees, then appear in prehistoric Age IV through the same Tyrm-derived route. This need not erase the source history or require a closed causal loop. A distinct receiving branch may preserve the canonical Lodestar chronology, but this does not establish unrecorded ancient human settlement within main canon. Preserve the established A-200 departure, A-30 first covert human contact and A0 Lodestar arrival in their original historical context; a prehistoric human encounter in the same history would need an explicit reconciliation of the meaning of "first contact." No exact source date, leader, human count, faction allegiance, reason for flight or relationship to World Works is established. Human participation should not erase Antisapien agency.
 
 ## Ancestry mystery
 
@@ -40,7 +50,8 @@ Suggested narrative progression: apparent interspecies contact → conflicting a
 
 ## Deferred questions
 
-- Which Tyrm breach defines Age IV, and is the Antisapien stranding contemporaneous with it?
+- What specific Tyrm breach and connected route permit the approved Exodus + Double Traverse encounter?
+- Do humans accompany the refugees, and if so in what number, capacity and relationship to their Antisapien counterparts?
 - Where and when did the source population originate, and how did contact with Àæonos transform the lineage?
 - Why did their records become contradictory? Natural memory loss, incomplete archives, cultural reinterpretation and suppression are possible, not approved.
 - How do these people relate to modern Antisapiens? A founding population, an isolated historical branch or another relationship are open.
