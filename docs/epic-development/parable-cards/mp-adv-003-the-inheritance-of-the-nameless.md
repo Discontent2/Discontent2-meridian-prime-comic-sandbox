@@ -1,7 +1,7 @@
 ---
 story_id: MP-ADV-003
 title: "The Inheritance of the Nameless"
-version: "0.6"
+version: "0.7"
 status: "Creator-approved third adventure premise; development sandbox; non-canon"
 related: [mp-adv-001-seven-trials-of-the-hollow-mountain.md, mp-adv-002-the-child-of-the-sleeping-mountain.md]
 ---
@@ -42,3 +42,8 @@ Approves the Burrow Queen dying while protecting her offspring, during a geologi
 > A+B+C and save all this to the sandbox and make it findable
 
 Approves A (lost-world adventures: ancient valleys, buried gardens, fossil forests and forgotten nests), B (frontier rescues: settlements, caravans, children and creatures in danger), C (monster-route adventures following Tyrm and Chronovore ecological paths). Ruin/relic quests as a dominant direction were not selected. The partnership becomes an ongoing mythic adventure cycle with independent stories that later traditions may compress into one composite Wanderer and companion. See [Hollow Mountain trilogy and Nest-Siblings adventure index](../epic-architecture/hollow-mountain-trilogy-and-nest-siblings.md) for retrieval and future story seeds. The term Nest-Siblings is a working indexing label, not an approved in-world title. No main canon promotion.
+
+## Creator-originated expansion: the Enchantress's other offspring (v0.7; exploratory)
+> She reminds me of a Medusa type antagonist I imagine her offspring in third installment probably has a lot of actual siblings as she was in the garden for long time due to temporal side effects of prolonged exposure to the choronavore egg
+
+Explore a Medusa-like later mythic antagonist interpretation of the Enchantress and numerous possible biological maternal siblings of the third installment protagonist, born during her prolonged garden residence. This is a creator-originated possibility, not yet a fixed sibling count or timeline. Possible extended reproductive lifespan and differing experienced versus external elapsed time are assistant hypotheses, not established mechanics. Preserve the established fatal dependence/disorientation, the Returning Betrayer as the focal protagonist's biological father, the Beast-Keeper's fidelity, and the distinct sibling-like friendship with the original Chronovore offspring. Other children's fathers, chronology, whereabouts, exposure, ages and relationship with mother remain unknown; no inherent guilt or guaranteed supernatural traits. Potential sibling archetypes for later development: Firstborn, Hidden Heir, Garden Keeper, Rival Wanderer, Sleeper (dormant egg; requires separate biological review). Do not establish that the Enchantress harmed all visitors or abandoned her other children without creator approval. No main canon changes.
