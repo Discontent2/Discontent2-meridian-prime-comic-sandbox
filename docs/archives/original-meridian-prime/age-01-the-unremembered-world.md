@@ -1,7 +1,7 @@
 ---
 review_id: MP-EPIC-II-AGE-I-001
 title: "Age I: The Unremembered World"
-version: "0.4"
+version: "0.5"
 date: 2026-12-06
 status: "Proposal II development; approved uncertainty of inhabitants and Great Convergence catastrophe model; implementation under review; non-canon"
 related: [genesis-core-biography.md, tyrm-temporal-ecology-concept-review.md, seven-ages-breach-horizons.md]
@@ -60,6 +60,16 @@ The Genesis Tyrm was already dead before the Unmaking. Inherited catastrophe mem
 ## Cross-age hypothesis: a prior conjugate catastrophe
 
 The creator asks whether knowledge of antimatter life and its long-term potential for world collapse could explain what happened to Genesis's original host planet in Age I, in light of the Age VI Last Transmission warning. This is an open cosmological hypothesis, not an approved causal explanation. The Great Convergence (interacting Tyrm breaches and planetary instability) and coincident astronomical catastrophe remain established. Whether an indigenous intelligent civilization existed, whether a conjugate counterpart existed or was accessed, whether intervention amplified the instability or astronomical event, and whether dream imagery is a later inherited overlay remain deliberately unresolved. Neither a literal repeat of the Age VI event nor a specific tidal or stellar cause is confirmed. The Genesis Core was already mineralized before destruction; any authentic later catastrophe memories must have another provenance. The Composite Dream remains neurological/inherited, not physical travel. No actual scientific claim that knowledge of antimatter life causes planetary collapse is made.
+
+## Intrinsic Genesis–Àæonos connection
+
+**Creator decision (verbatim):**
+
+> I think Àæonos is intrinsically connected to the Genesis core and I agree with your suggestions
+
+The intrinsic connection between Àæonos and the Genesis Core is creator-approved for Proposal II. The connection is fundamental to Genesis, not merely an accidental result of the Age VI accelerationists' intervention. Age VI reveals or intensifies access to an independently ancient conjugate world; the accelerationists do not create Àæonos or its inhabitants. The original planet's possible conjugate counterpart may be suggested by traces in the Age I Composite Dream, but its identity, existence as a separate world, continuity with present Àæonos, and fate remain deliberately uncertain. Whether the Genesis connection predates mineralization, extends through the interstellar transit, is inherited by descendant Cores, establishes a new relationship with Aeonos after impact, or merely permits access to an existing entanglement remains open. Do not infer that the Core contains Àæonos, that Genesis is alive, that all Tyrms have conjugate counterparts, or that matter and antimatter can mix safely. This relationship is fictional cosmology, not real-world quantum entanglement as a communication or travel mechanism.
+
+The previous planet's destruction may have followed a conjugate-contact escalation analogous to the Time Wars, but no intelligent inhabitants or actual cause of the astronomical catastrophe are confirmed. Preserve the Great Convergence, the coincident obscure astronomical event, variable inherited tidal/stellar dream accounts, and the already mineralized Genesis Core's survival.
 
 ## Next historical decisions
 
