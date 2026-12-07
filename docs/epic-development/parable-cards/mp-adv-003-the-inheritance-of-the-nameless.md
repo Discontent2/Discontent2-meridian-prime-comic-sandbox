@@ -1,7 +1,7 @@
 ---
 story_id: MP-ADV-003
 title: "The Inheritance of the Nameless"
-version: "0.7"
+version: "0.8"
 status: "Creator-approved third adventure premise; development sandbox; non-canon"
 related: [mp-adv-001-seven-trials-of-the-hollow-mountain.md, mp-adv-002-the-child-of-the-sleeping-mountain.md]
 ---
@@ -47,3 +47,8 @@ Approves A (lost-world adventures: ancient valleys, buried gardens, fossil fores
 > She reminds me of a Medusa type antagonist I imagine her offspring in third installment probably has a lot of actual siblings as she was in the garden for long time due to temporal side effects of prolonged exposure to the choronavore egg
 
 Explore a Medusa-like later mythic antagonist interpretation of the Enchantress and numerous possible biological maternal siblings of the third installment protagonist, born during her prolonged garden residence. This is a creator-originated possibility, not yet a fixed sibling count or timeline. Possible extended reproductive lifespan and differing experienced versus external elapsed time are assistant hypotheses, not established mechanics. Preserve the established fatal dependence/disorientation, the Returning Betrayer as the focal protagonist's biological father, the Beast-Keeper's fidelity, and the distinct sibling-like friendship with the original Chronovore offspring. Other children's fathers, chronology, whereabouts, exposure, ages and relationship with mother remain unknown; no inherent guilt or guaranteed supernatural traits. Potential sibling archetypes for later development: Firstborn, Hidden Heir, Garden Keeper, Rival Wanderer, Sleeper (dormant egg; requires separate biological review). Do not establish that the Enchantress harmed all visitors or abandoned her other children without creator approval. No main canon changes.
+
+## Creator decision: dispersed maternal siblings (v0.8)
+> Agreed
+
+Approves A+B+C: the Enchantress had multiple biological offspring during her prolonged residence in the First Garden; some departed upon maturity and established lives in distant settlements, others were adopted by travelers or entrusted to outside communities, and uneven temporal conditions caused differing developmental rates such that siblings may appear generations apart in historical records. These are maternal siblings of the young Beast-Keeper protagonist; the original Chronovore remains a distinct sibling-like companion, not a biological relative. Encounters with previously unknown siblings can become independent adventures, and separate historical half-siblings' exploits may later be attributed to a composite Wanderer. Contradictory cultural memories of the Enchantress, including Medusa-like antagonist, protective mother, fertility figure and subject of temporal pathology, are interpretive possibilities rather than fixed historical facts or literal divinity. Exact numbers, fathers, birth sequence, developmental mechanisms, elapsed time, individual identities and moral choices remain open. Prefer differential development/aging and ordinary historical transmission before assuming physical time travel; no confirmed new breach. Preserve the fatal departure pathology, focal child's established parentage, adoption and friendship. No main canon changes.
