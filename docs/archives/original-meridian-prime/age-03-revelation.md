@@ -1,0 +1,62 @@
+---
+review_id: MP-EPIC-II-AGE-III-001
+title: "Age III: Revelation / Age of Iron"
+version: "0.1"
+date: 2026-12-06
+status: "Creator-approved Proposal II direction; detailed civilization and breach design deferred; non-canon"
+related: [age-02-the-great-proliferation.md, tyrm-temporal-ecology-concept-review.md, seven-ages-breach-horizons.md]
+tags: [age-iii, revelation, age-of-iron, age-signs, pressure-heat-rhythm, pressure-caste, interrupted-hunt, returning-expedition, proposal-ii]
+---
+
+# Age III: Revelation
+
+## Creator decisions
+
+> Pressure defines size. Heat defines distance. Rhythm defines time.
+>
+> Derived from the understanding of early Tyrm encounters.
+>
+> Pressure (meridianquakes) intensity plus a rise in local temperature plus the frequency could foreshadow a changing age (a breach)?
+>
+> B & D
+
+> We'll go with your suggestions, let's preserve options 1-4 for later discussion then let's discuss the next age.
+
+The creator approves the recommended Age III direction, interpreted as the combination of early industrial technology (B) and uneven development across civilizations (D); the combined Interrupted Hunt and Returning Expedition scenario; the pressure/heat/rhythm doctrine rooted in early Tyrm encounters; and a hybrid pressure-caste of miners, engineers and ritual interpreters as the preferred first formalizers. The working term Age-Signs is retained. Specific terminology, institutions, named people, technical implementation and chronology remain open.
+
+## Historical setting
+
+Deep-time vertical migration has made Tyrms relatively rare in the accessible environment, though living individuals can still ascend. Early saurian societies inherit Cores, Spires, abandoned routes and geological knowledge. Some are developing steam and pressure engineering, sophisticated excavation and mechanical instruments, while others remain agrarian, preindustrial or differently specialized. Early saurian links to modern Aeonolacertians remain subject to canon review; no established species origin or current canon technology chronology is rewritten.
+
+## Age-Signs: origin of the triad
+
+**Pressure defines size. Heat defines distance. Rhythm defines time.**
+
+This existing Aeonolacertian cultural principle is interpreted in Proposal II as originating in accumulated observations of Tyrm encounters. Meridianquake intensity, local temperature rise, and the frequency/interval of recurring disturbances can jointly foreshadow a Tyrm approach or possible breach. Pressure magnitude suggests the scale of the disturbance; heat can indicate proximity of activity; rhythm can suggest timing or imminence. These are interpreted environmental indicators, not exact universal equations, guaranteed predictions or proof that every anomaly is Tyrm activity. Confounding geology, different Tyrm states, false positives and absence of warning remain possible. Not every breach defines a new Age; only exceptional historical horizons do. A Core does not become a living organism by being active; Spires retain their established defensive rules.
+
+Working label: **Age-Signs** (alternative terms retained: Breach Weather, Turning Signs, Strata Omens, Meridian Pattern, Triple Warning, Tyrm Measure, Convergence Pattern). The pressure-caste is a proposed early occupational-cultural grouping, not a named or fully designed caste system. Distinct engineers, excavators, custodians and listeners may emerge later; no actual faction names or affiliations established.
+
+## Defining breach: Interrupted Hunt + Returning Expedition
+
+A shallow-Core excavation intersects a natural Tyrm hunt. Nearby communities have observed increasing meridianquake intensity, local warming and repeating or accelerating pulse intervals, interpreted differently by industrial and nonindustrial cultures. A Tyrm breach opens a physically accessible passage. Miners or early explorers enter without fully understanding the route; most are lost, and one or a small number return with observations or material evidence inconsistent with ordinary historical expectations. The survivor(s), exact route, length and survival circumstances remain under review.
+
+The breach is directly Tyrm-derived, not a machine independently creating time travel. Unaided crossings remain dangerous and often fatal or one-way; weeks-long natural tunnel collapse, months-long journeys, and the need for Vault branch interpretation for complex expeditions still apply. A short or unusually navigable crossing could explain survival, but this is not yet approved. An Age III witness is an early documented traveler, not necessarily the first ever.
+
+## Working technological progression
+
+Mineral study → resonance experiments → memory-related crystal research → recognition of temporal passage behavior → experimental reinforcement.
+
+These are proposed developmental stages, not independently dated revolutions or evidence that a mature Quantum Memory Vault or TBM already exists. Existing fictional time crystal behavior remains separate from real physics. Pressure cities, geothermal/steam equipment, resonance laboratories and early tunnel supports are aesthetic and engineering motifs to develop later.
+
+## Deferred development docket (creator explicitly requested preservation)
+
+1. Build the central Age III civilization.
+2. Design the defining breach event in detail.
+3. Develop the triad into a full Age III philosophy/science system.
+4. Name the key factions of Age III.
+
+These four tasks are intentionally deferred until later discussion. Potential ideological traditions (Custodians, Excavators, Listeners), pressure-caste structure, early travelers, terminology, exact technologies and civilization identity remain working concepts, not final designs.
+
+Age III contributes revelation and intelligent agency to the Seven Ages. Age IV and later directions remain separate proposals.
+
+No main canon changes.
