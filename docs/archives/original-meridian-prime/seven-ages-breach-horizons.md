@@ -1,7 +1,7 @@
 ---
 review_id: MP-EPIC-II-AGES-001
 title: "The Seven Ages: Breach Horizons"
-version: "0.18"
+version: "0.19"
 status: "Provisional Proposal II historical framework / creator review required / non-canon"
 development_track: "Epic Development Proposal II"
 related: [tyrm-temporal-ecology-concept-review.md, genesis-core-biography.md]
@@ -88,7 +88,7 @@ The names below reuse the previously discussed Buried Ages in forward local hist
 | I. Unremembered (working name) | **Approved setting:** prehistory on **The Unremembered World**, Genesis’s original host planet, preceding arrival on Meridian Prime. **Approved:** Great Convergence of Tyrm breaches produces planetary instability that eventually coincides with an astronomical catastrophe; exact celestial event deliberately obscured (tidal and/or stellar dream accounts); opening/closing horizon unresolved. | Natural Tyrm evolution and ancestral Core formation. The First Age is encountered through a Composite Dream assembled from transgenerational epigenetic inheritance. Physical arrival and a space-capable TBM are not required. Particular memories' fidelity and the detailed access mechanism remain open. |
 | II. Great Proliferation / Giants | **Approved direction:** a Meridian-born Tyrm migrates from the Genesis ecosystem, breaches into a resource-poor region/history, disperses its Living Ark and eventually dies, enabling a new Core. | Genesis arrives before intelligent life develops; subsequent Tyrm abundance and diversification, followed by early saurian emergence during the transition to Tyrm rarity, distinguish Age II. Exact evolutionary relationships, Core fertility and chronology remain open. |
 | III. Revelation / Iron | **Approved direction:** a shallow-Core excavation intersects a natural Tyrm hunt and breach following pressure, heat and rhythm anomalies; an early expedition returns with extraordinary evidence. | Uneven early industrial saurian cultures develop Age-Signs, the pressure/heat/rhythm principle and early temporal science. Mature traversal technology, detailed event and factions remain under review. |
-| IV. Convergence / Glass | **Selected direction:** Tyrm-derived contact with apparently unfamiliar people; future Antisapien descendants stranded in Age IV are the preferred explanation. Exact breach and stranding sequence remain open. | Contradictory ancestry accounts, shared saurian ancestry as a later epic revelation, possible cultural exchange and prosperity. Preserve Àæonos-contact origins and independent true conjugate-life civilization. |
+| IV. Convergence / Glass | **Selected direction:** Tyrm-derived contact with apparently unfamiliar people; future Antisapien descendants stranded in Age IV are the preferred explanation. Approved Exodus + Double Traverse: refugees fleeing a future catastrophe meet an ancient saurian expedition in connected Tyrm tunnels after losing their return route. Exact mechanics remain open. | Contradictory ancestry accounts, shared saurian ancestry as a later epic revelation, possible cultural exchange and prosperity. Preserve Àæonos-contact origins and independent true conjugate-life civilization. |
 | V. Ash | A Tyrm breach is directly associated with a mechanically exploited route and major connection crisis. | Rival access claims, Time Wars, and catastrophic Severance. The war's exact origin and date remain open. |
 | VI. Drowned | A coastal or submerged shallow Core is revealed through a Tyrm hunt. | Flood or loss of access becomes associated with a version of Aquapolis; possible rescue, exchange, or isolation stories. Do not identify this with the established A-30 catastrophe. |
 | VII. Remnants | A new Tyrm hunt reveals a shallow Core and opens access to otherwise lost worlds. | Survivors recover enough knowledge to assemble the mixed-species ancient Traverse; the expedition discovers earlier horizons in reverse. The modern era is not automatically this age. |
@@ -153,7 +153,9 @@ Early saurian populations emerged during the transition between widespread Tyrm 
 
 **Age III direction:** See [Age III: Revelation](age-03-revelation.md) (MP-EPIC-II-AGE-III-001 v0.1). Creator approved B+D (early industrial and uneven development), the Tyrm-derived origin of the pressure/heat/rhythm triad and combined Interrupted Hunt/Returning Expedition direction; hybrid pressure-caste and Age-Signs are working concepts. The four explicitly deferred tasks are central civilization, defining breach detail, triad philosophy/science, and faction names.
 
-**Age IV direction:** [Age IV: Convergence](age-04-convergence.md) (MP-EPIC-II-AGE-IV-001 v0.1) records the unfamiliar people encounter, proposed future Antisapien descendants with saurian ancestry and contact-derived phenotype, contradictory origin accounts (D), and eventual revelation to the Seven Witnesses (C). Main canon compatibility remains conditional; precise stranding, proof and relationship to modern Antisapiens remain open.
+**Age IV direction:** [Age IV: Convergence](age-04-convergence.md) (MP-EPIC-II-AGE-IV-001 v0.2) records the unfamiliar people encounter, proposed future Antisapien descendants with saurian ancestry and contact-derived phenotype, contradictory origin accounts (D), and eventual revelation to the Seven Witnesses (C). Main canon compatibility remains conditional; precise stranding, proof and relationship to modern Antisapiens remain open.
+
+**Age IV arrival update:** Creator approved the combined Exodus and Double Traverse scenario and raised the possibility of human companions or leaders among the future Antisapien refugees. Human participation and its continuity reconciliation remain open. See the Age IV dossier for guardrails.
 
 ## Open review
 
