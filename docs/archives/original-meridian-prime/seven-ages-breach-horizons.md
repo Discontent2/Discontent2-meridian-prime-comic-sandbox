@@ -1,7 +1,7 @@
 ---
 review_id: MP-EPIC-II-AGES-001
 title: "The Seven Ages: Breach Horizons"
-version: "0.15"
+version: "0.16"
 status: "Provisional Proposal II historical framework / creator review required / non-canon"
 development_track: "Epic Development Proposal II"
 related: [tyrm-temporal-ecology-concept-review.md, genesis-core-biography.md]
@@ -10,7 +10,7 @@ tags: [unremembered-world, seven-ages, buried-ages, breach-horizons, core-discov
 
 # The Seven Ages: Breach Horizons
 
-**Status:** Development proposal, not an approved chronology. Companion to MP-TYRM-001 v2.1 and MP-GENESIS-001 v1.8. Age I and the broad Age II direction are creator-approved for Proposal II; Ages III–VII remain provisional.
+**Status:** Development proposal, not an approved chronology. Companion to MP-TYRM-001 v2.2 and MP-GENESIS-001 v1.8. Age I and the broad Age II direction are creator-approved for Proposal II; Ages III–VII remain provisional.
 
 ## Creator direction
 
@@ -101,6 +101,12 @@ The distribution of natural breach circumstances and associated mechanical disco
 
 A landmark natural breach may therefore represent the return of Tyrms after a long absence, rather than an unprecedented origin of the species. Cores, Spires, fossils, Looms, and cultural memory can outlast local populations. Civilizations may discover and exploit Cores without encountering living Tyrms. Assigning abundance, absence, return events, and precise mortality rates to particular ages remains under review.
 
+**Creator direction (verbatim):**
+
+> I think natural ecological processes cause diel vertical migration through the planet over deep time cycles
+
+The transition from Tyrm proliferation to rarity is a natural ecological process involving vertical migration through Meridian Prime over deep-time cycles, analogous to diel vertical migration in marine ecology. Here the analogue operates on geological rather than literal day/night timescales; no fixed period, synchronous planetwide cycle, depth limit, direction at any particular age or return schedule is established. Surface-accessible and shallow Tyrm populations may become rare as animals migrate to deeper habitats, while later movements may bring Tyrms toward shallower regions again. Rarity in the experience of a civilization need not imply a decline of the entire lineage. Temporal migration and elevated traversal mortality remain distinct, complementary established processes. The exact ecological cues, relationship between Core potency and burial pressure, energetic constraints, and habitat requirements remain under review. The creator's direction does not establish that early saurians caused the decline. Proposed working term: **Deep-Time Vertical Migration**.
+
 ## The fellowship's backward expedition
 
 At each horizon the fellowship can encounter ruins, earlier periods of prosperity and the foundational discovery itself. The same civilization can appear in multiple ages, and its rise and fall may span several breach horizons. The Vault reconstructs possible outcomes but does not prove them. The TBM traverses/stabilizes Tyrm routes; it cannot freely select arbitrary dates. Intervening in a historical event creates another accessible history rather than overwriting the source.
@@ -137,13 +143,13 @@ The exact astronomical catastrophe is deliberately obscured, not a question requ
 
 The Genesis Tyrm was already dead before the Unmaking. Inherited catastrophe memories associated with Genesis need not be firsthand memories of that animal: their exact provenance in the Core's associated biological inheritance remains unresolved. The dream can contain authentic fragments, distortions and hallucinations. No new physical route, memory transmission mechanism, confirmed civilization or guaranteed access to a dream is implied. The differing accounts are not separate physical universes. The Seven Witnesses may compare them, but the Vault cannot automatically settle their historical truth.
 
-**Age II direction:** Creator agreed to the recommended combination of First Migration and Great Tyrmfall, Genesis arriving before intelligent life develops, and a later early-saurian population with possible Aeonolacertian ancestral relationships subject to canon review. See [Age II: The Great Proliferation](age-02-the-great-proliferation.md) (MP-EPIC-II-AGE-II-001 v0.2). The impact alone is not the defining Tyrm breach. Later Return to Genesis remains possible, not fixed. Ages III–VII remain provisional.
+**Age II direction:** Creator agreed to the recommended combination of First Migration and Great Tyrmfall, Genesis arriving before intelligent life develops, and a later early-saurian population with possible Aeonolacertian ancestral relationships subject to canon review. See [Age II: The Great Proliferation](age-02-the-great-proliferation.md) (MP-EPIC-II-AGE-II-001 v0.3). The impact alone is not the defining Tyrm breach. Later Return to Genesis remains possible, not fixed. Ages III–VII remain provisional.
 
 **Creator clarification (verbatim):**
 
 > Early saurian populations emerged in-between proliferation and rarity.
 
-Early saurian populations emerged during the transition between widespread Tyrm proliferation and increasing rarity. Their emergence is neither fixed at the peak of Tyrm abundance nor placed after Tyrms became entirely absent. This qualifies the previous broad statement that intelligence developed after the Great Proliferation: the preferred setting is its declining phase, when direct encounters may still occur. The pace, geographical distribution, cause of the decline, degree of early saurian intelligence, and whether rare Tyrms coexist with later civilizations remain open. Local rarity does not imply true lineage extinction. The relationship of these populations to modern Aeonolacertians remains subject to canon review.
+Early saurian populations emerged during the transition between widespread Tyrm proliferation and increasing rarity. Their emergence is neither fixed at the peak of Tyrm abundance nor placed after Tyrms became entirely absent. This qualifies the previous broad statement that intelligence developed after the Great Proliferation: the preferred setting is its declining phase, when direct encounters may still occur. The pace, geographical distribution, specific ecological drivers of the migration, degree of early saurian intelligence, and whether rare Tyrms coexist with later civilizations remain open. Local rarity does not imply true lineage extinction. The relationship of these populations to modern Aeonolacertians remains subject to canon review.
 
 ## Open review
 
