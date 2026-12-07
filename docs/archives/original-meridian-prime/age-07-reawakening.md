@@ -1,7 +1,7 @@
 ---
 review_id: MP-EPIC-II-AGE-VII-001
 title: "Age VII: Reawakening"
-version: "0.1"
+version: "0.2"
 date: 2026-12-06
 status: "Creator-approved broad age and expedition motivation; precise breach, cast and events under review; non-canon"
 related: [seven-ages-breach-horizons.md, age-06-the-time-wars.md, genesis-core-biography.md, tyrm-temporal-ecology-concept-review.md]
@@ -20,9 +20,17 @@ This selects the following three-stage motivation from the preceding discussion:
 - **A — Scientific continuation:** investigate the newly emerged Tyrm and its passages. The scientific investigation sustains the expedition regardless of whether the original personal recovery objective succeeds, fails, or remains unresolved.
 - **C — Emergent existential stakes:** discover why Meridian Prime is exhibiting signs reminiscent of the destruction of the Genesis homeworld. This larger threat is discovered during the expedition, not its original objective. Its exact nature, causal mechanism and evidence remain open.
 
-The missing person's identity, species, relationship to the Witnesses, initial expedition, circumstances of disappearance, location, fate and whether there is a rescue are not yet determined. Do not assume the missing person is one of the seven, an eighth Witness, the Cartographer's loved one, or the expedition's leader. Do not force the personal objective to fail in order to sustain the story. The rescue and investigation can coexist; exact transition timing remains open.
+The missing man's broad relationship and eventual identity are established below; his species, name, partner, disappearance circumstances and exact fate after the revelation remain open. The scientific continuation does not depend on the original search succeeding.
 
 The earlier humanitarian rescue of an isolated civilization (B) and archaeological recovery of lost knowledge (D) are not selected as primary motivations, though they can remain possible secondary outcomes.
+
+## Creator decision: the missing man and the Mad Cartographer
+
+> B + E never found until he inevitably becomes the mad cartographer
+
+Interpreted as selecting B (spouse or lover) and E (former expedition companion) from the missing-individual table, with the explicit fate of remaining unfound until he emerges as the Mad Cartographer. He is the original personal catalyst for the Witnesses' Traverse and ultimately its principal antagonist. This is a delayed identity revelation, not a successful early recovery, confirmed death, or separate antagonist who happens to know the missing man. The inevitability describes the selected character arc; it does not establish deterministic time, a closed causal loop, or a fixed mechanism of transformation.
+
+The missing man's romantic partner and former expedition companions have personal reasons for the search. Exact partner identity, species, name, prior expedition, duration and subjective chronology of separation, surviving traces, causes of his transformation, and moment of recognition remain open. The original search continues alongside or yields narrative priority to scientific investigation, with existential stakes emerging later, as previously approved. No specific mental illness, biological corruption, or causal pathology is established. The existing proposal that the Cartographer seeks to align severed histories through Genesis remains a possible motivation, not a proven capability or finalized backstory.
 
 ## Setting and defining horizon
 
@@ -40,7 +48,7 @@ The assistant recommended A+C+D with B later; the creator's E/A/C response refer
 
 The expedition begins in Age VII and investigates earlier Ages in reverse, culminating in the Age I Composite Dream, not physical arrival in Age I. This is a proposed structure; individual routes and events remain open. The scientific effort may recover knowledge and reveal recurring risks associated with conjugate connectivity, intervention, and planetary instability without resolving the deliberately obscured cause of the First Age catastrophe.
 
-The seven-person mixed-species cast (Aioniary, Meridiary, Chronal, Solivaran, Pelagoust, Umbrielor, Hermar) and their suggested roles and species remain provisional. The Cartographer's antagonist role and belief that Genesis can align severed histories remain proposals, not physical laws or approved personal motivations.
+The seven-person mixed-species cast (Aioniary, Meridiary, Chronal, Solivaran, Pelagoust, Umbrielor, Hermar) and their suggested roles and species remain provisional. The missing man becomes the Mad Cartographer, as approved above. His belief that Genesis can align severed histories remains a proposal, not a physical law or finalized personal motivation.
 
 ## Continuity boundaries
 
