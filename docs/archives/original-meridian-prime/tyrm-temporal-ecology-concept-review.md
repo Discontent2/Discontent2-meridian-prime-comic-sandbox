@@ -1,7 +1,7 @@
 ---
 review_id: MP-TYRM-001
 title: "The Tyrm — Living Ark and Temporal Ecology"
-version: "2.1"
+version: "2.2"
 creator_review: "Eight foundational categories and nine additional developments approved for Proposal II on 2026-12-06"
 date: 2026-12-06
 status: "Creator-approved Proposal II development / sandbox / not promoted to canon"
@@ -196,6 +196,14 @@ The power to traverse time carries significantly increased mortality risk. Indiv
 **Proposed mortality pressures for review:** Hunger-driven exploration may lead to inaccessible, unsuitable or low-potency feeding grounds; failed memory references, interrupted passages, loss of return routes, temporal grounding and neurological pathology can exacerbate starvation. Competition for fertile, high-potency Cores may displace Tyrms into dangerous migrations. These are compatible explanatory suggestions, not additional approved mechanisms or new mandatory causes of death.
 
 **Historical implications:** The Seven Ages need not each contain living Tyrms. Some may remember them only through myths, Cores, Spires, fossils, Looms or inherited knowledge. An unexpected natural breach can mark their return to a previously Tyrm-free age. Fluctuating abundance strengthens mythic rarity without requiring every breach to be catastrophic. Exact population conditions and breach assignments of individual ages remain under review.
+
+### Deep-time vertical migration
+
+**Creator direction (verbatim):**
+
+> I think natural ecological processes cause diel vertical migration through the planet over deep time cycles
+
+The transition from Tyrm proliferation to rarity is a natural ecological process involving vertical migration through Meridian Prime over deep-time cycles, analogous to diel vertical migration in marine ecology. Here the analogue operates on geological rather than literal day/night timescales; no fixed period, synchronous planetwide cycle, depth limit, direction at any particular age or return schedule is established. Surface-accessible and shallow Tyrm populations may become rare as animals migrate to deeper habitats, while later movements may bring Tyrms toward shallower regions again. Rarity in the experience of a civilization need not imply a decline of the entire lineage. Temporal migration and elevated traversal mortality remain distinct, complementary established processes. The exact ecological cues, relationship between Core potency and burial pressure, energetic constraints, and habitat requirements remain under review. The creator's direction does not establish that early saurians caused the decline. Proposed working term: **Deep-Time Vertical Migration**.
 
 ### Core feeding, dominance and the Chronolith
 
@@ -442,6 +450,7 @@ The creator's preceding explicit directions on native Meridian Prime Causal Worm
 - [ ] Full Proposal II epic structure and any later separate main-canon review.
 
 ### Revision history
+- v2.2: Creator established natural ecological vertical migration through the planet over deep-time cycles as the explanation of the Age II transition from proliferation to rarity. Exact drivers and timing remain open.
 
 - v1.0: Finalized concept for review; proposed the colonial model, ecology and Spire hypothesis.
 - v1.1: Creator approved all eight development categories; redefined Core as subterranean mineralized Tyrm, established rare Spire as partially mineralized immobilized Tyrm and approved its extreme temporal-confusion defense. Clarified that original first-Tyrm ancestral habitat is not necessarily a true Core; distinguished defensive confusion from Saturation and Decoupling. No main-canon promotion.
