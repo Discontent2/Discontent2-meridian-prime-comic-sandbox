@@ -29,6 +29,7 @@ Suno label context
 
 | Label / Imprint | Short Name | Type | Status | Founder / Anchor | Primary Lane | Profile |
 |---|---|---|---|---|---|---|
+| Night Bloom Records | Night Bloom | Underground record label | Creator-established sandbox identity | Sable Sail (associated artist); label ownership/founders TBD | Hypnagogic pop, psychedelic disco, ethereal darkwave (proposed lane) | [Label profile](labels/night-bloom-records.md) |
 | Arrestthemall Records | Arrestthemall | Underground label / DIY label identity | Existing sandbox label identity | Dead Mile Cypher / Dead Mile Cipher ecosystem | Underground rap, field-tape testimony, grave-trap, cyber-emo, label crossovers | `docs/music/collectives/dead-mile-cipher/group-history-live-identity.md` |
 | Pulse Width Music | PWM | Electronic imprint / label identity | Sandbox Music Label / Non-Canon Until Promoted | Enum Rage Engine | Cartridge soundtracks, lo-fi industrial EBM, Antisapian console music, rainfield ambient electronic, cyber-ambient, route-signal electronics, game-continuity OSTs | `docs/music/labels/pulse-width-music.md` |
 
@@ -68,6 +69,12 @@ Signed roster:
 
 ---
 
+## Night Bloom Records Summary
+
+Sable Sail's record label, associated with the founding of The Cereus on the Lodestar. Sable Sail is a former performer and DJ and continuing founding member; her recordings remain popular in the scene. Label ownership, founder identities and other roster members are open. See [Night Bloom Records](labels/night-bloom-records.md).
+
+---
+
 ## Search Tags
 
 ```text
@@ -75,6 +82,10 @@ label
 labels
 music label
 Meridian Prime label registry
+Night Bloom Records
+Sable Sail
+The Cereus
+Lodestar underground music
 Arrestthemall Records
 Pulse Width Music
 PWM
