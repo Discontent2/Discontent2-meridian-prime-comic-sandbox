@@ -1,0 +1,63 @@
+---
+review_id: MP-EPIC-II-AGE-II-001
+title: "Age II: The Great Proliferation / The Age of Giants"
+version: "0.1"
+date: 2026-12-06
+status: "Creator-approved Proposal II direction; detailed chronology, ecology and species relationships under review; non-canon"
+related: [age-01-the-unremembered-world.md, genesis-core-biography.md, tyrm-temporal-ecology-concept-review.md, seven-ages-breach-horizons.md]
+tags: [age-ii, age-of-giants, great-proliferation, first-migration, great-tyrmfall, chronospermia, genesis-core, proposal-ii]
+---
+
+# Age II: The Great Proliferation
+
+## Creator decision
+
+> I agree with your suggestions
+
+This is approval of the recommended Age II direction: combine the First Migration and Great Tyrmfall (options A and C), with a later Return to Genesis (option B) possible; Genesis arrives before intelligent life develops on Meridian Prime; later early saurian ancestors of the Aeonolacertians are the preferred inhabitants, subject to consistency with existing lore and without fixing the modern species' ultimate origin. Tyrm abundance, diversification and creation rather than planetary destruction distinguish this age. The recommended broad progression is approved, while exact names, dates, organisms, sites, and subsidiary events remain working details. This document does not establish every illustrative suggestion as historical fact.
+
+## Established starting conditions
+
+Meridian Prime already possesses indigenous life, Causal Worms and naturally occurring fictional time crystals before the celestial Genesis Core impacts and remains partly exposed. Genesis was already dead and mineralized on its original planet; it is not a living Tyrm or Spire. Impact fractures release associated organisms preserved in temporal stasis. The concentrated Genesis ecosystem enables megalithic Tyrm growth. Successful Threefold Quickening still requires all three obligate lineages (Causal Worm, Æonotaxites, Chronotrophs) and at least Alpha-grade Core potency; the precise indigenous versus introduced contribution of each lineage is open.
+
+Genesis arrives before the development of intelligent life on Meridian Prime. No established modern species origin, contact date, or pre-A30 history is being rewritten here. The exact interval between impact, first Meridian-born Tyrms and later sapient inhabitants is open.
+
+## Defining breach: First Migration and Great Tyrmfall
+
+A Meridian-born Tyrm, displaced from Genesis feeding grounds by competition, migrates and breaches into a region or history of Meridian Prime with inadequate available time crystals. Its Living Ark disperses associated organisms (chronospermia), including potential propagules and symbionts. The animal eventually dies, preferably from starvation, and after sufficient burial, pressure and deep time its Chronolith seeds a new Core.
+
+This is the approved combined A+C direction. The significant Tyrm breach, not merely the meteorite impact or subsequent Core formation, is the Age II horizon. The exact location, target history and placement of the boundary remain open. The migration may reach an earlier history than Genesis's impact without making the Genesis Core chronologically the oldest Core. The source history is not erased.
+
+The Tyrm's death leads to ecological succession, not guaranteed immediate reproduction. A viable new nursery requires sufficient Core potency, the three lineages, and suitable environmental conditions. The animal's initial dominance and resulting Core grade are open; the first major satellite nursery is the intended outcome, not a waiver of the Alpha-grade threshold. Other Cores can develop over time. The new Core need not be the first chronologically or the only Core.
+
+A later Tyrm returning to Genesis from another history could add diversity; option B is a possibility, not a fixed defining event.
+
+## Working internal progression
+
+1. The Falling Ark: arrival of Genesis.
+2. The Awakening: stasis inclusions release living associates.
+3. The Second Quickening: first Meridian-born megalithic Tyrms emerge where conditions permit.
+4. The First Hunt / First Migration: competition drives a major migration and breach.
+5. The Great Tyrmfall: death, burial and eventual new Core succession.
+6. The Great Proliferation / Age of Giants: dispersed habitats and flourishing temporal ecology.
+
+These are working names and an ordering of related events, not six additional Ages or a dated linear chronology across all branches. The impact and early events may be precursors to the defining breach rather than strictly inside the age boundary.
+
+## Ecology and inhabitants
+
+Tyrms are relatively abundant in Age II, unlike ages of local absence or mythic rarity. Their elevated temporal-traversal mortality still applies. Enormous Æonotaxites growth, mineral-rich feeding grounds, nurseries, Chronovores, Causal Worms and Long Dream scenes are suggested motifs. Increased Meridianquake frequency around feeding grounds is plausible but not yet an established rule. The primary effect is biological diversification and expansion, not another planetary destruction.
+
+Intelligent life develops after the Great Proliferation in the preferred progression. Early saurian populations may observe Tyrms and acquire pressure-, rhythm- or geological-ecology adaptations over deep time. The preferred connection to early ancestors of Aeonolacertians is subject to canon review; do not assert the modern species arose on Meridian Prime rather than elsewhere, or that any specific lineage is a confirmed ancestor. The Tyrms may later inspire myths of mountain builders, but no particular myth is proven factual.
+
+The Seven Witnesses could physically encounter Age II if a navigable passage is available; unlike Age I, dream travel is not a mandatory access method. Existing constraints on natural collapse, reinforcement, transit time, navigation and tunnel-bound TBMs remain in force. No guaranteed route or survival.
+
+## Next decisions
+
+- Which ecological or geological region received the first major migration, and was it an earlier or later history relative to Genesis's impact?
+- What made the migrant's eventual Core sufficiently fertile and potent to become a major satellite nursery?
+- What is the relationship between the emerging saurian populations and Tyrm ecology: incidental, adapted, or culturally organized around Cores?
+- Does Age II close with the first intelligent witnesses of a breach, or with another independently defined Age III breach?
+
+No main canon changes.
+
+[Age I](age-01-the-unremembered-world.md) · [Genesis biography](genesis-core-biography.md) · [Tyrm ecology](tyrm-temporal-ecology-concept-review.md) · [Seven Ages](seven-ages-breach-horizons.md)
