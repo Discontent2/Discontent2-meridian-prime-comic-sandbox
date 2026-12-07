@@ -1,7 +1,7 @@
 ---
 story_id: MP-ADV-002
 title: "The Child of the Sleeping Mountain"
-version: "0.1"
+version: "0.2"
 status: "Creator-approved sequel premise; development sandbox; non-canon"
 related: [mp-adv-001-seven-trials-of-the-hollow-mountain.md]
 ---
@@ -17,3 +17,8 @@ The Enchantress's child is the Returning Betrayer's biological offspring. The Be
 
 ## Working story direction (provisional)
 A mother must protect her child's future while confronting her own mortality. The escape from the mountain may mirror the Beast-Keeper's seven-trial descent in reverse without repeating it exactly. Her past vengeance must not imply that illness is deserved or the child inherits moral guilt. The precise pathology, onset, migration cause, fate of the Chronovore's egg, path, encounter sequence, death, adoption circumstances and whether the mother deliberately entrusts the child to someone remain undecided. Do not assume the child's inherited temporal abilities or immunity. No canon promotion. Preserve existing Tyrm and Chronovore constraints.
+
+## Creator decision: Chronovore departure (v0.2)
+> Agreed
+
+Approves A+B+D: renewed Tyrm activity triggers the Chronovore's ancient reproductive and migratory cycle; its dormant egg hatches, and mother and offspring depart the Hollow Mountain in search of feeding grounds. This establishes the survival of the original egg through MP-ADV-001 and subsequent hatching, but the exact recovery scene and any intervening dormancy conditions are not fixed. The Enchantress and her child must also leave their sanctuary. Their journeys parallel the Chronovore mother and offspring; the recommended shared travel for part of the journey and eventual separation are working directions. The precise trigger, sensory mechanism, temperature conditions, timescale, destination, cause of Tyrm activity and fatal temporal pathology remain unresolved. No new Age-defining breach, canon promotion or obligatory global population event is established.
