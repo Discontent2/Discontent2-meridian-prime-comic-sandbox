@@ -1,7 +1,7 @@
 ---
 review_id: MP-TYRM-001
 title: "The Tyrm — Living Ark and Temporal Ecology"
-version: "2.2"
+version: "2.3"
 creator_review: "Eight foundational categories and nine additional developments approved for Proposal II on 2026-12-06"
 date: 2026-12-06
 status: "Creator-approved Proposal II development / sandbox / not promoted to canon"
@@ -79,6 +79,12 @@ Visual direction: immense segmented body, hard articulated biomineral plates, or
 The first naturally evolved proto-Core ecosystem predates Tyrmfall-derived Cores biologically; “proto-Core” here means a precursor habitat, not a true Core under the revised mineralized-Tyrm definition. Later Tyrms can carry this ecology into historically earlier branches. An ecosystem may therefore be earlier by local calendar age while younger in biological ancestry.
 
 **APPROVED FOR PROPOSAL II:** Genesis is the biologically ancestral Core. The creator revised its arrival: an already formed celestial Core survived destruction of its original planet, wandered through deep space, was captured by Meridian Prime's star and subsequently by the planet, impacted, and initially remained partially exposed. It was not a full Tyrm. The previous living impact-Spire interpretation is superseded. Preferred nomenclature: an exposed Core rather than a true living Spire. Its potency half-life began at initial postmortem mineralization on the original world; later burial does not automatically reset it. See [MP-GENESIS-001: The Genesis Core — Biography of the First Ark](genesis-core-biography.md). The first Tyrm evolved naturally. Under the new Core definition, a proto-Core that preceded the first Tyrm is an ancestral symbiotic habitat, not necessarily a mineralized Tyrm. **OPEN:** Whether Genesis is the mineralized remains of that first Tyrm, an early descendant, or another biologically ancestral Core; its exact impact location, present accessibility, precise individual pedigree and chronological relationship to other Cores are not established. The impact on Meridian Prime is established for Proposal II. Do not impose a bootstrap paradox.
+
+## Inherited conjugate connectivity
+
+**Creator decision:** In response to whether Genesis alone has the capacity to maintain a connection to Àæonos or all its biological descendants inherit that capability to varying degrees, the creator selected the latter: "The latter I agree".
+
+Genesis-derived Tyrm lineages and the Cores formed from their remains inherit the capacity for connection to the same independently existing Àæonos, to varying degrees. This is a heritable cosmological capability, not a guarantee of continuous coupling, communication, usable energy, an open passage, or a separate conjugate world for each descendant. The proliferation of Tyrms therefore distributes potential points of conjugate connectivity across regions and accessible histories. The natural network is a working interpretation, not proof of an always-active or centrally controlled system. Age VI accelerationists may have amplified multiple points in this inherited network, but the exact mechanism remains open. The degree of connectivity, relationship to Core potency, fertility, age, burial and living Chronoliths, and the biological or mineral inheritance mechanism are not established. Genesis remains a dead mineralized ancestral Core; no artificial creation of Àæonos, automatic safe crossing or supersession of Spire withdrawal-only defense follows. Indigenous Causal Worms and time crystals are not automatically conjugate-linked without the Genesis-derived lineage. Actual nature and age of the original host world's conjugate relationship remain obscure. This is fictional cosmology, not a claim about real quantum entanglement.
 
 ## 4. Three indispensable lineages
 
@@ -450,6 +456,7 @@ The creator's preceding explicit directions on native Meridian Prime Causal Worm
 - [ ] Full Proposal II epic structure and any later separate main-canon review.
 
 ### Revision history
+- v2.3: Creator approved variable inherited Àæonos connectivity in Genesis-derived Tyrms and descendant Cores; mechanism and activation remain under review.
 - v2.2: Creator established natural ecological vertical migration through the planet over deep-time cycles as the explanation of the Age II transition from proliferation to rarity. Exact drivers and timing remain open.
 
 - v1.0: Finalized concept for review; proposed the colonial model, ecology and Spire hypothesis.
