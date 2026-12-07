@@ -13,7 +13,7 @@ created: 2026-12-07
 
 ## Creator-established sandbox facts
 
-Night Bloom Records is Sable Sail's record label. Sable Sail was a performer, DJ and founding member of The Cereus, an invitation-only underground discotheque aboard the Lodestar. She no longer performs or DJs, but her music remains popular in the scene and she remains a founding member alongside Night Bloom Records, which is part of the venue's founding history. Her retirement is from performance and DJing, not necessarily from recording or participation in the scene.
+Night Bloom Records is Sable Sail's record label. Sable Sail was a performer, DJ and founding member of The Cereus, an invitation-only underground discotheque aboard the Lodestar. She no longer performs or DJs, but her music remains popular in the scene and she remains a founding member alongside Night Bloom Records, which is part of the venue's founding history. Her retirement is from performance and DJing, not recording or participation in the scene. The creator confirmed she continues recording privately and releasing through Night Bloom Records. Her newer records are darker, more personal and intimate (Chelsea Wolfe is an external reference), while contemporary singles are more disco-darkwave (Geneva Jacuzzi is an external reference).
 
 The label's exact ownership, founders, legal structure, dates, relationship to venue management and wider roster are not established. Do not infer Sable is sole owner or founder of the label merely from "her record label." Do not assign a corporate affiliation or political motive.
 
