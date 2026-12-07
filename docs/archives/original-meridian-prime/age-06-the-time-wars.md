@@ -1,7 +1,7 @@
 ---
 review_id: MP-EPIC-II-AGE-VI-001
 title: "Age VI: The Time Wars"
-version: "0.3"
+version: "0.4"
 date: 2026-12-06
 status: "Creator-approved Proposal II direction; detailed war and cosmology mechanics under review; non-canon"
 related: [age-04-convergence.md, age-05-the-age-of-silence.md, seven-ages-breach-horizons.md, tyrm-temporal-ecology-concept-review.md]
@@ -76,7 +76,7 @@ The creator raises a possible analogous cause of the destruction of Genesis's or
 
 > I think Àæonos is intrinsically connected to the Genesis core and I agree with your suggestions
 
-The intrinsic connection between Àæonos and the Genesis Core is creator-approved for Proposal II. The connection is fundamental to Genesis, not merely an accidental result of the Age VI accelerationists' intervention. Age VI reveals or intensifies access to an independently ancient conjugate world; the accelerationists do not create Àæonos or its inhabitants. The original planet's possible conjugate counterpart may be suggested by traces in the Age I Composite Dream, but its identity, existence as a separate world, continuity with present Àæonos, and fate remain deliberately uncertain. Whether the Genesis connection predates mineralization, extends through the interstellar transit, is inherited by descendant Cores, establishes a new relationship with Aeonos after impact, or merely permits access to an existing entanglement remains open. Do not infer that the Core contains Àæonos, that Genesis is alive, that all Tyrms have conjugate counterparts, or that matter and antimatter can mix safely. This relationship is fictional cosmology, not real-world quantum entanglement as a communication or travel mechanism.
+The intrinsic connection between Àæonos and the Genesis Core is creator-approved for Proposal II. The connection is fundamental to Genesis, not merely an accidental result of the Age VI accelerationists' intervention. Age VI reveals or intensifies access to an independently ancient conjugate world; the accelerationists do not create Àæonos or its inhabitants. The original planet's possible conjugate counterpart may be suggested by traces in the Age I Composite Dream, but its identity, existence as a separate world, continuity with present Àæonos, and fate remain deliberately uncertain. Whether the Genesis connection predates mineralization, extends through the interstellar transit, establishes a new relationship with Aeonos after impact, or merely permits access to an existing entanglement remains open. Do not infer that the Core contains Àæonos, that Genesis is alive, that all Tyrms have conjugate counterparts, or that matter and antimatter can mix safely. This relationship is fictional cosmology, not real-world quantum entanglement as a communication or travel mechanism.
 
 The previous planet's destruction may have followed a conjugate-contact escalation analogous to the Time Wars, but no intelligent inhabitants or actual cause of the astronomical catastrophe are confirmed. Preserve the Great Convergence, the coincident obscure astronomical event, variable inherited tidal/stellar dream accounts, and the already mineralized Genesis Core's survival.
 
@@ -85,6 +85,12 @@ The previous planet's destruction may have followed a conjugate-contact escalati
 The creator's agreement with the preceding suggestions approves the broad Conjugate Threshold concept as a working fictional hazard model: knowledge of conjugate life can enable escalating interaction and exploitation that, over sufficient time, threatens planetary survival. The proposed seven-stage sequence is observation → communication → interaction → dependency → interference → instability → collapse. This is a conceptual escalation, not a deterministic law, fixed timetable, or claim that awareness alone destroys planets. Both matter and conjugate civilizations are vulnerable. Distinguish this hazard from Causal Saturation and direct matter-antimatter annihilation. The mechanism and reversibility of individual stages remain open.
 
 The Great Convergence of Age I, Age VI Time Wars, and A-30 Catastrophic Interaction may exhibit recurring patterns, not necessarily identical causes. The Age I parallel remains an unresolved hypothesis. The Last Transmission warns Earth against seeking conjugate knowledge; its exact text remains a draft. The Witnesses may recognize related signs in the Composite Dream, but later inherited overlays or hallucinations remain alternative explanations. No main-canon revisions are implied.
+
+## Inherited conjugate connectivity
+
+**Creator decision:** In response to whether Genesis alone has the capacity to maintain a connection to Àæonos or all its biological descendants inherit that capability to varying degrees, the creator selected the latter: "The latter I agree".
+
+Genesis-derived Tyrm lineages and the Cores formed from their remains inherit the capacity for connection to the same independently existing Àæonos, to varying degrees. This is a heritable cosmological capability, not a guarantee of continuous coupling, communication, usable energy, an open passage, or a separate conjugate world for each descendant. The proliferation of Tyrms therefore distributes potential points of conjugate connectivity across regions and accessible histories. The natural network is a working interpretation, not proof of an always-active or centrally controlled system. Age VI accelerationists may have amplified multiple points in this inherited network, but the exact mechanism remains open. The degree of connectivity, relationship to Core potency, fertility, age, burial and living Chronoliths, and the biological or mineral inheritance mechanism are not established. Genesis remains a dead mineralized ancestral Core; no artificial creation of Àæonos, automatic safe crossing or supersession of Spire withdrawal-only defense follows. Indigenous Causal Worms and time crystals are not automatically conjugate-linked without the Genesis-derived lineage. Actual nature and age of the original host world's conjugate relationship remain obscure. This is fictional cosmology, not a claim about real quantum entanglement.
 
 ## Open development
 
