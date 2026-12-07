@@ -1,0 +1,26 @@
+---
+story_id: MP-ADV-001
+title: "The Seven Trials of the Hollow Mountain"
+version: "0.1"
+date: 2026-12-06
+status: "Creator-approved quest and protagonist direction; details under development; sandbox only; non-canon"
+related: [../epic-architecture/mythic-adventure-cycle.md, ../README.md]
+---
+# The Seven Trials of the Hollow Mountain
+
+## Creator decisions
+> Agreed B + D
+
+Approves the combined Flower of the First Garden (rare medicinal organism) and Last Egg (last apparent remnant of an ancient ecological relationship) quest. A traveler seeks a cure and discovers that the organism's persistence depends on protecting the creature lineage/ecosystem. Exact medical, reproductive and ecological mechanisms remain open.
+
+> D + the tempted but devoted lover
+
+Interpreted in reference to the preceding hero options as D, Young Beast-Keeper, combined with the creator's new romantic archetype, the tempted but devoted lover. A young adult saurian beast-keeper whose love motivates the quest, and whose devotion is tested by temptation. The precise form of temptation (romantic, moral, power, shortcut, or other), gender, lover identity, relationship, illness and outcome remain open. Do not assume infidelity or conflate these characters with Solivaran and the Mad Cartographer.
+
+## Working story framework (assistant proposals, not locked)
+Age III Revelation, an ancient settlement and a Hollow Mountain associated with prehistoric Tyrm remains. Personal survival stakes and potential communal stakes. A medicinal flower and an apparently last egg form part of a hidden ecosystem. The protagonist must confront a tension between urgent rescue and continuity of the living source of the cure. Exact settlement, creature, relationship of egg to flower, whether destructive extraction is actually required, and resolution undecided. Seven-trial working sequence: Gate of Breath (preparation), Crystal Mire (perception), Blind Colony (restraint), Fossil Hall (reverence), Guardian Chamber (adaptability), First Garden (desire), Last Nest (responsibility). Preserve alternative endings: sustainable harvest, egg protection/hatching/relocation, knowledge instead of plunder, partial rescue or tragic outcome. No guarantee of cure or survival.
+
+Cinematic mode: epic mid-to-late twentieth-century stop-motion adventure, spectacular physical encounters, mortal heroes, action carrying philosophy. Later Wanderer tradition may merge several historical expeditions into a single hero's biography. Earth structural inspiration includes Gilgamesh's rejuvenation plant and broad sacred-animal quest motifs; verify specific comparative sources during development. No direct adaptation.
+
+## Continuity
+Age III details previously deferred remain deferred. Tyrm biology, burial and Core mineralization rules apply. Geological chambers around remains are not passage through a living Tyrm. Do not establish a new Age-defining breach, magical cure, species extinction, or definitive Witness identity through this card. No canon promotion.
