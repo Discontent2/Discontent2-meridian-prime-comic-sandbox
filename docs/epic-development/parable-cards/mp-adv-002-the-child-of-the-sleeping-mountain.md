@@ -1,7 +1,7 @@
 ---
 story_id: MP-ADV-002
 title: "The Child of the Sleeping Mountain"
-version: "0.2"
+version: "0.3"
 status: "Creator-approved sequel premise; development sandbox; non-canon"
 related: [mp-adv-001-seven-trials-of-the-hollow-mountain.md]
 ---
@@ -22,3 +22,8 @@ A mother must protect her child's future while confronting her own mortality. Th
 > Agreed
 
 Approves A+B+D: renewed Tyrm activity triggers the Chronovore's ancient reproductive and migratory cycle; its dormant egg hatches, and mother and offspring depart the Hollow Mountain in search of feeding grounds. This establishes the survival of the original egg through MP-ADV-001 and subsequent hatching, but the exact recovery scene and any intervening dormancy conditions are not fixed. The Enchantress and her child must also leave their sanctuary. Their journeys parallel the Chronovore mother and offspring; the recommended shared travel for part of the journey and eventual separation are working directions. The precise trigger, sensory mechanism, temperature conditions, timescale, destination, cause of Tyrm activity and fatal temporal pathology remain unresolved. No new Age-defining breach, canon promotion or obligatory global population event is established.
+
+## Creator decision: fatal temporal pathology (v0.3)
+> B + D
+
+Approves The Fractured Moment (increasing periods of temporal disorientation, impaired awareness of elapsed time and difficulty distinguishing memories from present experience) and The Borrowed Years (physiological dependence on the temporal environment around the Chronovore nest; departure initiates irreversible deterioration). This is a fatal consequence of prolonged exposure and subsequent loss of the stabilizing nesting environment, not supernatural punishment. Options A, C and E (uneven tissue aging, crystalline deposits, localized tissue dormancy) and the proposed Crystal Sleep mechanism are not selected. Exact physiology, symptom progression, duration, cause of death, whether proximity to the migrating Chronovore temporarily stabilizes her, and the child's susceptibility remain open. Memories are not automatically physical time travel or reliable visions of the future. No main canon changes.
