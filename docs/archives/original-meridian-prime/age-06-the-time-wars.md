@@ -1,7 +1,7 @@
 ---
 review_id: MP-EPIC-II-AGE-VI-001
 title: "Age VI: The Time Wars"
-version: "0.1"
+version: "0.2"
 date: 2026-12-06
 status: "Creator-approved Proposal II direction; detailed war and cosmology mechanics under review; non-canon"
 related: [age-04-convergence.md, age-05-the-age-of-silence.md, seven-ages-breach-horizons.md, tyrm-temporal-ecology-concept-review.md]
@@ -54,6 +54,22 @@ The future Antisapien refugees originate in a source history where contact with 
 
 These are provisional names and objective families, not a finalized faction roster. Multiple peoples can participate. The Time Wars are not necessarily a simple matter-versus-conjugate species war. Causal Saturation remains the established suppression of novelty/adaptation through excessive stabilization, not a synonym for conjugate-life biology or universal consequence of contact.
 
+## Ending of the Time Wars: the Last Transmission
+
+**Creator decision (verbatim):**
+
+> I agree with your suggestions. The transmission is a warning because knowledge of Anti-matter life can lead to world collapse given enough time. Is this what happened during age I? To the previous planet
+
+The creator accepts the recommended ending and human/Earth connection, interpreted as the Great Stillness (overstabilization produces Causal Saturation), Great Severance (deliberate closure of connections), Great Exodus (displaced populations escape via remaining Tyrm-derived routes), with natural Tyrm retreat potentially operating in the background, followed by the Last Transmission. Human refugees or their descendants survive from the Age IV Exodus into Age VI long enough to attempt contact with Earth. Exact number, ancestry, leadership, death of the last human, and relationship to modern humans remain open.
+
+The transmission is a **warning, not a request for rescue**. Its central warning is that knowledge of antimatter/conjugate life can, given enough time, lead to world collapse. In this fictional cosmology, knowledge enables intervention, exploitation, destabilization and escalating reciprocal consequences; neither mere awareness nor the existence of true Absconditians is established as a physically destructive mechanism. Do not conflate contact, Causal Saturation, conventional matter-antimatter annihilation or the later A-30 Catastrophic Interaction.
+
+Preferred sequence: a warning from the ancient survivors reaches Earth before A-200; a humanitarian/investigative response and classified reconnaissance (preferably uncrewed) identify unusual evidence; competing interests add a concealed technological acquisition objective to the genuine colonization mission; the Lodestar departs on the established single-shot mission at A-200; restricted personnel make the established A-30 covert contact, and the World Works cabal emerges during the final Traverse era. No second colony fleet, guaranteed rescue, or earlier World Works founding is implied. The warning itself is not a distress call, superseding the earlier rescue-message proposal. The detailed content, sender, transmission path and timing, Earth reception, probe findings, and Ernest Skelton's knowledge remain open. Pre-launch reconnaissance must not silently establish an earlier direct human diplomatic encounter in the canonical history. A temporal relay to an appropriate transmission epoch may be necessary; a branch-compatible physical path and causal ordering need to be established, not presumed. The source history persists; no closed causal loop is required.
+
+Sources inspiring this direction: original manuscript Chapter 15 (deep-field satellite trackers and relay stations coping with anomalous drift; archival, not current canon); canonical timeline (pre-launch target selection, A-200 departure, A-30 contact, A0 arrival); canonical Bible (single-shot mission, Skelton's hidden legacy and late-Traverse World Works origins). No existing source confirms the Last Transmission or an advance probe mission.
+
+The creator raises a possible analogous cause of the destruction of Genesis's original host planet in Age I. This is a hypothesis only, not a resolution of that age's deliberate uncertainty. See the Age I dossier.
+
 ## Open development
 
 - What transforms the Conjugate Breach and competition for recovered knowledge into sustained war?
@@ -61,7 +77,7 @@ These are provisional names and objective families, not a finalized faction rost
 - What was the source-history catastrophe from which the Age IV refugees escaped?
 - How do competing ideologies use, protect or sever existing passages?
 - What limits and consequences govern intervention and artificial stabilization?
-- How do the wars end, and which surviving records allow Age VII Reawakening and the Seven Witnesses' expedition?
+- How do the approved Stillness, Severance, Exodus and Last Transmission unfold, and which records survive into Reawakening?
 - How does this history relate to the established A-30 crisis without conflating them?
 
 The aesthetic of resonance machinery, black glass, signal infrastructure and contested tunnels is proposed. No main canon changes.
