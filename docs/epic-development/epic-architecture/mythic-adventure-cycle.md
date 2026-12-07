@@ -1,7 +1,7 @@
 ---
 development_id: MP-MYTH-ADV-001
 date: 2026-12-06
-version: "0.1"
+version: "0.2"
 status: "Creator-approved creative direction and adventure seeds for development; historical particulars provisional; sandbox only; non-canon"
 related: [../README.md, ../deferred-development/three-wrong-gauges-and-cinematic-direction.md]
 ---
@@ -26,3 +26,9 @@ These augment, not replace, The Twelve Echoes.
 
 ## Mythic adventure framework
 A legendary cycle can collect independent historical travelers' trials into a single later biography. Each adventure should stand alone, with a concrete objective, location, creature or other obstacle, physical action, moral dilemma, consequence and a later legend/provenance layer. Prefer local ecological and engineering explanations; do not flatten every creature into a Tyrm or every mystery into time travel. Physical passages and dream experience remain distinct. Existing Age and cosmology guardrails apply. The prior twelve parables, all deferred dockets and provisional epic architectures remain preserved. No main canon changes.
+
+## Active trilogy and ongoing duo
+
+The original Hollow Mountain seed has developed into three creator-approved story frameworks and an ongoing young Saurasapien / juvenile Chronovore partnership. See [Hollow Mountain Trilogy and Nest-Siblings Adventure Cycle](hollow-mountain-trilogy-and-nest-siblings.md) for the authoritative retrieval hub, current continuity, story links and deferred details. The original seed above remains historical development context; subsequent creator approvals supersede inconsistent early assumptions.
+
+Future partnership adventures follow the creator's A+B+C selection: lost-world encounters, frontier rescues and monster-route ecological journeys. The two companions form a sibling-like friendship and undertake many adventures together. Their identities may contribute to later composite Wanderer traditions. Individual future stories remain open. No main canon changes.
