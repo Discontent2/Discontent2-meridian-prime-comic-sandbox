@@ -1,7 +1,7 @@
 ---
 story_id: MP-ADV-003
 title: "The Inheritance of the Nameless"
-version: "0.1"
+version: "0.2"
 status: "Creator-approved third adventure premise; development sandbox; non-canon"
 related: [mp-adv-001-seven-trials-of-the-hollow-mountain.md, mp-adv-002-the-child-of-the-sleeping-mountain.md]
 ---
@@ -17,3 +17,8 @@ The Keepers of Names preserve the Enchantress's testimony for the child's eventu
 
 ## Development boundaries
 Name, gender, age at discovery, circumstances of disclosure, personality, occupation, adventure objective, antagonist, locations, encounters, ending, relationship with adoptive family, and any biological effects of prenatal temporal exposure remain open. No inherited temporal powers are assumed. The trilogy can stand as three separate parables of integrity, compassion and identity, later potentially compressed into composite Wanderer traditions. Exact historical transmission remains open. No main canon promotion.
+
+## Creator decision: protagonist archetype (v0.2)
+> Agreed
+
+Approves A+D+F: the Young Beast-Keeper, Restless Adventurer and Reluctant Heir. The grown adopted child learns creature care from the adoptive father, develops compassion and practical understanding of animal behavior, and has a restless adventurous disposition alongside a desire for an ordinary life. Discovery of the Enchantress's preserved flower and historical testimony draws the protagonist toward the Hollow Mountain to investigate their origins; the sanctuary may have changed considerably. Adventurous similarities to biological parents are narrative parallels, not proof of genetic determination or inherited moral character. The protagonist's name, gender, specific discovery circumstances, companion or antagonist, changed mountain ecology, and any effects of prenatal temporal exposure remain open. No inherited supernatural abilities or new Age-defining breach are established. No main canon changes.
