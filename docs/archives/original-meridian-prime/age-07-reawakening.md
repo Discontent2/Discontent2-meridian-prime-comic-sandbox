@@ -1,7 +1,7 @@
 ---
 review_id: MP-EPIC-II-AGE-VII-001
 title: "Age VII: Reawakening"
-version: "0.5"
+version: "0.6"
 date: 2026-12-06
 status: "Creator-approved broad age and expedition motivation; precise breach, cast and events under review; non-canon"
 related: [seven-ages-breach-horizons.md, age-06-the-time-wars.md, genesis-core-biography.md, tyrm-temporal-ecology-concept-review.md]
@@ -60,6 +60,17 @@ The guiding-beacon motif from Hero and Leander, uncertain return from Orpheus an
 At the tragic reunion, he seeks a permanent continuity in which separation is impossible; Solivaran refuses because of the cost to freedom, change and living existence. Their opposition does not mean their love has ended. Her ethical evolution is devotion without possession; his is the pursuit of certainty at the expense of life. The suggested exchange ("I have found a way for us never to lose one another again." / "Then you have forgotten what it means to find someone.") is draft dialogue, not fixed manuscript text. The exact waveform, physical transmission mechanism, order of encounters, outcome after her refusal, personal names/titles, and later legendary variants remain to be developed. No death, sacrifice, or reunion beyond that confrontation is mandated.
 
 The earlier candidate wording is superseded by this approval. Their prior expedition, initial separation, exact Age VII defining breach and Cartographer transformation experiences remain open.
+
+## Creator decision: the Long Dream and the displaced beacon
+
+> C
+> And yes to the unexplained signal that originally attracts the Cartographer could be Solivaran's own beacon, transmitted during her subsequent search for him.
+
+The creator selects option C, the Long Dream, as the cause of the Cartographer's initial separation. Exposure to a feeding Tyrm's dream phenomena compromises his perception and leads him to follow an incorrect passage. The creator also accepts the proposed connection between the unexplained signal attracting him during the original expedition and Solivaran's beacon transmitted during her subsequent search for him. The beacon is intended to guide him home but may inadvertently contribute to his original disappearance. The signal's source in her later search is the approved story direction; precise causal routing and recognition remain under review.
+
+Preserve the distinction between dream experience and physical traversal: a Long Dream or Reverie Tunnel is not itself a physical destination or a means of transmitting matter. He may misinterpret a real signal under dream influence and choose a genuinely accessible Tyrm-excavated passage; this is a suggested implementation, not yet a fixed scene. Signal propagation must have a physically permissible Tyrm-derived connection or compatible history/branch route in this fictional cosmology. Do not establish a mandatory closed causal loop, overwrite an original history, or allow backward subjective time. The preexisting private signal pattern originates in their relationship, not necessarily in a bootstrap paradox. Solivaran's rescue effort does not make her morally responsible for the disappearance.
+
+The other proposed initial separation mechanisms (Meridianquake, deliberate last-operator sacrifice, forbidden-signal investigation as independent cause, impossible Vault map) are not selected as primary causes; the beacon remains a selected contributing narrative element. The exact original expedition, feeding Tyrm, passage, chronology, signal path, breach horizon, Cartographer's interpretation, and how he physically survives remain open. No reunion occurs before his emergence as the Mad Cartographer.
 
 ## Setting and defining horizon
 
