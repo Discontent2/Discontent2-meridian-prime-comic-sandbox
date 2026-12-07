@@ -1,7 +1,7 @@
 ---
 review_id: MP-EPIC-II-AGE-I-001
 title: "Age I: The Unremembered World"
-version: "0.2"
+version: "0.3"
 date: 2026-12-06
 status: "Proposal II development; approved uncertainty of inhabitants and Great Convergence catastrophe model; implementation under review; non-canon"
 related: [genesis-core-biography.md, tyrm-temporal-ecology-concept-review.md, seven-ages-breach-horizons.md]
@@ -43,13 +43,23 @@ Primordial oceans, Æonotaxites forests, crystal basins and ancestral feeding gr
 
 > The great convergence created planetary instability that eventually coincided with an astronomical catastrophe.
 
-The Great Convergence is the defining Tyrm-breach event of Age I: multiple Tyrms converge on feeding grounds, and their interacting breaches produce planetary instability. An astronomical catastrophe eventually coincides with this instability, culminating in the destruction of The Unremembered World. The concurrence is established; whether the instability amplified the astronomical event, reduced the planet's resilience, or affected Genesis's release is not yet established. Do not claim the Tyrms caused the astronomical event or that a single breach alone destroyed the planet. The exact celestial event, timescale, geophysical mechanisms, involvement of possible inhabitants and survival mechanism of the already formed Genesis Core remain unresolved.
+The Great Convergence is the defining Tyrm-breach event of Age I: multiple Tyrms converge on feeding grounds, and their interacting breaches produce planetary instability. An astronomical catastrophe eventually coincides with this instability, culminating in the destruction of The Unremembered World. The concurrence is established; whether the instability amplified the astronomical event, reduced the planet's resilience, or affected Genesis's release is not yet established. Do not claim the Tyrms caused the astronomical event or that a single breach alone destroyed the planet. The exact celestial event is deliberately obscured; timescale, geophysical mechanisms, involvement of possible inhabitants and survival mechanism of the already formed Genesis Core remain unresolved.
 
 **Proposed internal progression:** competition at potent feeding grounds → overlapping Tyrm breaches → accumulating planetary instability → coincident astronomical catastrophe → planetary destruction and release of the celestial Genesis Core. This progression is a working interpretation of the creator's decision, not a fixed chronology or an established mechanism of planetary breakup.
 
+### Tunnel-dependent memories of the Unmaking
+
+**Creator decision (verbatim):**
+
+> Obscure, The great convergence is remembered as B and/or C depending on the Tyrm who built the tunnel you currently inhabit and their specific inherited memories from Genesis core.
+
+The exact astronomical catastrophe is deliberately obscured, not a question requiring definitive resolution during development. The Great Convergence and planetary instability, coincident astronomical catastrophe, planetary destruction and Genesis's survival remain established. The Composite Dream of these events differs according to the Tyrm that excavated the currently inhabited tunnel and the specific transgenerational epigenetic memories it inherited from the Genesis Core lineage. The dream may depict tidal disruption (option B), stellar catastrophe (option C), or both. Neither account is confirmed as objective history, nor is their combination proof both events occurred. Working descriptive names proposed by the assistant: The Sundering (tidal imagery) and The Burning (stellar imagery); names not separately approved.
+
+The Genesis Tyrm was already dead before the Unmaking. Inherited catastrophe memories associated with Genesis need not be firsthand memories of that animal: their exact provenance in the Core's associated biological inheritance remains unresolved. The dream can contain authentic fragments, distortions and hallucinations. No new physical route, memory transmission mechanism, confirmed civilization or guaranteed access to a dream is implied. The differing accounts are not separate physical universes. The Seven Witnesses may compare them, but the Vault cannot automatically settle their historical truth.
+
 ## Next historical decisions
 
-- What kind of astronomical catastrophe coincided with the instability, and how did the two contribute to planetary destruction?
+- How do the tidal and stellar dream accounts differ, and what clues can recur without settling the deliberately obscured astronomical event?
 - What specific Tyrm behaviors and interacting breaches constituted the Great Convergence?
 - How did the already formed Genesis Core physically survive the destruction?
 - What evidence would distinguish ancestral memory from overlay or hallucination?
