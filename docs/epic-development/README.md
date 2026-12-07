@@ -1,7 +1,7 @@
 ---
 development_id: MP-MYTH-LAB-001
 title: "The Twelve Echoes — Foundational Parable Development"
-version: "0.2"
+version: "0.3"
 date: 2026-12-06
 status: "Creator-approved sandbox development direction; individual historical details and final texts remain provisional; non-canon"
 source_sandbox_revision: 687abb9fad9714811a7225e87d7bc402115ca8a1
@@ -50,7 +50,7 @@ Preferred reciprocal convergence model: older stories and titles may be inherite
 - Meridiary (crossing): 004, 006, 012; surveyors, refugees, explorers.
 - Chronal (record): 001, 004, 008; workers, scientists, archivists.
 - Solivaran (signal): 005, 010, 011; Bell Keeper, Messenger, signal engineer. Distinct historical people may be compressed into She Who Calls Across the Darkness. Modern flattening is consistent with canon.
-- Pelagoust (depth): 002; Tyrm observers and naturalists. Preserve uneven distribution and lost tradition.
+- Pelagoust (depth): 002; Tyrm observers and naturalists; approved Age III Enchantress as one composite contributor, also preserved as a distinct darker antagonist. See [Pelagoust lineage](witness-lineages/pelagoust-enchantress-lineage.md) (MP-WIT-PEL-001). Preserve uneven distribution and lost tradition.
 - Umbrielor (silence): 008, 010; custodians, whistleblowers, hidden knowledge.
 - Hermar (return): 002, 003, 006, 007, 012; parents, craftspeople, survivors.
 
@@ -82,3 +82,7 @@ MP-PAR-004 The Three Wrong Gauges: ordinary workers from different periods of Ag
 - [MP-ADV-003: The Inheritance of the Nameless](parable-cards/mp-adv-003-the-inheritance-of-the-nameless.md) — identity, chosen kinship and the origin of the ongoing young Beast-Keeper / juvenile Chronovore partnership.
 
 Creator-approved future directions: lost-world adventures, frontier rescues, monster-route adventures (A+B+C). Search aliases: Wanderer Cycle, First Garden, Nest-Siblings, orphaned Chronovore, Burrow Queen, Enchantress, Sanctuary of the Last Breath. Individual story cards and later creator approvals take precedence over earlier preliminary seeds. [Original adventure architecture](epic-architecture/mythic-adventure-cycle.md) remains available. All are sandbox development, not main canon.
+
+## Approved Witness lineage: Pelagoust
+
+[MP-WIT-PEL-001: Pelagoust — The Enchantress and the Mistress of the Deep](witness-lineages/pelagoust-enchantress-lineage.md) records creator-approved B+C, composite Witness contribution and separate Medusa-like antagonist tradition. Search aliases: Temptress, Enchantress, Pelagoust, Mistress of the Deep, Mistress of the First Garden, composite Witness, morally ambiguous ancestral contributor. Exact transmission and descendant attributions remain open.
