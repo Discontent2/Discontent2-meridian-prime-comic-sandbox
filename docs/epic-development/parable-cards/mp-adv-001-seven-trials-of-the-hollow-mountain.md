@@ -1,7 +1,7 @@
 ---
 story_id: MP-ADV-001
 title: "The Seven Trials of the Hollow Mountain"
-version: "0.13"
+version: "0.14"
 date: 2026-12-06
 status: "Creator-approved quest, protagonist, dual temptation, Enchantress, guardian creature and fertility/life-cycle crisis directions; details under development; sandbox only; non-canon"
 related: [../epic-architecture/mythic-adventure-cycle.md, ../README.md]
@@ -89,3 +89,8 @@ Approves A (Rival Lover) and D (Returning Betrayer) as a single individual, not 
 > Agreed
 
 Approves the recommended C+D: the Enchantress's former lover survived and subsequently became the Returning Betrayer's romantic partner, after the Betrayer returned from the earlier expedition with a fabricated account of the Enchantress's heroic death. The Betrayer now seeks the Chronovore egg for a reproductive future with that same partner. The Enchantress faces her own temptation toward revenge and withholding knowledge when she discovers this. The current partner's knowledge of the true betrayal, reason for survival, exact timing of the new relationship, and the Betrayer's remorse or lack thereof remain unresolved. Do not assume the current partner knowingly participated in the betrayal or that the Enchantress is obliged to forgive it. The current expedition's outcome and the Last Egg's fate remain open. Main canon remains untouched.
+
+## Creator-authored climax direction (v0.14; under discussion)
+> The enchantress consumes a flower and attempts to procreate with whomever reaches the nest. She has been in proximity to the egg long enough that consumption is not required anymore. She seduces the beast-keeper but he decides the cost of infidelity is not worth the lie that will become his life from this moment on and walks away leaving with his life  and integrity intact. The betrayor arruves shortly after she allows him to take the egg after procreation knowing that the chronovovore will not allow the betrayor to escape with his life. Thoughts?
+
+Creator-originated ending direction supersedes the assistant's previous recommended A+C+E ending as the active working direction, pending refinement. The Enchantress has acquired sufficient egg-derived temporal qualities through prolonged proximity to the dormant Chronovore egg that ingestion of the egg is no longer required for her own exceptional reproductive intervention; she still consumes the flower. She attempts to procreate with a visitor to the nest. The male Beast-Keeper experiences genuine temptation but refuses infidelity, recognizing the enduring lie it would entail, and leaves alive with integrity intact. The Returning Betrayer arrives soon afterward, accepts the Enchantress's sexual invitation, and is permitted to take the egg, unaware or insufficiently appreciative of the danger; the Enchantress knows the Chronovore will not permit him to escape alive. The Betrayer's intended lethal fate is the working climax. Whether fertilization or viable offspring result, exact mechanism and duration of passive exposure, whether the Enchantress plans revenge from the beginning, what the Betrayer knows or is told, exact manner of death, egg survival/recovery and the Beast-Keeper's homecoming are unresolved. Do not assume sexual coercion or supernatural mind control. The Enchantress's permission does not equal the animal's permission; the creature's behavior is grounded in maternal defense rather than human moral judgment. Preserve normal Saurasapien reproduction as independent of this exceptional intervention. No main canon changes.
