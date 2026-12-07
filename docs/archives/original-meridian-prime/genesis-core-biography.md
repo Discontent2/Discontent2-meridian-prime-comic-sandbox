@@ -1,7 +1,7 @@
 ---
 review_id: MP-GENESIS-001
 title: "The Genesis Core: Biography of the First Ark"
-version: "1.6"
+version: "1.7"
 date: 2026-12-06
 status: "Creator-approved Proposal II direction; implementation details under review; non-canon"
 development_track: "Epic Development Proposal II"
@@ -12,7 +12,7 @@ tags: [unremembered-world, genesis-core, genesis-spire, celestial-core, exposed-
 # The Genesis Core
 ## Biography of the First Ark
 
-**Review ID:** MP-GENESIS-001 | **Version:** 1.6 | **Scope:** Proposal II only; no main-canon promotion.
+**Review ID:** MP-GENESIS-001 | **Version:** 1.7 | **Scope:** Proposal II only; no main-canon promotion.
 
 ### Creator decision, verbatim
 
@@ -101,13 +101,23 @@ A tunnel-bound TBM with preferred pressurization and self-contained recycled air
 
 See [Seven Ages: Breach Horizons](seven-ages-breach-horizons.md) for the approved First Age direction.
 
+### Destruction of the original host world
+
+**Creator-approved catastrophe model (verbatim):**
+
+> The great convergence created planetary instability that eventually coincided with an astronomical catastrophe.
+
+The Great Convergence is the defining Tyrm-breach event of Age I: multiple Tyrms converge on feeding grounds, and their interacting breaches produce planetary instability. An astronomical catastrophe eventually coincides with this instability, culminating in the destruction of The Unremembered World. The concurrence is established; whether the instability amplified the astronomical event, reduced the planet's resilience, or affected Genesis's release is not yet established. Do not claim the Tyrms caused the astronomical event or that a single breach alone destroyed the planet. The exact celestial event, timescale, geophysical mechanisms, involvement of possible inhabitants and survival mechanism of the already formed Genesis Core remain unresolved.
+
+See [Age I dossier](age-01-the-unremembered-world.md) for the historical development. Genesis was already a Core before the catastrophe, and its physical escape into interstellar space is distinct from the later Composite Dream.
+
 ## 6. Remaining decisions
 
 - The Unremembered World’s actual historical name, location and whether the Genesis individual is the literal first Tyrm or first Core-producing early Tyrm.
-- Cause of origin-planet destruction, extent of the surviving Core fragment or body, transit duration, stellar and planetary capture mechanisms, distribution of stasis inclusions and survival of individual associated organisms.
+- Specific astronomical catastrophe and interaction with Great Convergence instability, extent of the surviving Core fragment or body, transit duration, stellar and planetary capture mechanisms, distribution of stasis inclusions and survival of individual associated organisms.
 - Whether the exposed Core was historically named Genesis Spire; shape and residual temporal effects at the impact site; details of local symbiotic ecosystem reestablishment.
 - Impact date, geography, pressure history, burial duration, fertility timeline, and indigenous life at arrival.
-- Precise First Age breach event, the relationship of planetary destruction to it, and whether impact or later rediscovery belongs to another landmark horizon.
+- Precise Great Convergence breach sequence and mechanism of interaction with the astronomical catastrophe, and whether impact or later rediscovery belongs to another landmark horizon.
 - First Age dream access, fidelity, provenance and recovery; whether any physical ancestral passage survives is separate and unconfirmed.
 - Which Meridian Prime history contains Genesis; how and when access was severed; whether any modern Core is identical to Genesis.
 - Exact mechanisms of ancestral information preservation and Cartographer's proposed use.
@@ -125,5 +135,7 @@ See [Seven Ages: Breach Horizons](seven-ages-breach-horizons.md) for the approve
 **v1.5:** First Age travel is now dream travel; earlier physical interstellar expedition and space-capable TBM requirement superseded. Preferred pressurization and self-contained recycled air retained. The Unremembered World remains historical; dream fidelity and access mechanism are unresolved.
 
 **v1.6:** Creator established the First Age Composite Dream assembled from transgenerational epigenetic inheritance. Historical fidelity of particular details, molecular carriers and discovery of the true name remain open.
+
+**v1.7:** Creator approved the Great Convergence as the source of planetary instability preceding a coincident astronomical catastrophe. Specific astronomical event and Genesis survival physics remain open.
 
 **Guiding image:** A world dies. Its buried inheritance crosses the darkness between stars and falls upon another world. The animal is long dead, but its legacy has not ended.
