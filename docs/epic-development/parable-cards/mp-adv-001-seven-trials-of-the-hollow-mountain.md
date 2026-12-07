@@ -1,9 +1,9 @@
 ---
 story_id: MP-ADV-001
 title: "The Seven Trials of the Hollow Mountain"
-version: "0.1"
+version: "0.2"
 date: 2026-12-06
-status: "Creator-approved quest and protagonist direction; details under development; sandbox only; non-canon"
+status: "Creator-approved quest, protagonist and dual temptation direction; details under development; sandbox only; non-canon"
 related: [../epic-architecture/mythic-adventure-cycle.md, ../README.md]
 ---
 # The Seven Trials of the Hollow Mountain
@@ -24,3 +24,8 @@ Cinematic mode: epic mid-to-late twentieth-century stop-motion adventure, specta
 
 ## Continuity
 Age III details previously deferred remain deferred. Tyrm biology, burial and Core mineralization rules apply. Geological chambers around remains are not passage through a living Tyrm. Do not establish a new Age-defining breach, magical cure, species extinction, or definitive Witness identity through this card. No canon promotion.
+
+## Creator decision: dual temptation
+> Agreed A + D
+
+Approves A (the Enchantress) plus D (the Sacrifice of Innocence) from the preceding hero temptation discussion. The young adult Beast-Keeper, devoted to an endangered lover, encounters a mysterious individual offering companionship, comfort and sanctuary; genuine attraction tests fidelity. Later, the possibility of destroying the Last Egg to obtain enough medicinal material to save the lover tests whether devotion overrides responsibility to innocent life and ecological continuity. Exact identities, motives, causal mechanism, sequence of encounters, actions and consequences remain open. Earlier suggestion that fidelity is comparatively easier than the later ecological choice is preferred dramatic direction, not a fixed outcome. The apparent medicinal benefit is not guaranteed, and the creature's last-of-line status and relationship to the Flower still require ecological design. The philosophical companion relationship to Solivaran and the Mad Cartographer is thematic, not historical. No change to deferred tasks or main canon.
