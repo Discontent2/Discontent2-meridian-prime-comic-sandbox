@@ -1,7 +1,7 @@
 ---
 story_id: MP-ADV-001
 title: "The Seven Trials of the Hollow Mountain"
-version: "0.11"
+version: "0.12"
 date: 2026-12-06
 status: "Creator-approved quest, protagonist, dual temptation, Enchantress, guardian creature and fertility/life-cycle crisis directions; details under development; sandbox only; non-canon"
 related: [../epic-architecture/mythic-adventure-cycle.md, ../README.md]
@@ -79,3 +79,8 @@ Approves B+C+D for the Flower of the First Garden: biological buffer against unc
 > C+D+E also there could be competition for the only known egg in the area
 
 Approves C (The Unfinished Generation: a localized temporal disturbance affects numerous inhabitants of the settlement including the Beast-Keeper's lover, despite previously healthy partners), D (The Approaching Deposition: the lover has a fertilized ovum failing to develop normally; the Beast-Keeper must obtain both ingredients and return before deposition), and E (The Broken Promise: prior offspring loss and shared grief have brought the couple close to abandoning their hope of raising a family). The creator additionally introduces possible competition among seekers for the only known Chronovore egg in the area. This is a regional knowledge limit, not evidence of global extinction or that no other eggs exist. Competition may intensify the deadline and ethical dilemma. Rival identities, motives, numbers, route, timing, methods, degree of conflict and outcome are undecided; potential rivals may be equally desperate affected couples rather than villains. The intervention remains exceptional, does not guarantee a healthy outcome or resolve the underlying disturbance, and is not required for ordinary reproduction. No precise deadline length or viable division of the egg is established. No main canon changes.
+
+## Creator decision: rival lover and returning betrayer are one character (v0.12)
+> A+D they are one in the same
+
+Approves A (Rival Lover) and D (Returning Betrayer) as a single individual, not two characters. The same former expedition companion whose jealousy and fear contributed to the Enchantress's abandonment now returns to seek the only known regional Chronovore egg for a beloved partner. Their personal reproductive stakes mirror the Beast-Keeper's, while their earlier betrayal creates a direct confrontation with the Enchantress. Their current love need not be false or purely possessive. The rival's current partner identity, knowledge of the Enchantress's survival, knowledge of the egg and complete remedy, exact prior and present motives, degree of remorse, route, and outcome are undecided. Option E (Fellowship of the Unborn) was not selected; do not establish a shared expedition or guide role. Other competitors are possible but not established. Main canon remains untouched.
