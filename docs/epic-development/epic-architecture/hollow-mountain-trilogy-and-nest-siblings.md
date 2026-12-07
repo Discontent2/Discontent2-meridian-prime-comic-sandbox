@@ -1,7 +1,7 @@
 ---
 development_id: MP-MYTH-HM-001
 title: "Hollow Mountain Trilogy and Nest-Siblings Adventure Cycle"
-version: "0.1"
+version: "0.2"
 status: "Creator-approved development directions and indexed story records; sandbox only; non-canon"
 age: III
 tags: [wanderer-cycle, hollow-mountain, first-garden, chronovore, tyrm, chronolith, beast-keeper, enchantress, betrayer, burrow-queen, nest-siblings, chosen-kinship, lost-world, frontier-rescue, monster-route, sanctuary-of-the-last-breath, borrowed-years, mythopoeia, parable, stop-motion]
@@ -46,3 +46,6 @@ See [Tyrm temporal ecology](../../archives/original-meridian-prime/tyrm-temporal
 
 ## Retrieval phrases
 Hollow Mountain trilogy; the two children of the First Garden; nest-siblings; young Beast-Keeper and orphaned Chronovore; Wanderer and beast companion; Seven Trials; Child of Sleeping Mountain; Inheritance of the Nameless; Burrow Queen; Returning Betrayer; Enchantress; Rite of the Unborn; Sanctuary of the Last Breath; Borrowed Years; Age III monster-route adventures.
+
+## Expanded lineage: Children of the Enchantress
+Creator-approved A+B+C (see MP-ADV-003 v0.8): the Enchantress has multiple biological offspring from her prolonged garden residence. Some leave upon maturity, some are raised by outside communities, and differing temporal developmental rates may place maternal siblings generations apart in historical records. The focal protagonist may encounter these siblings during the Nest-Siblings adventure cycle; their independent lives may contribute to composite Wanderer traditions. Their count, parentage beyond the focal child, precise chronology, mechanisms and individual stories are open. The Chronovore companion remains chosen kin, not a biological sibling. Medusa-like interpretations of the Enchantress are mythic possibilities. Search aliases: Children of the Enchantress, dispersed children, hidden lineages, children of different times, maternal half-siblings, Medusa-like antagonist. No main canon changes.
