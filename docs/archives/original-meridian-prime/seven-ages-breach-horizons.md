@@ -1,7 +1,7 @@
 ---
 review_id: MP-EPIC-II-AGES-001
 title: "The Seven Ages: Breach Horizons"
-version: "0.25"
+version: "0.26"
 status: "Provisional Proposal II historical framework / creator review required / non-canon"
 development_track: "Epic Development Proposal II"
 related: [tyrm-temporal-ecology-concept-review.md, genesis-core-biography.md]
@@ -194,6 +194,10 @@ The Great Convergence of Age I, Age VI Time Wars, and A-30 Catastrophic Interact
 **Creator decision:** In response to whether Genesis alone has the capacity to maintain a connection to Àæonos or all its biological descendants inherit that capability to varying degrees, the creator selected the latter: "The latter I agree".
 
 Genesis-derived Tyrm lineages and the Cores formed from their remains inherit the capacity for connection to the same independently existing Àæonos, to varying degrees. This is a heritable cosmological capability, not a guarantee of continuous coupling, communication, usable energy, an open passage, or a separate conjugate world for each descendant. The proliferation of Tyrms therefore distributes potential points of conjugate connectivity across regions and accessible histories. The natural network is a working interpretation, not proof of an always-active or centrally controlled system. Age VI accelerationists may have amplified multiple points in this inherited network, but the exact mechanism remains open. The degree of connectivity, relationship to Core potency, fertility, age, burial and living Chronoliths, and the biological or mineral inheritance mechanism are not established. Genesis remains a dead mineralized ancestral Core; no artificial creation of Àæonos, automatic safe crossing or supersession of Spire withdrawal-only defense follows. Indigenous Causal Worms and time crystals are not automatically conjugate-linked without the Genesis-derived lineage. Actual nature and age of the original host world's conjugate relationship remain obscure. This is fictional cosmology, not a claim about real quantum entanglement.
+
+## Modern horizon: the Unwritten Age VIII
+
+Creator approved the preferred option C in the discussion of whether modern Meridian Prime belongs to Age VII or VIII ("I agree let's continue discussing age VII"). The modern inhabitants live in the late Age VII, with Tenet Noctsid's narrative potentially coinciding with the transition into an unnamed Age VIII, provisionally the Unwritten Age. A significant direct Tyrm breach must define this transition, as with previous Ages; neither the A-30 Catastrophic Interaction, the Lodestar's arrival, nor World Works' activities alone qualify. Exact breach, date, relationship to Tenet's discoveries and boundary with Age VII remain to be developed; this is an approved development direction, not a canon chronology. The Seven Ages epic covers the ancient inheritance, while the modern narrative confronts its consequences. Do not imply that Age VII had already ended when the ancient Seven Witnesses completed their expedition or that their expedition itself establishes Age VIII.
 
 ## Open review
 
