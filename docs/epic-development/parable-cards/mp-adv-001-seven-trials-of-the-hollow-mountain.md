@@ -1,9 +1,9 @@
 ---
 story_id: MP-ADV-001
 title: "The Seven Trials of the Hollow Mountain"
-version: "0.2"
+version: "0.3"
 date: 2026-12-06
-status: "Creator-approved quest, protagonist and dual temptation direction; details under development; sandbox only; non-canon"
+status: "Creator-approved quest, protagonist, dual temptation and Enchantress direction; details under development; sandbox only; non-canon"
 related: [../epic-architecture/mythic-adventure-cycle.md, ../README.md]
 ---
 # The Seven Trials of the Hollow Mountain
@@ -29,3 +29,8 @@ Age III details previously deferred remain deferred. Tyrm biology, burial and Co
 > Agreed A + D
 
 Approves A (the Enchantress) plus D (the Sacrifice of Innocence) from the preceding hero temptation discussion. The young adult Beast-Keeper, devoted to an endangered lover, encounters a mysterious individual offering companionship, comfort and sanctuary; genuine attraction tests fidelity. Later, the possibility of destroying the Last Egg to obtain enough medicinal material to save the lover tests whether devotion overrides responsibility to innocent life and ecological continuity. Exact identities, motives, causal mechanism, sequence of encounters, actions and consequences remain open. Earlier suggestion that fidelity is comparatively easier than the later ecological choice is preferred dramatic direction, not a fixed outcome. The apparent medicinal benefit is not guaranteed, and the creature's last-of-line status and relationship to the Flower still require ecological design. The philosophical companion relationship to Solivaran and the Mad Cartographer is thematic, not historical. No change to deferred tasks or main canon.
+
+## Creator decision: Enchantress identity
+> B + C + D
+
+Approves the combination of Keeper of the Garden, Forgotten Traveler and Mistress of Beasts. The Enchantress was once an adventurer who entered the Hollow Mountain pursuing a quest of her own, failed or abandoned that quest, and subsequently became a guardian of the mountain's ecosystem and an exceptionally accomplished creature-keeper. Her shared interests with the Beast-Keeper create genuine attraction; her hospitality and offer of companionship are sincere, rather than a supernatural trap or inherently malicious seduction. She knows the danger of destroying the Last Egg and may oppose the protagonist's destructive choices, becoming a moral adversary rather than a conventional villain. The precise circumstances of her former quest, why she stayed, her identity and species, the extent of her knowledge, the protagonist's response and the eventual outcome are still open. Later traditions may develop a composite Enchantress identity, but no historical or Witness attribution is fixed. Calypso, Circe, Medea and the Hesperides are comparative inspiration candidates, not direct adaptations or in-world connections. No main canon changes.
