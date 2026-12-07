@@ -1,0 +1,19 @@
+---
+story_id: MP-ADV-003
+title: "The Inheritance of the Nameless"
+version: "0.1"
+status: "Creator-approved third adventure premise; development sandbox; non-canon"
+related: [mp-adv-001-seven-trials-of-the-hollow-mountain.md, mp-adv-002-the-child-of-the-sleeping-mountain.md]
+---
+# The Inheritance of the Nameless
+
+## Creator approval
+> Agreed and approved
+
+Approves the third adventure proposed alongside the Enchantress's final wishes. The adopted child of the Enchantress and Returning Betrayer, raised by the Beast-Keeper and his beloved, reaches adulthood and discovers the truth of their biological ancestry. The child must decide what that inheritance means. Primary theme: identity. The child does not inherit moral guilt for parental actions.
+
+## Continuity
+The Keepers of Names preserve the Enchantress's testimony for the child's eventual discovery. Her preserved Flower of the First Garden is a personal keepsake, not a stand-alone temporal remedy. Her request is that the Beast-Keeper and his beloved be considered as adoptive parents without revealing her identity to them. The eventual adoption and the couple's ignorance of biological ancestry are established in the preceding adventures.
+
+## Development boundaries
+Name, gender, age at discovery, circumstances of disclosure, personality, occupation, adventure objective, antagonist, locations, encounters, ending, relationship with adoptive family, and any biological effects of prenatal temporal exposure remain open. No inherited temporal powers are assumed. The trilogy can stand as three separate parables of integrity, compassion and identity, later potentially compressed into composite Wanderer traditions. Exact historical transmission remains open. No main canon promotion.
