@@ -1,7 +1,7 @@
 ---
 review_id: MP-EPIC-II-AGE-VII-001
 title: "Age VII: Reawakening"
-version: "0.3"
+version: "0.4"
 date: 2026-12-06
 status: "Creator-approved broad age and expedition motivation; precise breach, cast and events under review; non-canon"
 related: [seven-ages-breach-horizons.md, age-06-the-time-wars.md, genesis-core-biography.md, tyrm-temporal-ecology-concept-review.md]
@@ -37,7 +37,17 @@ The missing man's romantic partner and former expedition companions have persona
 > C
 > Antisapien
 
-The missing man who becomes the Mad Cartographer is an Antisapien: a matter-compatible, organic blue-skinned individual of the Meridian Prime phenotype, not a true Àæonos-origin Absconditian. His personal expertise in memory, signal resonance and navigation is a promising character direction, not an automatic species-wide capability or a confirmed profession. His particular ancestry, name, romantic partner, prior expedition role, transformation mechanism, and eventual fate remain open. His antagonist arc arises from his experiences and choices, not an inherent species trait. The proposed lost lifetime, false homecomings, recovered accelerationist research and perfect-history temptation remain unapproved options.
+The missing man who becomes the Mad Cartographer is an Antisapien: a matter-compatible, organic blue-skinned individual of the Meridian Prime phenotype, not a true Àæonos-origin Absconditian. His personal expertise in memory, signal resonance and navigation is not an automatic species-wide capability; the subsequent approval of the temporal cartographer/resonance specialist direction is recorded below. His particular ancestry, name, romantic partner, prior expedition role, transformation mechanism, and eventual fate remain open. His antagonist arc arises from his experiences and choices, not an inherent species trait. The proposed lost lifetime, false homecomings, recovered accelerationist research and perfect-history temptation remain unapproved options.
+
+## Creator agreement and romantic-partner development
+
+> I agree with your suggestions
+>
+> Consider ancient Greek romance tragedies and suggest the romantic partner
+
+Interpreted as approval of the preceding Cartographer character direction: a temporal cartographer and resonance specialist who initially seeks reunion with his romantic partner, develops dependence on Quantum Memory Vault reconstructions of their shared memories and unrealized futures, and ultimately seeks Genesis believing its connectivity can permanently establish his preferred history. Vault reconstructions remain simulations, not physical reunions; the claimed Genesis capability is his belief, not established physics. Exact transformation events, ethical choices, and final fate remain open.
+
+The preceding recommendation of Solivaran as his Antisapien romantic partner is retained as favored, not final, because the creator asks for a myth-informed partner recommendation. Proposed literary inspirations: Hero and Leander (the guiding beacon, Greek myth preserved in Musaeus' late antique Greek poem); Orpheus and Eurydice (the inability to accept uncertainty in the familiar Virgil/Ovid tragic version of the Greek myth); Euripides' Alcestis (love, sacrifice and recovery). Borrow narrative functions rather than transplanting characters or their deaths. Proposed Solivaran as female Antisapien signal specialist, with an independent scientific and ethical arc and a recurring resonance signal to guide the missing man. Gender, name/title, precise signal mechanism, relationship history, and reunion outcome remain under review. The creator has not approved a specific myth-derived plot beat or sacrifice.
 
 ## Setting and defining horizon
 
