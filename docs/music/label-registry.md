@@ -71,7 +71,7 @@ Signed roster:
 
 ## Night Bloom Records Summary
 
-Sable Sail's record label, associated with the founding of The Cereus on the Lodestar. Sable Sail is a former performer and DJ and continuing founding member; her recordings remain popular in the scene. Label ownership, founder identities and other roster members are open. See [Night Bloom Records](labels/night-bloom-records.md).
+Sable Sail's record label, associated with the founding of The Cereus on the Lodestar. Sable Sail is a former performer and DJ and continuing founding member; her recordings remain popular in the scene. She continues recording privately and releasing darker intimate records alongside disco-darkwave singles through Night Bloom Records. Label ownership, founder identities and other roster members are open. See [Night Bloom Records](labels/night-bloom-records.md).
 
 ---
 
