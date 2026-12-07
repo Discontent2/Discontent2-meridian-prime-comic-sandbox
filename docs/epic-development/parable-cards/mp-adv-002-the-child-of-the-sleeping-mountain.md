@@ -1,7 +1,7 @@
 ---
 story_id: MP-ADV-002
 title: "The Child of the Sleeping Mountain"
-version: "0.4"
+version: "0.5"
 status: "Creator-approved sequel premise; development sandbox; non-canon"
 related: [mp-adv-001-seven-trials-of-the-hollow-mountain.md]
 ---
@@ -32,3 +32,8 @@ Approves The Fractured Moment (increasing periods of temporal disorientation, im
 > A + B
 
 Approves the Silent Pilgrim (a solitary traveler who recognizes the Enchantress's suffering and accompanies her) and the Wandering Physician (an early investigator of temporal phenomena who attempts to understand her condition). Whether these are one individual or two distinct companions is not yet decided. Neither is established as her former lover, and option C was not selected. Their species, identities, motives, prior experiences, methods of assistance, relationship to the child, and involvement in the eventual adoption remain open. No successful cure is established; the approved fatal pathology and the child's eventual adoption by the Beast-Keeper and his beloved remain in force. The proposed pathology name Borrowed Years and four-stage symptom progression have not been separately approved. No main canon changes.
+
+## Creator decision: separate companions and the Silent Pilgrim's history (v0.5)
+> Agreed
+
+Approves preceding recommendation to keep the Silent Pilgrim and Wandering Physician as separate individuals, and D+E for the Pilgrim: a former physician who embraced an ancient philosophical tradition of silence and contemplation after a devastating failure to save someone important. The Pilgrim communicates primarily through gestures and actions, representing compassion and acceptance of mortality; the Physician is an early Age III investigator of temporal phenomena, representing inquiry and preservation of life. Their approaches can complement one another without caricaturing either. The Pilgrim sees a reflection of their former self in the Physician. The exact tragedy, identity of the lost person, their tradition and whether the Pilgrim breaks silence remain undecided. Potential later composite Witness associations (Umbrielor and Chronal respectively) are proposals only, not literal or fixed historical identifications. The Enchantress's death and the child's eventual adoption remain established outcomes; exact circumstances not yet determined. No main canon changes.
