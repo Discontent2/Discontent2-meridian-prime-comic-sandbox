@@ -1,18 +1,18 @@
 ---
-title: "Sable Venn | Tenet's Mother"
+title: "Sable Sail | Tenet's Mother"
 status: "Sandbox development / non-canon until promoted"
-artist_name: "Sable Venn"
-artist_name_status: "Provisional recommendation, pending creator approval"
+artist_name: "Sable Sail"
+artist_name_status: "Creator-proposed current working name; sandbox only"
 artist_type: "Solo underground electronic recording artist"
 source_continuity: "The Book of Tenet / original Meridian Prime manuscript"
 location_candidate: "The Lodestar"
-venue_candidate: "The Afterimage"
+venue_candidate: "The Cereus"
 genre: [hypnagogic pop, psychedelic disco, underground darkwave, ethereal gothic electronica, dub-infused minimal house]
-tags: [tenet, tenets-mother, tenet-noctsid, sable-venn, mother-song, song-before-the-singer, lodestar, underground-discotheque, the-afterimage, residual-pop, private-transmission, false-intimacy, suno, maria-minerva, la-vampires, spire-tapes]
+tags: [tenet, tenets-mother, tenet-noctsid, sable-sail, sable-venn, mother-song, song-before-the-singer, lodestar, underground-discotheque, the-cereus, residual-pop, private-transmission, false-intimacy, suno, maria-minerva, la-vampires, spire-tapes]
 created: 2026-12-07
 ---
 
-# Sable Venn — artist master and song archive
+# Sable Sail — artist master and song archive
 
 ## Source, status and boundaries
 
@@ -24,7 +24,7 @@ Creator selected underground darkwave + ethereal gothic electronica and requeste
 
 ## Artist identity
 
-Proposed stage name: **Sable Venn**. Sable suggests nocturnal elegance; Venn suggests overlapping identities. Civil name, species/appearance, dates, label, family history and album assignment remain open. Alternatives: Vesper Lux, Vera Static, Luma Veil. Stage name is provisional.
+Current working stage name: **Sable Sail**, proposed by the creator on 2026-12-07, replacing the earlier provisional Sable Venn. Sable suggests nocturnal elegance; Sail evokes the orbital generation ship, passage, and distance without making the stage name overtly technological. Civil name, species/appearance, dates, label, family history and album assignment remain open. This is a sandbox identity, not a canon promotion.
 
 Artist should have an independent emotional and artistic life, not be defined solely as Tenet's mother. Intimate female alto, breathy detached melodic singing, occasional spoken lines, ghosted doubles. Warm repetitive bass, muffled vintage drum machines, cheap synthetic brass, electric piano, pitch drift, dub feedback, tape degradation, gradually layering arrangements. Understated hooks, not soaring theatrical vocals or glossy EDM. Proposed in-world microgenre: Residual Pop (not confirmed). Use Private Transmission as a reference/persona if available.
 
@@ -32,7 +32,18 @@ Artist should have an independent emotional and artistic life, not be defined so
 
 Creator proposed that these songs would be played in an underground discothèque on the Lodestar. Canon reference: [Lodestar in locations atlas](https://github.com/Discontent2/meridian-prime/blob/main/docs/locations.md) establishes the generation ship/orbital city, corporate headquarters, polished solarpunk public spaces and concealed older mission infrastructure.
 
-New sandbox venue candidate: **THE AFTERIMAGE**, a small discothèque in a repurposed service compartment on the older decks. Black bulkheads, obsolete analog sound equipment, smoked mirrors, ultraviolet and magenta lighting, condensation on pipes. Off-duty technicians and independent artists gather there. Her records circulate via privately duplicated tapes, late-night DJ sets and possible pirate transmissions. No venue name, deck number, legality, opening date, performance residency or affiliation is canonized. Whether she lived or performed aboard the Lodestar, or only her music circulated there, remains open. Do not assume political resistance or censorship.
+Current working venue name: **THE CEREUS**, creator-proposed on 2026-12-07, replacing the former provisional name The Afterimage. An invitation-only underground discothèque aboard the Lodestar. The creator specified a hidden entrance, secret password, timed entry and word-of-mouth arrangements coordinated via private text or email.
+
+### Entry culture (creator-proposed sandbox details)
+
+- Knowledge of the venue circulates by word of mouth through the underground music community.
+- Entry is arranged privately through text or email, with an assigned arrival time/window.
+- A concealed entrance and secret password are required.
+- Timed entry is part of the venue's identity; no public queue or public advertising is proposed.
+
+### Additional atmospheric proposals (not creator-confirmed)
+
+The name evokes the night-blooming cereus, a flower that opens in darkness. Regulars might call receiving an invitation "being invited to bloom." A repurposed service compartment in older ship infrastructure, with black bulkheads, obsolete analog sound equipment, smoked mirrors, ultraviolet and magenta lighting, and condensation on pipes remains a possible design. Off-duty technicians and independent artists gather there. A hidden doorway indistinguishable from ordinary ship infrastructure is a visual proposal. Exact password, whether it changes nightly, entrance position, deck number, invitation wording, legality, dates, ownership, admission policy beyond the creator's requirements and venue capacity remain open. Her records may circulate through privately duplicated tapes and DJ sets. Whether Sable Sail lives or performs aboard the Lodestar, holds a residency, or only has her music played at The Cereus is unresolved. Do not assume political resistance or censorship. All of these additions are sandbox-only.
 
 ## Discography
 
@@ -221,4 +232,4 @@ Both songs are ordinary underground recordings in the proposed artist continuity
 
 ## Search aliases
 
-Tenet's mother, Tenets mom, Tenet Noctsid mother, Sable Venn, Private Transmission, False Intimacy, Lodestar underground music, Lodestar discotheque, The Afterimage, Residual Pop, Spire Tapes, Mother Song, Song Before the Singer.
+Tenet's mother, Tenets mom, Tenet Noctsid mother, Sable Sail, Sable Venn (superseded provisional name), Private Transmission, False Intimacy, Lodestar underground music, Lodestar discotheque, The Cereus, The Afterimage (superseded provisional venue), Residual Pop, Spire Tapes, Mother Song, Song Before the Singer.
