@@ -1,7 +1,7 @@
 ---
 story_id: MP-ADV-001
 title: "The Seven Trials of the Hollow Mountain"
-version: "0.15"
+version: "0.16"
 date: 2026-12-06
 status: "Creator-approved quest, protagonist, dual temptation, Enchantress, guardian creature and fertility/life-cycle crisis directions; details under development; sandbox only; non-canon"
 related: [../epic-architecture/mythic-adventure-cycle.md, ../README.md]
@@ -99,3 +99,8 @@ Creator-originated ending direction supersedes the assistant's previous recommen
 > Agreed
 
 In response to the preceding recommendation A+B+D, approves maternal desperation (a genuine desire for offspring), calculated vengeance toward the Returning Betrayer, and the desire for the Beast-Keeper to remain as her companion and help raise offspring. Her attraction is sincere; she respects his refusal and lets him depart alive. Her later invitation to the Betrayer and permission to remove the egg are informed by her knowledge that the Chronovore will defend its offspring lethally. The two encounters contrast fidelity with betrayal and do not require supernatural compulsion. Option C, altered maternal instincts through temporal exposure, remains a possibility only, not an excuse or removal of agency. The working three-part climax is temptation/refusal, the Betrayer's acceptance and removal of the egg, then lethal maternal defense. Recovery of the egg was recommended, not explicitly decided by the motivation selection; whether the Enchantress conceives, the fate of her former lover, the Beast-Keeper's homecoming, and exact events of the seven trials remain open. No main canon changes.
+
+## Creator decision: seven-trial structure and contrasting journeys (v0.16)
+> Agreed
+
+Approves the preceding seven-trial sequence: (I) Gate of Breath, violent pressure fluctuations and geothermal eruptions, patience versus recklessness; (II) Crystal Mire, submerged predator and unstable mineral swamp, observation versus aggression; (III) Blind Colony, vibration-sensitive territorial creatures, restraint versus violence; (IV) Hall of the Fallen Tyrm, ancient remains supporting a subterranean ecosystem, curiosity versus exploitation; (V) Regent Beneath Stone, Chronovore encounter, understanding/compassion versus fear; (VI) Garden of Desire, Enchantress's invitation, fidelity versus infidelity; (VII) Last Nest, renunciation/integrity versus possession. The Beast-Keeper and Returning Betrayer face corresponding trials with contrasting responses. First five emphasize physical adventure and final two psychological/moral choices. Their exact route, encounter choreography, temporal spacing, other creature identities and consequences remain under development. The mountain reveals character rather than literally judging it. Individual trials may become independent fables in later transmission and the whole adventure may form part of the composite Wanderer cycle; exact transmission history remains open. The Enchantress's conception, egg recovery and Beast-Keeper's homecoming remain undecided; no main canon changes.
