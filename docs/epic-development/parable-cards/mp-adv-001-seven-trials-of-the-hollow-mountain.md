@@ -1,7 +1,7 @@
 ---
 story_id: MP-ADV-001
 title: "The Seven Trials of the Hollow Mountain"
-version: "0.10"
+version: "0.11"
 date: 2026-12-06
 status: "Creator-approved quest, protagonist, dual temptation, Enchantress, guardian creature and fertility/life-cycle crisis directions; details under development; sandbox only; non-canon"
 related: [../epic-architecture/mythic-adventure-cycle.md, ../README.md]
@@ -74,3 +74,8 @@ D selects the False Remedy, rejecting the proposed intrinsic restorative tempora
 > Agreed this is only for desperate couples though the egg and flower are not required for healthy romantic couples
 
 Approves B+C+D for the Flower of the First Garden: biological buffer against uncontrolled acceleration, assimilation agent for egg-derived crystal-associated properties, and reproductive signal directing the effect toward the fertilized ovum. The flower has no independent restorative temporal power. Combined ingestion before deposition is an exceptional intervention for desperate Saurasapien couples facing impaired reproductive development, not a normal reproductive prerequisite, routine fertility ritual, or requirement for healthy romantic couples. Healthy Saurasapiens can reproduce without either ingredient. Do not imply that romantic relationships require reproduction, or that the intervention guarantees viable offspring or cures the underlying disturbance. Specific biochemical mechanism, timing, risks, dose, scope of affected population and ethical outcome remain open. The proposed cultural forgetting of the egg ingredient and symbolism of the flower remain working ideas, not separately approved historical facts. The exact reason this particular couple is desperate, the time pressure and outcome are unresolved. No main canon changes.
+
+## Creator decision: personal and communal stakes, biological deadline, rival seekers (v0.11)
+> C+D+E also there could be competition for the only known egg in the area
+
+Approves C (The Unfinished Generation: a localized temporal disturbance affects numerous inhabitants of the settlement including the Beast-Keeper's lover, despite previously healthy partners), D (The Approaching Deposition: the lover has a fertilized ovum failing to develop normally; the Beast-Keeper must obtain both ingredients and return before deposition), and E (The Broken Promise: prior offspring loss and shared grief have brought the couple close to abandoning their hope of raising a family). The creator additionally introduces possible competition among seekers for the only known Chronovore egg in the area. This is a regional knowledge limit, not evidence of global extinction or that no other eggs exist. Competition may intensify the deadline and ethical dilemma. Rival identities, motives, numbers, route, timing, methods, degree of conflict and outcome are undecided; potential rivals may be equally desperate affected couples rather than villains. The intervention remains exceptional, does not guarantee a healthy outcome or resolve the underlying disturbance, and is not required for ordinary reproduction. No precise deadline length or viable division of the egg is established. No main canon changes.
