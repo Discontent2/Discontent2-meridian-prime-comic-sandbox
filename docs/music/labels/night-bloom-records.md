@@ -1,0 +1,34 @@
+---
+title: "Night Bloom Records"
+status: "Sandbox development / non-canon until promoted"
+type: "Underground record label"
+location: "The Lodestar"
+associated_artist: "Sable Sail"
+associated_venue: "The Cereus"
+tags: [night-bloom-records, sable-sail, tenets-mother, the-cereus, lodestar, underground-discotheque, residual-pop, psychedelic-disco, darkwave, hypnagogic-pop]
+created: 2026-12-07
+---
+
+# Night Bloom Records
+
+## Creator-established sandbox facts
+
+Night Bloom Records is Sable Sail's record label. Sable Sail was a performer, DJ and founding member of The Cereus, an invitation-only underground discotheque aboard the Lodestar. She no longer performs or DJs, but her music remains popular in the scene and she remains a founding member alongside Night Bloom Records, which is part of the venue's founding history. Her retirement is from performance and DJing, not necessarily from recording or participation in the scene.
+
+The label's exact ownership, founders, legal structure, dates, relationship to venue management and wider roster are not established. Do not infer Sable is sole owner or founder of the label merely from "her record label." Do not assign a corporate affiliation or political motive.
+
+## Associated artist and tracks
+
+- [Sable Sail artist master](../collectives/tenets-mother-sable-venn.md)
+- Private Transmission (106 BPM target)
+- False Intimacy (114 BPM target)
+
+The two tracks are archived as creator-requested song concepts and Suno prompts in the artist master; specific release formats, catalogue numbers and audio masters have not been established.
+
+## Proposed creative direction (not yet approved)
+
+Boutique underground label associated with The Cereus; hypnagogic pop, lo-fi psychedelic disco, underground darkwave, ethereal gothic electronica, dub-infused minimal house, possible in-world microgenre Residual Pop. Artistic independence and atmosphere over commercial reach. Limited-run physical releases, obscure singles, DJ mixes and collaborations could be developed later. Proposed motto: "Some things only grow in darkness."
+
+## Search aliases
+
+Night Bloom Records, Sable Sail, Tenet's mother, The Cereus, Lodestar music, underground label, Private Transmission, False Intimacy, Residual Pop.
