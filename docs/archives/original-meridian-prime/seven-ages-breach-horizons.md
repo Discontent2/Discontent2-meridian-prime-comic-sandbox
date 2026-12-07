@@ -1,7 +1,7 @@
 ---
 review_id: MP-EPIC-II-AGES-001
 title: "The Seven Ages: Breach Horizons"
-version: "0.16"
+version: "0.17"
 status: "Provisional Proposal II historical framework / creator review required / non-canon"
 development_track: "Epic Development Proposal II"
 related: [tyrm-temporal-ecology-concept-review.md, genesis-core-biography.md]
@@ -10,7 +10,7 @@ tags: [unremembered-world, seven-ages, buried-ages, breach-horizons, core-discov
 
 # The Seven Ages: Breach Horizons
 
-**Status:** Development proposal, not an approved chronology. Companion to MP-TYRM-001 v2.2 and MP-GENESIS-001 v1.8. Age I and the broad Age II direction are creator-approved for Proposal II; Ages III–VII remain provisional.
+**Status:** Development proposal, not an approved chronology. Companion to MP-TYRM-001 v2.2 and MP-GENESIS-001 v1.8. Age I and the broad Age II and III directions are creator-approved for Proposal II; Ages IV–VII remain provisional.
 
 ## Creator direction
 
@@ -87,7 +87,7 @@ The names below reuse the previously discussed Buried Ages in forward local hist
 |---|---|---|
 | I. Unremembered (working name) | **Approved setting:** prehistory on **The Unremembered World**, Genesis’s original host planet, preceding arrival on Meridian Prime. **Approved:** Great Convergence of Tyrm breaches produces planetary instability that eventually coincides with an astronomical catastrophe; exact celestial event deliberately obscured (tidal and/or stellar dream accounts); opening/closing horizon unresolved. | Natural Tyrm evolution and ancestral Core formation. The First Age is encountered through a Composite Dream assembled from transgenerational epigenetic inheritance. Physical arrival and a space-capable TBM are not required. Particular memories' fidelity and the detailed access mechanism remain open. |
 | II. Great Proliferation / Giants | **Approved direction:** a Meridian-born Tyrm migrates from the Genesis ecosystem, breaches into a resource-poor region/history, disperses its Living Ark and eventually dies, enabling a new Core. | Genesis arrives before intelligent life develops; subsequent Tyrm abundance and diversification, followed by early saurian emergence during the transition to Tyrm rarity, distinguish Age II. Exact evolutionary relationships, Core fertility and chronology remain open. |
-| III. Iron | Excavators discover a Core-associated passage previously produced by natural activity. Mechanical intervention opens or exposes a major crossing. | Civilizations develop organized traversal, route engineering and trade. Exact builders and historical technology lineage remain unassigned. |
+| III. Revelation / Iron | **Approved direction:** a shallow-Core excavation intersects a natural Tyrm hunt and breach following pressure, heat and rhythm anomalies; an early expedition returns with extraordinary evidence. | Uneven early industrial saurian cultures develop Age-Signs, the pressure/heat/rhythm principle and early temporal science. Mature traversal technology, detailed event and factions remain under review. |
 | IV. Glass | Another Tyrm-driven shallow-Core breach reveals a crystal-rich historical region. | Prosperity and experimentation with permanent stabilization; the risk of Causal Saturation becomes apparent. The apparent perfect civilization is a proposed encounter, not a dated fact. |
 | V. Ash | A Tyrm breach is directly associated with a mechanically exploited route and major connection crisis. | Rival access claims, Time Wars, and catastrophic Severance. The war's exact origin and date remain open. |
 | VI. Drowned | A coastal or submerged shallow Core is revealed through a Tyrm hunt. | Flood or loss of access becomes associated with a version of Aquapolis; possible rescue, exchange, or isolation stories. Do not identify this with the established A-30 catastrophe. |
@@ -143,13 +143,15 @@ The exact astronomical catastrophe is deliberately obscured, not a question requ
 
 The Genesis Tyrm was already dead before the Unmaking. Inherited catastrophe memories associated with Genesis need not be firsthand memories of that animal: their exact provenance in the Core's associated biological inheritance remains unresolved. The dream can contain authentic fragments, distortions and hallucinations. No new physical route, memory transmission mechanism, confirmed civilization or guaranteed access to a dream is implied. The differing accounts are not separate physical universes. The Seven Witnesses may compare them, but the Vault cannot automatically settle their historical truth.
 
-**Age II direction:** Creator agreed to the recommended combination of First Migration and Great Tyrmfall, Genesis arriving before intelligent life develops, and a later early-saurian population with possible Aeonolacertian ancestral relationships subject to canon review. See [Age II: The Great Proliferation](age-02-the-great-proliferation.md) (MP-EPIC-II-AGE-II-001 v0.3). The impact alone is not the defining Tyrm breach. Later Return to Genesis remains possible, not fixed. Ages III–VII remain provisional.
+**Age II direction:** Creator agreed to the recommended combination of First Migration and Great Tyrmfall, Genesis arriving before intelligent life develops, and a later early-saurian population with possible Aeonolacertian ancestral relationships subject to canon review. See [Age II: The Great Proliferation](age-02-the-great-proliferation.md) (MP-EPIC-II-AGE-II-001 v0.3). The impact alone is not the defining Tyrm breach. Later Return to Genesis remains possible, not fixed. Ages IV–VII remain provisional.
 
 **Creator clarification (verbatim):**
 
 > Early saurian populations emerged in-between proliferation and rarity.
 
 Early saurian populations emerged during the transition between widespread Tyrm proliferation and increasing rarity. Their emergence is neither fixed at the peak of Tyrm abundance nor placed after Tyrms became entirely absent. This qualifies the previous broad statement that intelligence developed after the Great Proliferation: the preferred setting is its declining phase, when direct encounters may still occur. The pace, geographical distribution, specific ecological drivers of the migration, degree of early saurian intelligence, and whether rare Tyrms coexist with later civilizations remain open. Local rarity does not imply true lineage extinction. The relationship of these populations to modern Aeonolacertians remains subject to canon review.
+
+**Age III direction:** See [Age III: Revelation](age-03-revelation.md) (MP-EPIC-II-AGE-III-001 v0.1). Creator approved B+D (early industrial and uneven development), the Tyrm-derived origin of the pressure/heat/rhythm triad and combined Interrupted Hunt/Returning Expedition direction; hybrid pressure-caste and Age-Signs are working concepts. The four explicitly deferred tasks are central civilization, defining breach detail, triad philosophy/science, and faction names.
 
 ## Open review
 
