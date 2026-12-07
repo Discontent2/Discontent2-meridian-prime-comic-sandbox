@@ -1,7 +1,7 @@
 ---
 review_id: MP-EPIC-II-AGES-001
 title: "The Seven Ages: Breach Horizons"
-version: "0.13"
+version: "0.14"
 status: "Provisional Proposal II historical framework / creator review required / non-canon"
 development_track: "Epic Development Proposal II"
 related: [tyrm-temporal-ecology-concept-review.md, genesis-core-biography.md]
@@ -10,7 +10,7 @@ tags: [unremembered-world, seven-ages, buried-ages, breach-horizons, core-discov
 
 # The Seven Ages: Breach Horizons
 
-**Status:** Development proposal, not an approved chronology. Companion to MP-TYRM-001 v2.1 and MP-GENESIS-001 v1.6. The First Age is approved as pre-Meridian prehistory; the other six age assignments remain provisional.
+**Status:** Development proposal, not an approved chronology. Companion to MP-TYRM-001 v2.1 and MP-GENESIS-001 v1.8. Age I and the broad Age II direction are creator-approved for Proposal II; Ages III–VII remain provisional.
 
 ## Creator direction
 
@@ -86,7 +86,7 @@ The names below reuse the previously discussed Buried Ages in forward local hist
 | Age opened | Proposed landmark discovery / breach | Proposed aftermath and story opportunity |
 |---|---|---|
 | I. Unremembered (working name) | **Approved setting:** prehistory on **The Unremembered World**, Genesis’s original host planet, preceding arrival on Meridian Prime. **Approved:** Great Convergence of Tyrm breaches produces planetary instability that eventually coincides with an astronomical catastrophe; exact celestial event deliberately obscured (tidal and/or stellar dream accounts); opening/closing horizon unresolved. | Natural Tyrm evolution and ancestral Core formation. The First Age is encountered through a Composite Dream assembled from transgenerational epigenetic inheritance. Physical arrival and a space-capable TBM are not required. Particular memories' fidelity and the detailed access mechanism remain open. |
-| II. Giants | A Tyrm hunts a shallow Core amid immense primordial ecosystems. | Natural migrations become visible in the landscape; early peoples may later mythologize giant creatures and sacred remains. |
+| II. Great Proliferation / Giants | **Approved direction:** a Meridian-born Tyrm migrates from the Genesis ecosystem, breaches into a resource-poor region/history, disperses its Living Ark and eventually dies, enabling a new Core. | Genesis arrives before intelligent life develops; subsequent Tyrm abundance, diversification and early saurian populations distinguish Age II. Exact evolutionary relationships, Core fertility and chronology remain open. |
 | III. Iron | Excavators discover a Core-associated passage previously produced by natural activity. Mechanical intervention opens or exposes a major crossing. | Civilizations develop organized traversal, route engineering and trade. Exact builders and historical technology lineage remain unassigned. |
 | IV. Glass | Another Tyrm-driven shallow-Core breach reveals a crystal-rich historical region. | Prosperity and experimentation with permanent stabilization; the risk of Causal Saturation becomes apparent. The apparent perfect civilization is a proposed encounter, not a dated fact. |
 | V. Ash | A Tyrm breach is directly associated with a mechanically exploited route and major connection crisis. | Rival access claims, Time Wars, and catastrophic Severance. The war's exact origin and date remain open. |
@@ -136,6 +136,8 @@ The Great Convergence is the defining Tyrm-breach event of Age I: multiple Tyrms
 The exact astronomical catastrophe is deliberately obscured, not a question requiring definitive resolution during development. The Great Convergence and planetary instability, coincident astronomical catastrophe, planetary destruction and Genesis's survival remain established. The Composite Dream of these events differs according to the Tyrm that excavated the currently inhabited tunnel and the specific transgenerational epigenetic memories it inherited from the Genesis Core lineage. The dream may depict tidal disruption (option B), stellar catastrophe (option C), or both. Neither account is confirmed as objective history, nor is their combination proof both events occurred. Working descriptive names proposed by the assistant: The Sundering (tidal imagery) and The Burning (stellar imagery); names not separately approved.
 
 The Genesis Tyrm was already dead before the Unmaking. Inherited catastrophe memories associated with Genesis need not be firsthand memories of that animal: their exact provenance in the Core's associated biological inheritance remains unresolved. The dream can contain authentic fragments, distortions and hallucinations. No new physical route, memory transmission mechanism, confirmed civilization or guaranteed access to a dream is implied. The differing accounts are not separate physical universes. The Seven Witnesses may compare them, but the Vault cannot automatically settle their historical truth.
+
+**Age II direction:** Creator agreed to the recommended combination of First Migration and Great Tyrmfall, Genesis arriving before intelligent life develops, and a later early-saurian population with possible Aeonolacertian ancestral relationships subject to canon review. See [Age II: The Great Proliferation](age-02-the-great-proliferation.md) (MP-EPIC-II-AGE-II-001 v0.1). The impact alone is not the defining Tyrm breach. Later Return to Genesis remains possible, not fixed. Ages III–VII remain provisional.
 
 ## Open review
 
