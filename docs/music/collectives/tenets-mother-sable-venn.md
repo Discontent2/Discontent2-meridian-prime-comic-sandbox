@@ -3,12 +3,14 @@ title: "Sable Sail | Tenet's Mother"
 status: "Sandbox development / non-canon until promoted"
 artist_name: "Sable Sail"
 artist_name_status: "Creator-proposed current working name; sandbox only"
-artist_type: "Solo underground electronic recording artist"
+artist_type: "Solo underground electronic recording artist; former live performer and DJ; continuing founding member of The Cereus"
+record_label: "Night Bloom Records"
+performance_status: "No longer performs live or DJs"
 source_continuity: "The Book of Tenet / original Meridian Prime manuscript"
 location_candidate: "The Lodestar"
 venue_candidate: "The Cereus"
 genre: [hypnagogic pop, psychedelic disco, underground darkwave, ethereal gothic electronica, dub-infused minimal house]
-tags: [tenet, tenets-mother, tenet-noctsid, sable-sail, sable-venn, mother-song, song-before-the-singer, lodestar, underground-discotheque, the-cereus, residual-pop, private-transmission, false-intimacy, suno, maria-minerva, la-vampires, spire-tapes]
+tags: [tenet, tenets-mother, tenet-noctsid, sable-sail, sable-venn, mother-song, song-before-the-singer, lodestar, underground-discotheque, the-cereus, night-bloom-records, residual-pop, private-transmission, false-intimacy, suno, maria-minerva, la-vampires, spire-tapes]
 created: 2026-12-07
 ---
 
@@ -24,9 +26,15 @@ Creator selected underground darkwave + ethereal gothic electronica and requeste
 
 ## Artist identity
 
-Current working stage name: **Sable Sail**, proposed by the creator on 2026-12-07, replacing the earlier provisional Sable Venn. Sable suggests nocturnal elegance; Sail evokes the orbital generation ship, passage, and distance without making the stage name overtly technological. Civil name, species/appearance, dates, label, family history and album assignment remain open. This is a sandbox identity, not a canon promotion.
+Current working stage name: **Sable Sail**, proposed by the creator on 2026-12-07, replacing the earlier provisional Sable Venn. Sable suggests nocturnal elegance; Sail evokes the orbital generation ship, passage, and distance without making the stage name overtly technological. Civil name, species/appearance, dates, family history and album assignment remain open. This is a sandbox identity, not a canon promotion.
 
 Artist should have an independent emotional and artistic life, not be defined solely as Tenet's mother. Intimate female alto, breathy detached melodic singing, occasional spoken lines, ghosted doubles. Warm repetitive bass, muffled vintage drum machines, cheap synthetic brass, electric piano, pitch drift, dub feedback, tape degradation, gradually layering arrangements. Understated hooks, not soaring theatrical vocals or glossy EDM. Proposed in-world microgenre: Residual Pop (not confirmed). Use Private Transmission as a reference/persona if available.
+
+## Career and founding history (creator-established sandbox facts)
+
+Sable Sail was a live performer, DJ and one of the founding members of The Cereus. She no longer performs or DJs, but her music remains popular in the underground scene and she continues as a founding member alongside her record label, **[Night Bloom Records](../labels/night-bloom-records.md)**, which shares in the venue's founding history. This is not a retirement from the community, and does not establish whether she still makes new recordings. Reasons for retirement, dates, exact current responsibilities, label ownership/founders and other venue founders remain open.
+
+Proposed, not established: younger DJs might play her records without recognizing her in the room. The label could support limited-run physical recordings, electronic singles, DJ mixes and collaborations. No commercial success, catalogue number or specific release history is assumed.
 
 ## Lodestar discothèque connection
 
@@ -43,7 +51,7 @@ Current working venue name: **THE CEREUS**, creator-proposed on 2026-12-07, repl
 
 ### Additional atmospheric proposals (not creator-confirmed)
 
-The name evokes the night-blooming cereus, a flower that opens in darkness. Regulars might call receiving an invitation "being invited to bloom." A repurposed service compartment in older ship infrastructure, with black bulkheads, obsolete analog sound equipment, smoked mirrors, ultraviolet and magenta lighting, and condensation on pipes remains a possible design. Off-duty technicians and independent artists gather there. A hidden doorway indistinguishable from ordinary ship infrastructure is a visual proposal. Exact password, whether it changes nightly, entrance position, deck number, invitation wording, legality, dates, ownership, admission policy beyond the creator's requirements and venue capacity remain open. Her records may circulate through privately duplicated tapes and DJ sets. Whether Sable Sail lives or performs aboard the Lodestar, holds a residency, or only has her music played at The Cereus is unresolved. Do not assume political resistance or censorship. All of these additions are sandbox-only.
+The name evokes the night-blooming cereus, a flower that opens in darkness. Regulars might call receiving an invitation "being invited to bloom." A repurposed service compartment in older ship infrastructure, with black bulkheads, obsolete analog sound equipment, smoked mirrors, ultraviolet and magenta lighting, and condensation on pipes remains a possible design. Off-duty technicians and independent artists gather there. A hidden doorway indistinguishable from ordinary ship infrastructure is a visual proposal. Exact password, whether it changes nightly, entrance position, deck number, invitation wording, legality, dates, ownership, admission policy beyond the creator's requirements and venue capacity remain open. Her records may circulate through privately duplicated tapes and DJ sets. Sable Sail's former performance and DJ roles and her continuing founding membership are established in sandbox development. Residence, past residency schedule and current management responsibilities remain unresolved. Do not assume political resistance or censorship. All of these additions are sandbox-only.
 
 ## Discography
 
@@ -232,4 +240,4 @@ Both songs are ordinary underground recordings in the proposed artist continuity
 
 ## Search aliases
 
-Tenet's mother, Tenets mom, Tenet Noctsid mother, Sable Sail, Sable Venn (superseded provisional name), Private Transmission, False Intimacy, Lodestar underground music, Lodestar discotheque, The Cereus, The Afterimage (superseded provisional venue), Residual Pop, Spire Tapes, Mother Song, Song Before the Singer.
+Tenet's mother, Tenets mom, Tenet Noctsid mother, Sable Sail, Sable Venn (superseded provisional name), Private Transmission, False Intimacy, Lodestar underground music, Lodestar discotheque, The Cereus, The Afterimage (superseded provisional venue), Night Bloom Records, Residual Pop, Spire Tapes, Mother Song, Song Before the Singer.
