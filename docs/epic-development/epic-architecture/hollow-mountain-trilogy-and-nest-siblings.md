@@ -1,7 +1,7 @@
 ---
 development_id: MP-MYTH-HM-001
 title: "Hollow Mountain Trilogy and Nest-Siblings Adventure Cycle"
-version: "0.2"
+version: "0.3"
 status: "Creator-approved development directions and indexed story records; sandbox only; non-canon"
 age: III
 tags: [wanderer-cycle, hollow-mountain, first-garden, chronovore, tyrm, chronolith, beast-keeper, enchantress, betrayer, burrow-queen, nest-siblings, chosen-kinship, lost-world, frontier-rescue, monster-route, sanctuary-of-the-last-breath, borrowed-years, mythopoeia, parable, stop-motion]
@@ -41,7 +41,7 @@ Ruin/relic quests are not the dominant selected direction. The partnership shoul
 Titles, sequence, ecology and outcomes are provisional; no new numbered approved story cards yet.
 
 ## Open continuity / next development
-Exact names, genders, ages and Chronovore lifespan ratio; why and when the mother and juvenile returned to Hollow Mountain following migration; collapse mechanism and rescue; shared communication; individual trial encounter choreography; Enchantress death and adoption logistics; precise temperature polarity, physiology and inherited effects; historical evidence and oral variants. No new Age-defining breach or definitive Witness identity. Preserve all deferred Age III tasks.
+Exact names, genders, ages and Chronovore lifespan ratio; why and when the mother and juvenile returned to Hollow Mountain following migration; collapse mechanism and rescue; shared communication; individual trial encounter choreography; Enchantress death and adoption logistics; precise temperature polarity, physiology and inherited effects; historical evidence and oral variants. No new Age-defining breach or definitive single-person Witness identity; the approved composite Pelagoust association is recorded below. Preserve all deferred Age III tasks.
 See [Tyrm temporal ecology](../../archives/original-meridian-prime/tyrm-temporal-ecology-concept-review.md), [Mythic Adventure Cycle](mythic-adventure-cycle.md) and [master index](../README.md). The Chronovore is not a Tyrm; living Chronolith is not a Core; dreams are not physical travel.
 
 ## Retrieval phrases
@@ -49,3 +49,6 @@ Hollow Mountain trilogy; the two children of the First Garden; nest-siblings; yo
 
 ## Expanded lineage: Children of the Enchantress
 Creator-approved A+B+C (see MP-ADV-003 v0.8): the Enchantress has multiple biological offspring from her prolonged garden residence. Some leave upon maturity, some are raised by outside communities, and differing temporal developmental rates may place maternal siblings generations apart in historical records. The focal protagonist may encounter these siblings during the Nest-Siblings adventure cycle; their independent lives may contribute to composite Wanderer traditions. Their count, parentage beyond the focal child, precise chronology, mechanisms and individual stories are open. The Chronovore companion remains chosen kin, not a biological sibling. Medusa-like interpretations of the Enchantress are mythic possibilities. Search aliases: Children of the Enchantress, dispersed children, hidden lineages, children of different times, maternal half-siblings, Medusa-like antagonist. No main canon changes.
+
+## Approved composite Witness association
+Creator approved B+C: the Enchantress contributes to the composite Pelagoust identity and remains a distinct Medusa-like antagonist in other traditions. See [MP-WIT-PEL-001](../witness-lineages/pelagoust-enchantress-lineage.md). Her death and all established trilogy events remain intact; neither direct identity with Age VII Pelagoust nor any specific descendant attribution is established. No main canon changes.
