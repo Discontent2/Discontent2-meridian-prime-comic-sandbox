@@ -1,7 +1,7 @@
 ---
 story_id: MP-ADV-002
 title: "The Child of the Sleeping Mountain"
-version: "0.6"
+version: "0.7"
 status: "Creator-approved sequel premise; development sandbox; non-canon"
 related: [mp-adv-001-seven-trials-of-the-hollow-mountain.md]
 ---
@@ -42,3 +42,8 @@ Approves preceding recommendation to keep the Silent Pilgrim and Wandering Physi
 > Agreed
 
 Approves A+D+E: the Valley of Fallen Giants (ancient Tyrmfall ecology among enormous mineralized remains), the Great Migration (renewed Tyrm activity prompts a spectacular movement of native species), and the Sanctuary of the Last Breath (isolated community sheltering travelers with incurable temporal afflictions). The journey begins amid the migration through the valley. The Chronovore mother and offspring eventually separate from the travelers to follow Tyrm activity. The Wandering Physician investigates the Enchantress's condition while the Silent Pilgrim guides the party to the sanctuary, a prospective setting for the Enchantress's final moments and transition to her child's independent story. Compassion is the primary thematic virtue, complementing integrity in MP-ADV-001. Exact route, migration species, location of sanctuary, settlement institutions, final death scene, guardianship transfer, the Pilgrim's original tragedy and possible Witness associations remain open. The Good Samaritan, mustard-seed parable, Aeneas, Moses and the Ship of Theseus remain comparative inspiration candidates; not direct adaptations or historical identifications. No main canon changes.
+
+## Creator decision: Sanctuary of the Last Breath institutions (v0.7)
+> Agreed
+
+Approves A+B+D+E: the Sanctuary comprises the Order of Silence (contemplation and compassionate service), the Physicians (including practitioners who recognized the limits of their knowledge; treatment, observation and care), the Keepers of Names (preserving personal histories and identities against temporal disorientation), and the Guardians of Tomorrow (caring for and placing orphaned children with families). Their functions complement each other; the Sanctuary is centered on care rather than extracting temporal resources or guaranteeing cures. The Sanctuary can provide the institutional bridge for the Enchantress's child to be adopted by the Beast-Keeper and his beloved without their knowing the child's biological ancestry. Exact placement circumstances, archive contents, privacy practices, record survival, and eventual archaeological discovery remain to be developed. Its potential recurring role within the Wanderer Cycle and later Witness associations do not establish a fixed historical identification. No main canon changes.
