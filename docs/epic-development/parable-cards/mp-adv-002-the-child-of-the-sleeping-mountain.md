@@ -1,7 +1,7 @@
 ---
 story_id: MP-ADV-002
 title: "The Child of the Sleeping Mountain"
-version: "0.3"
+version: "0.4"
 status: "Creator-approved sequel premise; development sandbox; non-canon"
 related: [mp-adv-001-seven-trials-of-the-hollow-mountain.md]
 ---
@@ -27,3 +27,8 @@ Approves A+B+D: renewed Tyrm activity triggers the Chronovore's ancient reproduc
 > B + D
 
 Approves The Fractured Moment (increasing periods of temporal disorientation, impaired awareness of elapsed time and difficulty distinguishing memories from present experience) and The Borrowed Years (physiological dependence on the temporal environment around the Chronovore nest; departure initiates irreversible deterioration). This is a fatal consequence of prolonged exposure and subsequent loss of the stabilizing nesting environment, not supernatural punishment. Options A, C and E (uneven tissue aging, crystalline deposits, localized tissue dormancy) and the proposed Crystal Sleep mechanism are not selected. Exact physiology, symptom progression, duration, cause of death, whether proximity to the migrating Chronovore temporarily stabilizes her, and the child's susceptibility remain open. Memories are not automatically physical time travel or reliable visions of the future. No main canon changes.
+
+## Creator decision: companions on the final journey (v0.4)
+> A + B
+
+Approves the Silent Pilgrim (a solitary traveler who recognizes the Enchantress's suffering and accompanies her) and the Wandering Physician (an early investigator of temporal phenomena who attempts to understand her condition). Whether these are one individual or two distinct companions is not yet decided. Neither is established as her former lover, and option C was not selected. Their species, identities, motives, prior experiences, methods of assistance, relationship to the child, and involvement in the eventual adoption remain open. No successful cure is established; the approved fatal pathology and the child's eventual adoption by the Beast-Keeper and his beloved remain in force. The proposed pathology name Borrowed Years and four-stage symptom progression have not been separately approved. No main canon changes.
