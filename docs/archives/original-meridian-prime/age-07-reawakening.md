@@ -1,7 +1,7 @@
 ---
 review_id: MP-EPIC-II-AGE-VII-001
 title: "Age VII: Reawakening"
-version: "0.4"
+version: "0.5"
 date: 2026-12-06
 status: "Creator-approved broad age and expedition motivation; precise breach, cast and events under review; non-canon"
 related: [seven-ages-breach-horizons.md, age-06-the-time-wars.md, genesis-core-biography.md, tyrm-temporal-ecology-concept-review.md]
@@ -47,7 +47,19 @@ The missing man who becomes the Mad Cartographer is an Antisapien: a matter-comp
 
 Interpreted as approval of the preceding Cartographer character direction: a temporal cartographer and resonance specialist who initially seeks reunion with his romantic partner, develops dependence on Quantum Memory Vault reconstructions of their shared memories and unrealized futures, and ultimately seeks Genesis believing its connectivity can permanently establish his preferred history. Vault reconstructions remain simulations, not physical reunions; the claimed Genesis capability is his belief, not established physics. Exact transformation events, ethical choices, and final fate remain open.
 
-The preceding recommendation of Solivaran as his Antisapien romantic partner is retained as favored, not final, because the creator asks for a myth-informed partner recommendation. Proposed literary inspirations: Hero and Leander (the guiding beacon, Greek myth preserved in Musaeus' late antique Greek poem); Orpheus and Eurydice (the inability to accept uncertainty in the familiar Virgil/Ovid tragic version of the Greek myth); Euripides' Alcestis (love, sacrifice and recovery). Borrow narrative functions rather than transplanting characters or their deaths. Proposed Solivaran as female Antisapien signal specialist, with an independent scientific and ethical arc and a recurring resonance signal to guide the missing man. Gender, name/title, precise signal mechanism, relationship history, and reunion outcome remain under review. The creator has not approved a specific myth-derived plot beat or sacrifice.
+The preceding recommendation of Solivaran as his Antisapien romantic partner was retained as favored during the myth-informed partner discussion; the subsequent creator approval below establishes the choice. Proposed literary inspirations: Hero and Leander (the guiding beacon, Greek myth preserved in Musaeus' late antique Greek poem); Orpheus and Eurydice (the inability to accept uncertainty in the familiar Virgil/Ovid tragic version of the Greek myth); Euripides' Alcestis (love, sacrifice and recovery). Borrow narrative functions rather than transplanting characters or their deaths. Proposed Solivaran as female Antisapien signal specialist, with an independent scientific and ethical arc and a recurring resonance signal to guide the missing man. See the subsequent creator approval for the selected gender and reunion direction; exact mechanisms and final fate remain open.
+
+## Creator approval: Solivaran and the Mad Cartographer
+
+> Agreed
+
+The creator accepts the immediately preceding recommendation: Solivaran is a female Antisapien signal engineer and resonance specialist, the romantic partner of the missing Antisapien who becomes the Mad Cartographer. They were professionally complementary before his disappearance: he investigated passage geometry and she investigated signal transmission. Their affection remains genuine even when they become philosophical adversaries. She has independent scientific expertise, personal judgment, and agency; she is not merely the object of his quest.
+
+The guiding-beacon motif from Hero and Leander, uncertain return from Orpheus and Eurydice, and the cost of preservation from Alcestis are literary influences, not literal retellings. The private recurring signal (working design: seven pulses followed by prolonged silence) becomes a beacon across the Ages. Solivaran receives intermittent, increasingly unfamiliar responses whose place in his subjective chronology is unclear. The signal eventually connects the missing man's identity to the Mad Cartographer. The responses do not constitute a confirmed physical reunion before the delayed reveal.
+
+At the tragic reunion, he seeks a permanent continuity in which separation is impossible; Solivaran refuses because of the cost to freedom, change and living existence. Their opposition does not mean their love has ended. Her ethical evolution is devotion without possession; his is the pursuit of certainty at the expense of life. The suggested exchange ("I have found a way for us never to lose one another again." / "Then you have forgotten what it means to find someone.") is draft dialogue, not fixed manuscript text. The exact waveform, physical transmission mechanism, order of encounters, outcome after her refusal, personal names/titles, and later legendary variants remain to be developed. No death, sacrifice, or reunion beyond that confrontation is mandated.
+
+The earlier candidate wording is superseded by this approval. Their prior expedition, initial separation, exact Age VII defining breach and Cartographer transformation experiences remain open.
 
 ## Setting and defining horizon
 
