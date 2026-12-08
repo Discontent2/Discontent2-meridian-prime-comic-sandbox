@@ -1,8 +1,8 @@
 ---
 story_id: MP-ADV-004
 title: "The One Swallowed by Time"
-version: "0.1"
-status: "Creator-approved Age III to Age II crossing; other story implementation and Witness encounters under development; sandbox only; non-canon"
+version: "0.2"
+status: "Creator-approved Age III to Age II crossing and obligation-avoidance hunt; other story implementation and Witness encounters under development; sandbox only; non-canon"
 tags: [first-time-traverser, first-traverser, jonah, whalefall, tyrm, meridiary, seven-witnesses, age-iii, age-ii, great-proliferation, revelation, living-ark]
 ---
 # The One Swallowed by Time
@@ -21,3 +21,10 @@ Existing rule: one cannot feasibly travel through a Tyrm; physical travel normal
 ## Prior proposals, not approved
 Protagonist options A reluctant messenger, B hunter, C naturalist, D fugitive, E excavator; recommended A+C+E. Survival ordeal: ingestion, digestive contractions, internal ecology, disorientation, expulsion; exact anatomy and duration open. Tyrm is wild and not evil. Proposed virtue responsibility and mortality. Potential Meridiary historical contributor, not established original Witness. Possible relationship to Age III Interrupted Hunt and Returning Expedition; preserve deferred defining breach and all four Age III tasks.
 The First Traverser's homeward odyssey could form a larger epic spine with six actual encounters across different historical periods, some in the same age, without requiring each age to contain one Witness. Existing composite Witness identities and reciprocal convergence remain intact. Meeting historical contributors does not establish original Aeonos identities or objective divinity. Exact six figures, whether companions or adversaries, routes, ending and relationship to later composite Wanderers remain open. No main canon promotion.
+
+
+## Creator decision: the hunt as an escape from responsibility (v0.2)
+
+> A+B
+
+In the subsequent inciting-incident table, A is fleeing an obligation and accidentally entering the Tyrm's feeding grounds; B is participation in a primitive Tyrm hunt. The creator approves their combination: the protagonist joins a dangerous Tyrm hunt to avoid a responsibility elsewhere, and is accidentally swallowed in the course of that encounter. The choice to flee establishes the Jonah-like moral conflict without making the Tyrm an agent of judgment. Exact responsibility, reason for avoidance, hunting objective, tools, companions, ingestion circumstances and eventual moral resolution remain open. The previously approved Age III to Age II destination and eventual encounter with six other Witnesses remain in force; the separate assistant suggestion of Age II to Age III was not selected by this A+B response. The protagonist is the first known/intended legendary time traverser; precise historical precedence remains open. Internal biological carriage is the requested story premise, but the narrow exception to established practical traversal constraints, breathable refuge and escape mechanism still require explicit design/approval. No main canon changes.
