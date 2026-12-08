@@ -1,7 +1,7 @@
 ---
 development_id: MP-COS-CONJ-001
 title: "Shepherds of Eternity — Conjugate Translocation and Temporal Husbandry"
-version: "0.1"
+version: "0.2"
 status: "Creator-approved sandbox development direction; physical details and cosmological dependency unresolved; non-canon"
 tags: [absconditian, àæonos, aeonos, genesis, tyrm, core, temporal-husbandry, conjugate-translocation, beacon, anchor, aioniary, hydropolis, dry-port]
 ---
@@ -27,3 +27,12 @@ Are the shepherds free-willed actors, and why does Àæonos need Aeonos? Disting
 
 ## Source boundaries
 [Genesis Core biography](../../archives/original-meridian-prime/genesis-core-biography.md); [Tyrm temporal ecology](../../archives/original-meridian-prime/tyrm-temporal-ecology-concept-review.md); [Age VI](../../archives/original-meridian-prime/age-06-the-time-wars.md); [First Traverser](../parable-cards/mp-adv-004-the-one-swallowed-by-time.md); main canon [Contact Frames](https://github.com/Discontent2/meridian-prime/blob/main/docs/cosmology/conjugate-contact-frames.md), [Hydropolis](https://github.com/Discontent2/meridian-prime/blob/main/docs/locations/hydropolis.md), [Dry Port](https://github.com/Discontent2/meridian-prime/blob/main/docs/locations/dry-port.md), [Bridge Script](https://github.com/Discontent2/meridian-prime/blob/main/docs/quantum-meridian-script.md), [Core Boundary Map](https://github.com/Discontent2/meridian-prime/blob/main/docs/cosmology/core-boundary-map.md). No main canon changes or automatic promotion.
+
+
+## Creator agreement: free-willed shepherds and complementary worlds (v0.2)
+
+> Agreed. Is quantum tunneling the same as entanglement? Can particles become entangled or are they created entangled? That will answer your question I think.
+
+Interpreted as approval of preceding recommendations: shepherding is a chosen practice by free-willed Absconditians, not a cosmic compulsion or uniform species-wide occupation. Favor dependencies A+C+D (transportation, knowledge, and health/stability of the shared temporal access system), with E (acquired civilization-level survival dependency) a possible later development, not established biological necessity. Favor B (complementary worlds with distinct histories and properties), retaining C (divided whole) as a philosophical/religious hypothesis. Aeonos supplies naturally functioning Tyrm ecology; Àæonos has developed specialized detection and navigation techniques. Dependence is not necessarily symmetrical, nor do the planets require one another merely to exist. Custodians, Cultivators and Harvesters are proposed philosophical archetypes, not fixed faction names; conservation, restoration, warnings and knowledge exchange are possible reciprocal benefits, not guaranteed or consensual by default. Aioniary's possible affiliation and former affiliation remain open.
+
+The creator's question explicitly raises whether the conjugate relationship can be acquired rather than primordial. Real entanglement can arise at creation, through interactions or via entanglement swapping; tunneling is transmission through a classically forbidden barrier, not entanglement. Neither establishes macroscopic interworld travel or planetary-scale quantum coupling. Preserve the approved intrinsic Genesis–Àæonos relationship and inherited capacity of Genesis-derived Tyrms and Cores, but do not fix whether Genesis transferred, extended or re-established a previous planetary relationship, or whether Aeonos was linked beforehand. The original host world's possible conjugate counterpart, prior pasture hypothesis and prior civilization's role in catastrophe remain unconfirmed. The creator is exploring these alternatives, not yet selecting one. Maintain the natural Tyrm-derived crossing requirement, no arbitrary artificial portals, no fixed number of pastures, no proof of deliberate Genesis seeding, no automatic destruction of one world upon loss of the other, and no main canon changes.
