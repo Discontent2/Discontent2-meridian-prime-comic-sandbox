@@ -1,8 +1,8 @@
 ---
 story_id: MP-ADV-004
 title: "The One Swallowed by Time"
-version: "0.2"
-status: "Creator-approved Age III to Age II crossing and obligation-avoidance hunt; other story implementation and Witness encounters under development; sandbox only; non-canon"
+version: "0.3"
+status: "Creator-approved Age III to Age II crossing, obligation-avoidance hunt, unwanted marriage, refused warning and required six Witness encounters; other implementation under development; sandbox only; non-canon"
 tags: [first-time-traverser, first-traverser, jonah, whalefall, tyrm, meridiary, seven-witnesses, age-iii, age-ii, great-proliferation, revelation, living-ark]
 ---
 # The One Swallowed by Time
@@ -28,3 +28,12 @@ The First Traverser's homeward odyssey could form a larger epic spine with six a
 > A+B
 
 In the subsequent inciting-incident table, A is fleeing an obligation and accidentally entering the Tyrm's feeding grounds; B is participation in a primitive Tyrm hunt. The creator approves their combination: the protagonist joins a dangerous Tyrm hunt to avoid a responsibility elsewhere, and is accidentally swallowed in the course of that encounter. The choice to flee establishes the Jonah-like moral conflict without making the Tyrm an agent of judgment. Exact responsibility, reason for avoidance, hunting objective, tools, companions, ingestion circumstances and eventual moral resolution remain open. The previously approved Age III to Age II destination and eventual encounter with six other Witnesses remain in force; the separate assistant suggestion of Age II to Age III was not selected by this A+B response. The protagonist is the first known/intended legendary time traverser; precise historical precedence remains open. Internal biological carriage is the requested story premise, but the narrow exception to established practical traversal constraints, breathable refuge and escape mechanism still require explicit design/approval. No main canon changes.
+
+
+## Creator decision: two obligations and six Witness encounters (v0.3)
+
+> A+C the protagonist must eventually meet the other six witnesses.
+
+A and C refer to the immediately preceding table of responsibilities the protagonist is fleeing: A, the unwanted arranged marriage or partnership expected by his community; C, the warning of approaching geological danger he is entrusted to carry to a neighboring settlement but is unwilling to deliver because of historical grievances. Both are approved as motivating conflicts. He joins the primitive Tyrm hunt instead of confronting these obligations, consistent with the earlier A+B inciting incident. Whether the marriage and warning involve the same neighboring community, the intended partner's identity and wishes, the grievances, exact warning, and his reasons for avoiding each responsibility remain open. Refusal of an unwanted marriage is not itself a moral failing; the central Jonah-like ethical conflict concerns withholding a warning and evading responsibility for others' safety. A voluntary relationship or reconciliation is not required.
+
+The creator explicitly requires the protagonist eventually to meet the other six Witnesses. This supersedes earlier tentative wording about the encounters: they are mandatory narrative events in his larger epic, not merely later symbolic attributions, dreams, or encounters with representations. Under the working Meridiary identification, these are Aioniary, Chronal, Solivaran, Pelagoust, Umbrielor and Hermar. Their precise historical embodiments, order, ages, relationships, and whether any travel together remain open; preserve the composite Witness model and ancient Aeonos/Àæonos origin ambiguity. A possible encounter with the Age III Enchantress as a Pelagoust contributor is an option, not confirmed. An encounter with an Age VII Solivaran or other established contributor would require a viable physical route and must respect all prior story outcomes. Not one Witness per Age by default. First departure remains Age III to Age II; the larger homeward or forward odyssey is not yet mapped. The exact personal identity and formal Meridiary attribution are still under development. The first crossing is accidental biological transport as requested, with the survival mechanics and narrow exception to normal traversal constraints still unresolved. No main canon changes.
