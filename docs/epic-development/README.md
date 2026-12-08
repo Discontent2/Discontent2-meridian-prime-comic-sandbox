@@ -1,7 +1,7 @@
 ---
 development_id: MP-MYTH-LAB-001
 title: "The Twelve Echoes — Foundational Parable Development"
-version: "0.16"
+version: "0.17"
 date: 2026-12-06
 status: "Creator-approved sandbox development direction; individual historical details and final texts remain provisional; non-canon"
 source_sandbox_revision: 687abb9fad9714811a7225e87d7bc402115ca8a1
@@ -107,3 +107,8 @@ See [Genesis biography v1.12](../archives/original-meridian-prime/genesis-core-b
 ## Genesis manufactured-crystal concept
 
 Creator proposes alternating manufactured matter/antimatter crystalline layers with environment-dependent shedding. See [Genesis biography v1.12](../archives/original-meridian-prime/genesis-core-biography.md) and [Shepherds of Eternity v0.4](epic-architecture/shepherds-of-eternity-conjugate-translocation.md). Layer containment, shedding procedure, relationship of engineered crystal to natural ancestral Core and exact transplantation method remain under review. No main canon changes.
+
+
+## Conjugate Tyrms and Genesis retirement
+
+[Genesis biography v1.13](../archives/original-meridian-prime/genesis-core-biography.md), [Tyrm ecology v2.5](../archives/original-meridian-prime/tyrm-temporal-ecology-concept-review.md), and [Shepherds of Eternity v0.5](epic-architecture/shepherds-of-eternity-conjugate-translocation.md) record naturally evolved conjugate Genesis Tyrms, extremely thin alternating surface layers with sublimation-like phase ablation and restored stability, exterior thickening, and proposed retirement of the non-shedding nucleus to an antimatter environment. Exact safeguards, mantle growth, nucleus ancestry and retirement schedule remain open. Sandbox only.
