@@ -1,7 +1,7 @@
 ---
 story_id: MP-ADV-004
 title: "The One Swallowed by Time"
-version: "0.3"
+version: "0.4"
 status: "Creator-approved Age III to Age II crossing, obligation-avoidance hunt, unwanted marriage, refused warning and required six Witness encounters; other implementation under development; sandbox only; non-canon"
 tags: [first-time-traverser, first-traverser, jonah, whalefall, tyrm, meridiary, seven-witnesses, age-iii, age-ii, great-proliferation, revelation, living-ark]
 ---
@@ -37,3 +37,14 @@ In the subsequent inciting-incident table, A is fleeing an obligation and accide
 A and C refer to the immediately preceding table of responsibilities the protagonist is fleeing: A, the unwanted arranged marriage or partnership expected by his community; C, the warning of approaching geological danger he is entrusted to carry to a neighboring settlement but is unwilling to deliver because of historical grievances. Both are approved as motivating conflicts. He joins the primitive Tyrm hunt instead of confronting these obligations, consistent with the earlier A+B inciting incident. Whether the marriage and warning involve the same neighboring community, the intended partner's identity and wishes, the grievances, exact warning, and his reasons for avoiding each responsibility remain open. Refusal of an unwanted marriage is not itself a moral failing; the central Jonah-like ethical conflict concerns withholding a warning and evading responsibility for others' safety. A voluntary relationship or reconciliation is not required.
 
 The creator explicitly requires the protagonist eventually to meet the other six Witnesses. This supersedes earlier tentative wording about the encounters: they are mandatory narrative events in his larger epic, not merely later symbolic attributions, dreams, or encounters with representations. Under the working Meridiary identification, these are Aioniary, Chronal, Solivaran, Pelagoust, Umbrielor and Hermar. Their precise historical embodiments, order, ages, relationships, and whether any travel together remain open; preserve the composite Witness model and ancient Aeonos/Àæonos origin ambiguity. A possible encounter with the Age III Enchantress as a Pelagoust contributor is an option, not confirmed. An encounter with an Age VII Solivaran or other established contributor would require a viable physical route and must respect all prior story outcomes. Not one Witness per Age by default. First departure remains Age III to Age II; the larger homeward or forward odyssey is not yet mapped. The exact personal identity and formal Meridiary attribution are still under development. The first crossing is accidental biological transport as requested, with the survival mechanics and narrow exception to normal traversal constraints still unresolved. No main canon changes.
+
+
+## Creator decision: the intended bride, a stranger and rival (v0.4)
+
+> Agreed
+
+Interpreted as approval of the immediately preceding recommendation A+C, with D retained as a possibility: the intended bride is a woman from the neighboring saurian civilization whom the protagonist has not met before their arranged partnership, and a capable independent adventurer who resents the arrangement as much as he does. She also escapes the arrangement and pursues an adventure of her own; when they eventually meet, mutual recognition and a relationship may develop voluntarily rather than by obligation. Her own motivations, agency and narrative should remain independent. No romance, marriage, or particular outcome is mandatory.
+
+The suggested political background of two neighboring civilizations with longstanding hostility, an attempted peace through arranged marriage, and the protagonist's refused warning to the neighboring people is retained as the working context. His desire for prestige and autonomy through the hunt is a plausible motivation, not a fixed psychological explanation. His wrongdoing is the withheld warning, not refusal of marriage.
+
+Option D (the Unrecognized Witness) remains explicitly open: the intended bride may contribute to one of the six other composite Witness identities, but no attribution, age displacement, mechanism of encounter, name, profession, or personal chronology is established. Do not conflate her with the Enchantress or Solivaran merely because they are existing female characters. The previously approved physical Age III to Age II crossing and eventual actual encounters with all six other Witnesses remain mandatory. The proposed onward Age II → III → IV–VI → VII itinerary and thematic adventure titles remain working alternatives, not approved chronology. Exact Tyrm ingestion, survival and egress biology remain unresolved. No main canon changes.
