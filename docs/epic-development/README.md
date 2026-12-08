@@ -1,7 +1,7 @@
 ---
 development_id: MP-MYTH-LAB-001
 title: "The Twelve Echoes — Foundational Parable Development"
-version: "0.18"
+version: "0.19"
 date: 2026-12-06
 status: "Creator-approved sandbox development direction; individual historical details and final texts remain provisional; non-canon"
 source_sandbox_revision: 687abb9fad9714811a7225e87d7bc402115ca8a1
@@ -117,3 +117,8 @@ Creator proposes alternating manufactured matter/antimatter crystalline layers w
 ## Genesis Succession and Harvester leverage
 
 [Genesis v1.14](../archives/original-meridian-prime/genesis-core-biography.md), [Shepherds of Eternity v0.6](epic-architecture/shepherds-of-eternity-conjugate-translocation.md), and [Tyrm ecology v2.6](../archives/original-meridian-prime/tyrm-temporal-ecology-concept-review.md) record creator-approved replacement and nucleus recrystallization, ancestral conjugate Tyrm nucleus/composite direction, and potential coercive abandonment with additional Genesis-class anchor. No confirmed second Meridian Genesis, Dry Port resolution, stationary countdown, or main canon promotion. Exact succession, degradation and shared network mechanisms remain open.
+
+
+## Competing Genesis anchors
+
+[Genesis v1.15](../archives/original-meridian-prime/genesis-core-biography.md), [Shepherds of Eternity v0.7](epic-architecture/shepherds-of-eternity-conjugate-translocation.md), and [Tyrm ecology v2.7](../archives/original-meridian-prime/tyrm-temporal-ecology-concept-review.md) record creator selection of C only: one functional Genesis anchor; close-proximity competition causes cancellation or unreliable access. Working Genesis Interference Principle. Local versus planet-wide exclusivity, interference range and succession safeguards remain open. No confirmed second Genesis, Dry Port resolution, or main canon promotion.
