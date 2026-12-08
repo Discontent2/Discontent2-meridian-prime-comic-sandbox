@@ -1,7 +1,7 @@
 ---
 review_id: MP-TYRM-001
 title: "The Tyrm — Living Ark and Temporal Ecology"
-version: "2.3"
+version: "2.4"
 creator_review: "Eight foundational categories and nine additional developments approved for Proposal II on 2026-12-06"
 date: 2026-12-06
 status: "Creator-approved Proposal II development / sandbox / not promoted to canon"
@@ -484,3 +484,8 @@ The creator's preceding explicit directions on native Meridian Prime Causal Worm
 
 **Final guiding principle:** The Tyrm is an animal, not a god, machine or obedient vessel. At every scale it depends upon cooperation, variation and competition. Its death can make another world traversable. A Core is a dead, mineralized subterranean Tyrm; a Spire is a rare immobilized, partially mineralized Tyrm that can still defend itself. Anti-life is the danger of denying a world the ability to change.
 
+
+
+## Latest Genesis and conjugate-travel revision
+
+See [Genesis biography v1.11](genesis-core-biography.md). Creator now places Genesis deep beneath Hydropolis, describes its provenance from Àæonos and intentional extraction for transplantation by extremist Harvesters from a dying source environment. Previous objectively destroyed world / passive celestial release and capture details require reconciliation; extraction does not inherently destroy a planet and inherited dreams may misremember it. Genesis is necessary for Absconditian travel to Meridian Prime; inherited conjugate connectivity of its descendants remains, but independent physical travel through descendant anchors alone is not established. Unique original root versus qualified Genesis-class Core remains unresolved. Preserve biological origin, wild Tyrms, no arbitrary artificial portal, feeding-induced natural temporal activity and sealed visitor containment. No main canon changes.
