@@ -1,7 +1,7 @@
 ---
 story_id: MP-ADV-004
 title: "The One Swallowed by Time"
-version: "0.8"
+version: "0.9"
 status: "Creator-approved Age III to Age II crossing, obligation-avoidance hunt, unwanted marriage, refused warning and required six Witness encounters; other implementation under development; sandbox only; non-canon"
 tags: [first-time-traverser, first-traverser, jonah, whalefall, tyrm, meridiary, seven-witnesses, age-iii, age-ii, great-proliferation, revelation, living-ark]
 ---
@@ -88,3 +88,14 @@ The creator agrees with the preceding A+E direction (Future Scholar and Unknown 
 Language difference is historically and culturally grounded, not evidence of inferior intelligence. The Age II communities' precise development, speech, gestures, degree of hospitality, encounters, geography and length of wandering remain open. Aioniary's ability to communicate can be supported by preparation and a translation interface. Main canon [Conjugate Contact Frames](https://github.com/Discontent2/meridian-prime/blob/main/docs/cosmology/conjugate-contact-frames.md) establishes sealed containment and language/gesture translation for true conjugate-life visitors; a true Absconditian in a matter environment must remain contained. Do not confuse a true visitor with matter-compatible Antisapiens, assume an exposed body can survive, or establish a universal translator that knows all ancient languages. The origin of contact-frame technology, precise means of crossing from Àæonos, timing of the visit relative to later interspecies contact, and signal/navigation mechanisms remain open. [Quantum Meridian Script](https://github.com/Discontent2/meridian-prime/blob/main/docs/quantum-meridian-script.md) is a possible later comparative model, not proof that Age II communities already have the mature interface.
 
 Meridiary remains the intended first known Meridian time traverser in his own historical tradition; Aioniary's later or conjugate-side provenance can reconcile that claim with an earlier destination encounter. No fixed causal loop, guaranteed foreknowledge, erased source history, dream travel as physical traversal, or new Age-defining breach is implied. His required six actual Witness encounters remain intact. No main canon changes.
+
+
+## Creator decision: Aioniary's friendship and reciprocal rescue (v0.9)
+
+> Agreed
+
+Interpreted as approval of the immediately preceding B+D+E motivation recommendation. Aioniary is a true Àæonos-origin Absconditian in a sealed Conjugate Contact Frame, initially interested in Meridiary and Tyrm-mediated temporal displacement for scientific reasons. The two form a genuine friendship during adventures which, from Meridiary's perspective in Age II, have yet to occur. Meridiary will save Aioniary's life. Later in Aioniary's own experienced chronology, Aioniary deliberately travels to Age II to find and help Meridiary during his linguistic exile and vulnerable wandering period. Their Age II encounter is Meridiary's first meeting with Aioniary and Aioniary's reunion with a friend. The prepared translation interface enables meaningful conversation in Meridiary's own language; exact translator provenance, capabilities and encounter circumstances remain open. Retain mandatory actual meetings with the other five Witnesses after Aioniary.
+
+The reciprocal rescue is a thematic counterpart to Solivaran's displaced beacon: affection across history may bring people together as well as contribute to separation. Aioniary's gratitude and wisdom contrast with the Mad Cartographer's pursuit of certainty. The proposed titles The Stranger Who Was Waiting, The Road of Ancient Giants, The Philosopher in Peril, and The Debt Across Ages are candidate standalone parables, not fixed episode order or complete stories. The two overlapping circles, Friend Who Remembered Tomorrow title, and Chiron/Tiresias/Merlin analogies remain working mythological motifs and author-facing inspiration.
+
+Exact scientific mission, whether officially commissioned by Àæonos or personal, original Age and location of the younger Aioniary's encounter, the danger from which Meridiary saves Aioniary, how Aioniary locates the Age II rendezvous, the route and technology for physical crossing, duration and outcome of their assistance, and any subsequent joint expedition remain open. No guaranteed foreknowledge, deterministic causal loop, universal translator, independently artificial temporal passage, or exposed conjugate-life body in matter is implied. Subjective time advances for both people; preserve branching histories and Tyrm-derived routes, the First Traverser's historical primacy in his own Meridian tradition, the composite Witness model, and unresolved ancient contact chronology. No main canon changes.
