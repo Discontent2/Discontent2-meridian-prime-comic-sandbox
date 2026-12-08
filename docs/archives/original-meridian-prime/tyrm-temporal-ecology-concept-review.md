@@ -1,7 +1,7 @@
 ---
 review_id: MP-TYRM-001
 title: "The Tyrm — Living Ark and Temporal Ecology"
-version: "2.4"
+version: "2.5"
 creator_review: "Eight foundational categories and nine additional developments approved for Proposal II on 2026-12-06"
 date: 2026-12-06
 status: "Creator-approved Proposal II development / sandbox / not promoted to canon"
@@ -489,3 +489,8 @@ The creator's preceding explicit directions on native Meridian Prime Causal Worm
 ## Latest Genesis and conjugate-travel revision
 
 See [Genesis biography v1.11](genesis-core-biography.md). Creator now places Genesis deep beneath Hydropolis, describes its provenance from Àæonos and intentional extraction for transplantation by extremist Harvesters from a dying source environment. Previous objectively destroyed world / passive celestial release and capture details require reconciliation; extraction does not inherently destroy a planet and inherited dreams may misremember it. Genesis is necessary for Absconditian travel to Meridian Prime; inherited conjugate connectivity of its descendants remains, but independent physical travel through descendant anchors alone is not established. Unique original root versus qualified Genesis-class Core remains unresolved. Preserve biological origin, wild Tyrms, no arbitrary artificial portal, feeding-induced natural temporal activity and sealed visitor containment. No main canon changes.
+
+
+## Creator direction: conjugate Genesis lineage and engineered surface lifecycle
+
+See [Genesis biography v1.13](genesis-core-biography.md). Genesis Tyrms naturally evolved as conjugate life forms. Distinguish natural conjugate biology and inherited connectivity from the engineered alternating crystal laminate of Genesis. Proposed thin surface ablation, compatible outer-layer thickening and non-shedding nucleus retirement to antimatter are specific to engineered Genesis; ordinary Cores do not automatically share them. Exact biological phase adaptation, local matter-compatible descendants and nucleus material ancestry remain open. Preserve non-contact safety boundary, natural Tyrmfall biology and no arbitrary portals. No main canon changes.
