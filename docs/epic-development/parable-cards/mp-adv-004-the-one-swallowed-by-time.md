@@ -1,7 +1,7 @@
 ---
 story_id: MP-ADV-004
 title: "The One Swallowed by Time"
-version: "0.9"
+version: "0.10"
 status: "Creator-approved Age III to Age II crossing, obligation-avoidance hunt, unwanted marriage, refused warning and required six Witness encounters; other implementation under development; sandbox only; non-canon"
 tags: [first-time-traverser, first-traverser, jonah, whalefall, tyrm, meridiary, seven-witnesses, age-iii, age-ii, great-proliferation, revelation, living-ark]
 ---
@@ -99,3 +99,10 @@ Interpreted as approval of the immediately preceding B+D+E motivation recommenda
 The reciprocal rescue is a thematic counterpart to Solivaran's displaced beacon: affection across history may bring people together as well as contribute to separation. Aioniary's gratitude and wisdom contrast with the Mad Cartographer's pursuit of certainty. The proposed titles The Stranger Who Was Waiting, The Road of Ancient Giants, The Philosopher in Peril, and The Debt Across Ages are candidate standalone parables, not fixed episode order or complete stories. The two overlapping circles, Friend Who Remembered Tomorrow title, and Chiron/Tiresias/Merlin analogies remain working mythological motifs and author-facing inspiration.
 
 Exact scientific mission, whether officially commissioned by Àæonos or personal, original Age and location of the younger Aioniary's encounter, the danger from which Meridiary saves Aioniary, how Aioniary locates the Age II rendezvous, the route and technology for physical crossing, duration and outcome of their assistance, and any subsequent joint expedition remain open. No guaranteed foreknowledge, deterministic causal loop, universal translator, independently artificial temporal passage, or exposed conjugate-life body in matter is implied. Subjective time advances for both people; preserve branching histories and Tyrm-derived routes, the First Traverser's historical primacy in his own Meridian tradition, the composite Witness model, and unresolved ancient contact chronology. No main canon changes.
+
+
+## Creator decision: the Road of Ancient Giants (v0.10)
+
+> Agreed but I think we need to decide on a method of travel for Aioniary. How did the Absconditian travel to meet him? Did he legit use a space ship or another form of temporal travel currently only used by Absconditians?
+
+Interpreted as approving the immediately preceding A+C+E adventure direction: Meridiary and Aioniary follow a great natural Tyrm migration, encounter Chronovores and seek a naturally formed viable passage toward Meridiary's home Age. This is Meridiary's first deliberate temporal expedition, distinct from his accidental ingestion and carriage. The Tyrms remain wild; the Chronovore encounter must respect their established rare predatory niche and need not imply large predator populations. Exact route, destination, animals, hazards and outcomes remain open. Option D (damaged Contact Frame) is retained as a possible later reciprocal rescue, not a required injury here. The creator explicitly asks to resolve Aioniary's travel method before further development. Consider ordinary spacecraft versus distinct Absconditian navigation of Tyrm-derived conjugate connectivity. A spacecraft alone does not establish time travel; no artificial independent portal, unrestricted use of Cores, or safe uncontained conjugate-life contact. Existing Genesis-derived inherited connectivity and the required sealed Contact Frame provide possible foundations. Specific vehicle, mechanism, availability and limits are not yet selected. No main canon changes.
