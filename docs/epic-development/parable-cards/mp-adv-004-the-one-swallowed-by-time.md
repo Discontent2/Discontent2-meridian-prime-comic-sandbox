@@ -1,7 +1,7 @@
 ---
 story_id: MP-ADV-004
 title: "The One Swallowed by Time"
-version: "0.4"
+version: "0.5"
 status: "Creator-approved Age III to Age II crossing, obligation-avoidance hunt, unwanted marriage, refused warning and required six Witness encounters; other implementation under development; sandbox only; non-canon"
 tags: [first-time-traverser, first-traverser, jonah, whalefall, tyrm, meridiary, seven-witnesses, age-iii, age-ii, great-proliferation, revelation, living-ark]
 ---
@@ -48,3 +48,12 @@ Interpreted as approval of the immediately preceding recommendation A+C, with D 
 The suggested political background of two neighboring civilizations with longstanding hostility, an attempted peace through arranged marriage, and the protagonist's refused warning to the neighboring people is retained as the working context. His desire for prestige and autonomy through the hunt is a plausible motivation, not a fixed psychological explanation. His wrongdoing is the withheld warning, not refusal of marriage.
 
 Option D (the Unrecognized Witness) remains explicitly open: the intended bride may contribute to one of the six other composite Witness identities, but no attribution, age displacement, mechanism of encounter, name, profession, or personal chronology is established. Do not conflate her with the Enchantress or Solivaran merely because they are existing female characters. The previously approved physical Age III to Age II crossing and eventual actual encounters with all six other Witnesses remain mandatory. The proposed onward Age II → III → IV–VI → VII itinerary and thematic adventure titles remain working alternatives, not approved chronology. Exact Tyrm ingestion, survival and egress biology remain unresolved. No main canon changes.
+
+
+## Creator decision: survival inside the Tyrm and prospective Hermar attribution (v0.5)
+
+> Agreed
+
+Interpreted as approval of the immediately preceding favored B+C+E survival sequence: protective hunting equipment temporarily resists the digestive environment; the protagonist finds breathable pockets associated with the internal ecosystem; and the Tyrm eventually rejects and expels him as an unsuitable foreign organism. His ingenuity, observation and endurance contribute to survival, not divine intervention. He is accidentally carried by the Tyrm during its own physical Age III to Age II crossing and expelled into the destination environment. The exceptional carriage premise does not establish a navigable body passage, controllable mount, repeatable travel method, or general ability to withstand digestion. The precise equipment, air chemistry and replenishment, reservoir anatomy, duration, injuries, expulsion mechanism, Tyrm feeding behavior and destination circumstances remain open; no guarantee that Ark reservoirs are breathable for saurians or connected to digestive chambers. Options A (specific Ark reservoir) and D (hunt injury disrupts digestion) are not selected as necessary mechanisms, though remain optional implementation ideas. No dream-world matter transport or travel through the length of a living Tyrm is established.
+
+The same preceding response favored Hermar (return, inheritance, renewal) as a composite Witness identity to which the independent intended bride could contribute, complementing the protagonist's working Meridiary association (crossing). Treat this as the favored development direction supported by the broad agreement, not a fixed literal identity, mandatory romance or marriage, or final identification of the Age VII expedition member. Her independent journey, actual meeting with the protagonist, relationship outcome, personal identity and exact contribution remain open. Preserve the requirement that he eventually encounters all six other Witnesses, the original Age III to II crossing, and the right of both characters to decline the arrangement. No main canon changes.
