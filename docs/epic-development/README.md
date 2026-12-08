@@ -1,7 +1,7 @@
 ---
 development_id: MP-MYTH-LAB-001
 title: "The Twelve Echoes — Foundational Parable Development"
-version: "0.13"
+version: "0.14"
 date: 2026-12-06
 status: "Creator-approved sandbox development direction; individual historical details and final texts remain provisional; non-canon"
 source_sandbox_revision: 687abb9fad9714811a7225e87d7bc402115ca8a1
@@ -92,4 +92,4 @@ Creator-approved future directions: lost-world adventures, frontier rescues, mon
  
 ## Conjugate travel and temporal husbandry
 
-[MP-COS-CONJ-001: Shepherds of Eternity](epic-architecture/shepherds-of-eternity-conjugate-translocation.md) records creator-approved broad translocation and wild Tyrm husbandry (A+B+E), ecological rationale (B+E), protected Genesis dispersal hypotheses and open questions of free will and planetary interdependence. No main canon changes.
+[MP-COS-CONJ-001: Shepherds of Eternity](epic-architecture/shepherds-of-eternity-conjugate-translocation.md) records creator-approved broad translocation and wild Tyrm husbandry (A+B+E), ecological rationale (B+E), protected Genesis dispersal hypotheses and free-willed shepherding and complementary-world direction (A+C+D dependency, B cosmology); origin of planetary coupling, original pasture and Genesis dispersal remain open. No main canon changes.
