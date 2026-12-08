@@ -1,7 +1,7 @@
 ---
 review_id: MP-EPIC-II-AGE-I-001
 title: "Age I: The Unremembered World"
-version: "0.5"
+version: "0.6"
 date: 2026-12-06
 status: "Proposal II development; approved uncertainty of inhabitants and Great Convergence catastrophe model; implementation under review; non-canon"
 related: [genesis-core-biography.md, tyrm-temporal-ecology-concept-review.md, seven-ages-breach-horizons.md]
@@ -82,3 +82,8 @@ The previous planet's destruction may have followed a conjugate-contact escalati
 No main canon changes. The other six Ages are not assigned by this document.
 
 [Genesis biography](genesis-core-biography.md) · [Tyrm ecology](tyrm-temporal-ecology-concept-review.md) · [Seven Ages framework](seven-ages-breach-horizons.md)
+
+
+## Superseding creator direction: source-world decline and dream distortion
+
+See [Genesis biography v1.11](genesis-core-biography.md) and [Shepherds of Eternity](../../epic-development/epic-architecture/shepherds-of-eternity-conjugate-translocation.md). The original Genesis environment was dying; extremist Harvesters retrieved the Core for transplantation. Core extraction is not necessarily planet-destroying, and inherited memories may portray it that way. Previous statements presenting destruction as objectively established and passive release as fact are superseded pending reconciliation. Great Convergence, tidal and stellar catastrophe imagery, and planetary destruction remain possible dream traditions, not verified objective causes or outcomes. Genesis originates from Àæonos per creator direction; whether the dying source planet is Àæonos itself or a separate source connected with it, material phase and delivery route remain open. Age I remains Composite Dream only; its actual defining Tyrm breach needs review under the revised history. No main canon changes.
