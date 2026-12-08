@@ -1,7 +1,7 @@
 ---
 development_id: MP-MYTH-LAB-001
 title: "The Twelve Echoes — Foundational Parable Development"
-version: "0.3"
+version: "0.4"
 date: 2026-12-06
 status: "Creator-approved sandbox development direction; individual historical details and final texts remain provisional; non-canon"
 source_sandbox_revision: 687abb9fad9714811a7225e87d7bc402115ca8a1
@@ -88,4 +88,4 @@ Creator-approved future directions: lost-world adventures, frontier rescues, mon
 [MP-WIT-PEL-001: Pelagoust — The Enchantress and the Mistress of the Deep](witness-lineages/pelagoust-enchantress-lineage.md) records creator-approved B+C, composite Witness contribution and separate Medusa-like antagonist tradition. Search aliases: Temptress, Enchantress, Pelagoust, Mistress of the Deep, Mistress of the First Garden, composite Witness, morally ambiguous ancestral contributor. Exact transmission and descendant attributions remain open.
 
 ## First Traverser / Jonah-inspired myth
-[MP-ADV-004: The One Swallowed by Time](parable-cards/mp-adv-004-the-one-swallowed-by-time.md): creator-approved Age III to Age II crossing after accidental ingestion by a Tyrm; first time traverser, prospective encounter with six other Witnesses. Biological exception, identities and epic route under development. Search: First Traverser, Jonah, Whalefall, Meridiary, swallowed by time, Living Ark. Sandbox only.
+[MP-ADV-004: The One Swallowed by Time](parable-cards/mp-adv-004-the-one-swallowed-by-time.md): creator-approved Age III to Age II crossing after accidental ingestion by a Tyrm; protagonist joins primitive Tyrm hunt to flee an obligation (A+B); first time traverser, prospective encounter with six other Witnesses. Biological exception, identities and epic route under development. Search: First Traverser, Jonah, Whalefall, Meridiary, swallowed by time, Living Ark. Sandbox only.
