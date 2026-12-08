@@ -1,7 +1,7 @@
 ---
 review_id: MP-TYRM-001
 title: "The Tyrm — Living Ark and Temporal Ecology"
-version: "2.6"
+version: "2.7"
 creator_review: "Eight foundational categories and nine additional developments approved for Proposal II on 2026-12-06"
 date: 2026-12-06
 status: "Creator-approved Proposal II development / sandbox / not promoted to canon"
@@ -499,3 +499,8 @@ See [Genesis biography v1.13](genesis-core-biography.md). Genesis Tyrms naturall
 ## Genesis-class succession and native ecology
 
 See [Genesis biography v1.14](genesis-core-biography.md). Creator permits replacement of the manufactured Genesis-class anchor and retrieval of the non-shedding conjugate Tyrm-derived nucleus for recrystallization in Àæonos; extremist Harvesters may instead leave the old anchor as leverage or a future hazard while adding another. Ordinary biological descendants are not automatically manufactured Genesis-class anchors. Recrystallization of an engineered laminate does not establish reset of natural Core potency half-life. Visitor crossings do not consume layers; stationary degradation and hazard severity require separate development. Preserve natural temporal ecology after retirement as a favored direction, with loss of physical conjugate access conditional on absence of another viable Genesis-class anchor. No automatic planetary destruction or main canon changes.
+
+
+## Creator decision: competing Genesis anchors (C only)
+
+See [Genesis biography v1.15](genesis-core-biography.md). One Genesis anchor can yield a functional access point; two in close proximity can cancel usable conjugate access or produce unreliable crossings. Competing anchors, not a cooperative resonance model, is selected. Exact range, global versus regional exclusivity, conditions, and failures remain open. Cancellation does not imply annihilation or destruction of Tyrm ecology. Single-anchor access still depends on natural Tyrm-derived opportunities. Normal replacement and coercive dual anchorage must respect this constraint. No second Meridian Genesis or Dry Port resolution is established. No main canon changes.
