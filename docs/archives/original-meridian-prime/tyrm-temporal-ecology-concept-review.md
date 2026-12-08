@@ -1,7 +1,7 @@
 ---
 review_id: MP-TYRM-001
 title: "The Tyrm — Living Ark and Temporal Ecology"
-version: "2.5"
+version: "2.6"
 creator_review: "Eight foundational categories and nine additional developments approved for Proposal II on 2026-12-06"
 date: 2026-12-06
 status: "Creator-approved Proposal II development / sandbox / not promoted to canon"
@@ -494,3 +494,8 @@ See [Genesis biography v1.11](genesis-core-biography.md). Creator now places Gen
 ## Creator direction: conjugate Genesis lineage and engineered surface lifecycle
 
 See [Genesis biography v1.13](genesis-core-biography.md). Genesis Tyrms naturally evolved as conjugate life forms. Distinguish natural conjugate biology and inherited connectivity from the engineered alternating crystal laminate of Genesis. Proposed thin surface ablation, compatible outer-layer thickening and non-shedding nucleus retirement to antimatter are specific to engineered Genesis; ordinary Cores do not automatically share them. Exact biological phase adaptation, local matter-compatible descendants and nucleus material ancestry remain open. Preserve non-contact safety boundary, natural Tyrmfall biology and no arbitrary portals. No main canon changes.
+
+
+## Genesis-class succession and native ecology
+
+See [Genesis biography v1.14](genesis-core-biography.md). Creator permits replacement of the manufactured Genesis-class anchor and retrieval of the non-shedding conjugate Tyrm-derived nucleus for recrystallization in Àæonos; extremist Harvesters may instead leave the old anchor as leverage or a future hazard while adding another. Ordinary biological descendants are not automatically manufactured Genesis-class anchors. Recrystallization of an engineered laminate does not establish reset of natural Core potency half-life. Visitor crossings do not consume layers; stationary degradation and hazard severity require separate development. Preserve natural temporal ecology after retirement as a favored direction, with loss of physical conjugate access conditional on absence of another viable Genesis-class anchor. No automatic planetary destruction or main canon changes.
