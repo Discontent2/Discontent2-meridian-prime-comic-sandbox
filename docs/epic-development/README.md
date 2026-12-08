@@ -86,3 +86,6 @@ Creator-approved future directions: lost-world adventures, frontier rescues, mon
 ## Approved Witness lineage: Pelagoust
 
 [MP-WIT-PEL-001: Pelagoust — The Enchantress and the Mistress of the Deep](witness-lineages/pelagoust-enchantress-lineage.md) records creator-approved B+C, composite Witness contribution and separate Medusa-like antagonist tradition. Search aliases: Temptress, Enchantress, Pelagoust, Mistress of the Deep, Mistress of the First Garden, composite Witness, morally ambiguous ancestral contributor. Exact transmission and descendant attributions remain open.
+
+## First Traverser / Jonah-inspired myth
+[MP-ADV-004: The One Swallowed by Time](parable-cards/mp-adv-004-the-one-swallowed-by-time.md): creator-approved Age III to Age II crossing after accidental ingestion by a Tyrm; first time traverser, prospective encounter with six other Witnesses. Biological exception, identities and epic route under development. Search: First Traverser, Jonah, Whalefall, Meridiary, swallowed by time, Living Ark. Sandbox only.
