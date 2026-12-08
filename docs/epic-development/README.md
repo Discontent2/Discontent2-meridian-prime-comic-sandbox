@@ -102,3 +102,8 @@ Creator-approved future directions: lost-world adventures, frontier rescues, mon
 
 ## Genesis manufactured crystal proposal
 See [Genesis biography v1.12](../archives/original-meridian-prime/genesis-core-biography.md) and [Shepherds of Eternity v0.4](epic-architecture/shepherds-of-eternity-conjugate-translocation.md): creator proposes manufactured alternating matter/antimatter layers and environment-dependent shedding. Natural biological nucleus versus fully manufactured origin, isolation and shedding mechanisms remain open; no canon promotion.
+
+
+## Genesis manufactured-crystal concept
+
+Creator proposes alternating manufactured matter/antimatter crystalline layers with environment-dependent shedding. See [Genesis biography v1.12](../archives/original-meridian-prime/genesis-core-biography.md) and [Shepherds of Eternity v0.4](epic-architecture/shepherds-of-eternity-conjugate-translocation.md). Layer containment, shedding procedure, relationship of engineered crystal to natural ancestral Core and exact transplantation method remain under review. No main canon changes.
