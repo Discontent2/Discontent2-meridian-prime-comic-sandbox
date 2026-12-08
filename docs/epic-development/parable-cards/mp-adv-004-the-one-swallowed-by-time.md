@@ -1,7 +1,7 @@
 ---
 story_id: MP-ADV-004
 title: "The One Swallowed by Time"
-version: "0.10"
+version: "0.11"
 status: "Creator-approved Age III to Age II crossing, obligation-avoidance hunt, unwanted marriage, refused warning and required six Witness encounters; other implementation under development; sandbox only; non-canon"
 tags: [first-time-traverser, first-traverser, jonah, whalefall, tyrm, meridiary, seven-witnesses, age-iii, age-ii, great-proliferation, revelation, living-ark]
 ---
@@ -106,3 +106,7 @@ Exact scientific mission, whether officially commissioned by Àæonos or persona
 > Agreed but I think we need to decide on a method of travel for Aioniary. How did the Absconditian travel to meet him? Did he legit use a space ship or another form of temporal travel currently only used by Absconditians?
 
 Interpreted as approving the immediately preceding A+C+E adventure direction: Meridiary and Aioniary follow a great natural Tyrm migration, encounter Chronovores and seek a naturally formed viable passage toward Meridiary's home Age. This is Meridiary's first deliberate temporal expedition, distinct from his accidental ingestion and carriage. The Tyrms remain wild; the Chronovore encounter must respect their established rare predatory niche and need not imply large predator populations. Exact route, destination, animals, hazards and outcomes remain open. Option D (damaged Contact Frame) is retained as a possible later reciprocal rescue, not a required injury here. The creator explicitly asks to resolve Aioniary's travel method before further development. Consider ordinary spacecraft versus distinct Absconditian navigation of Tyrm-derived conjugate connectivity. A spacecraft alone does not establish time travel; no artificial independent portal, unrestricted use of Cores, or safe uncontained conjugate-life contact. Existing Genesis-derived inherited connectivity and the required sealed Contact Frame provide possible foundations. Specific vehicle, mechanism, availability and limits are not yet selected. No main canon changes.
+
+## Creator decision: conjugate translocation and temporal pastures (v0.11)
+
+Creator-approved broad direction: see [MP-COS-CONJ-001, Shepherds of Eternity](../epic-architecture/shepherds-of-eternity-conjugate-translocation.md). Aioniary can physically translocate through a naturally available conjugate crossing associated with a feeding Tyrm beacon and Core anchor, not independently travel via spaceship or navigate the entire length of a TBM tunnel. His sealed Contact Frame remains required. Habitat management of wild Tyrms is the favored model; exact personal equipment, route, location and cosmological motivations remain open. Preserve Road of Ancient Giants and the reciprocity of their friendship. No main canon changes.
