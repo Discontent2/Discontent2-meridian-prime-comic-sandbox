@@ -1,7 +1,7 @@
 ---
 story_id: MP-ADV-004
 title: "The One Swallowed by Time"
-version: "0.11"
+version: "0.12"
 status: "Creator-approved Age III to Age II crossing, obligation-avoidance hunt, unwanted marriage, refused warning and required six Witness encounters; other implementation under development; sandbox only; non-canon"
 tags: [first-time-traverser, first-traverser, jonah, whalefall, tyrm, meridiary, seven-witnesses, age-iii, age-ii, great-proliferation, revelation, living-ark]
 ---
@@ -110,3 +110,8 @@ Interpreted as approving the immediately preceding A+C+E adventure direction: Me
 ## Creator decision: conjugate translocation and temporal pastures (v0.11)
 
 Creator-approved broad direction: see [MP-COS-CONJ-001, Shepherds of Eternity](../epic-architecture/shepherds-of-eternity-conjugate-translocation.md). Aioniary can physically translocate through a naturally available conjugate crossing associated with a feeding Tyrm beacon and Core anchor, not independently travel via spaceship or navigate the entire length of a TBM tunnel. His sealed Contact Frame remains required. Habitat management of wild Tyrms is the favored model; exact personal equipment, route, location and cosmological motivations remain open. Preserve Road of Ancient Giants and the reciprocity of their friendship. No main canon changes.
+
+
+## Creator revision: Aioniary's crossing requires Genesis
+
+See [Shepherds of Eternity v0.3](../epic-architecture/shepherds-of-eternity-conjugate-translocation.md) and [Genesis biography v1.11](../../archives/original-meridian-prime/genesis-core-biography.md). Aioniary's proposed conjugate translocation now requires Genesis; its modern location is deep beneath Hydropolis. A local feeding Tyrm beacon and compatible descendant Core may assist navigation but do not independently substitute for Genesis. Ancient Mirror Basin arrival, exact required anchor type, Aioniary's historical access route and return failure remain open. Do not treat contemporary Hydropolis as existing in Age II. No main canon changes.
