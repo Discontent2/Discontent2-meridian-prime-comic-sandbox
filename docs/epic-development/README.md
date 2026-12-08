@@ -1,7 +1,7 @@
 ---
 development_id: MP-MYTH-LAB-001
 title: "The Twelve Echoes — Foundational Parable Development"
-version: "0.15"
+version: "0.16"
 date: 2026-12-06
 status: "Creator-approved sandbox development direction; individual historical details and final texts remain provisional; non-canon"
 source_sandbox_revision: 687abb9fad9714811a7225e87d7bc402115ca8a1
@@ -98,3 +98,7 @@ Creator-approved future directions: lost-world adventures, frontier rescues, mon
 ## Latest creator revision: Genesis and Hydropolis
 
 [MP-GENESIS-001 v1.11](../archives/original-meridian-prime/genesis-core-biography.md) and [MP-COS-CONJ-001 v0.3](epic-architecture/shepherds-of-eternity-conjugate-translocation.md) supersede the earlier passive dispersal and independently sufficient descendant-anchor directions: dying source environment, extremist Harvester retrieval for transplantation, Àæonos provenance, extraction not necessarily planetary destruction (Composite Dream may distort it), Genesis necessary for Absconditian access, Genesis deep beneath Hydropolis. Source-world identity, composition, actual fate, delivery mechanism, precise anchor hierarchy and Aioniary's route require reconciliation. Older archive statements are retained as history of development, not controlling where conflicting. No main canon changes.
+
+
+## Genesis manufactured crystal proposal
+See [Genesis biography v1.12](../archives/original-meridian-prime/genesis-core-biography.md) and [Shepherds of Eternity v0.4](epic-architecture/shepherds-of-eternity-conjugate-translocation.md): creator proposes manufactured alternating matter/antimatter layers and environment-dependent shedding. Natural biological nucleus versus fully manufactured origin, isolation and shedding mechanisms remain open; no canon promotion.
