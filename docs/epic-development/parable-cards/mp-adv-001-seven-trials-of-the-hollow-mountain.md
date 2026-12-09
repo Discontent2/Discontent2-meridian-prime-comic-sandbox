@@ -1,7 +1,7 @@
 ---
 story_id: MP-ADV-001
 title: "The Seven Trials of the Hollow Mountain"
-version: "0.19"
+version: "0.20"
 date: 2026-12-06
 status: "Creator-approved quest, protagonist, dual temptation, Enchantress, guardian creature and fertility/life-cycle crisis directions; details under development; sandbox only; non-canon"
 related: [../epic-architecture/mythic-adventure-cycle.md, ../README.md]
@@ -119,3 +119,8 @@ Approves C+E (fatal temporal pathology due to prolonged egg exposure, and depart
 ## Prequel continuity: the Enchantress's first transgression
 
 Creator selects C: before the Hollow Mountain expedition, while still committed to her original beloved, the future Enchantress has a romantic encounter with Meridiary at the end of their first shared adventure. She believes herself barren but conceives their firstborn, whose development comes to fruition after Meridiary's departure. This is an early step in her transformation; it neither replaces nor excuses the subsequent betrayal. The Beast-Keeper's later refusal provides a deliberate contrast. Exact knowledge, reproductive mechanism, original lover's awareness, and parentage revelation remain open. Preserve the Returning Betrayer's distinct child and all established outcomes. See [MP-ADV-004 v0.16](mp-adv-004-the-one-swallowed-by-time.md). No main canon changes.
+
+
+## Moral contrast: Meridiary's choice
+
+Creator approves C+D: Meridiary knows of the future Enchantress's existing commitment and initially resists before knowingly giving in to mutual attraction at their first adventure's conclusion. This is a deliberate thematic contrast to the Beast-Keeper's later refusal, not a change to the Seven Trials climax. See [MP-ADV-004 v0.17](mp-adv-004-the-one-swallowed-by-time.md). No main canon changes.
