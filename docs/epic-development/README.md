@@ -1,7 +1,7 @@
 ---
 development_id: MP-MYTH-LAB-001
 title: "The Twelve Echoes — Foundational Parable Development"
-version: "0.21"
+version: "0.22"
 date: 2026-12-06
 status: "Creator-approved sandbox development direction; individual historical details and final texts remain provisional; non-canon"
 source_sandbox_revision: 687abb9fad9714811a7225e87d7bc402115ca8a1
@@ -132,3 +132,8 @@ Creator proposes alternating manufactured matter/antimatter crystalline layers w
 ## The Road of Ancient Giants: return obstacle
 
 [MP-ADV-004 v0.13](parable-cards/mp-adv-004-the-one-swallowed-by-time.md) records creator approval of A+B+E: closed feeding window, conjugate containment limitation for Meridiary, and a natural Tyrm migration route potentially leading home. The expedition must proceed together; precise route, next Witness, exact profession, chapter divisions and outcome remain open. Sandbox only.
+
+
+## Road of Ancient Giants: approved itinerary and destination
+
+[MP-ADV-004 v0.14](parable-cards/mp-adv-004-the-one-swallowed-by-time.md) records creator approval of B → A → C → E (Forgotten People, Valley of Fallen Giants, Chronovore hunting grounds, deteriorating natural passage) and return to Age III away from the original home region. First Anchorage / Genesis revelation deferred; Enchantress as a potential Pelagoust encounter favored, timing and circumstances open. Preserve Hollow Mountain trilogy and all outstanding route, warning, relationship and Witness decisions. Sandbox only.
