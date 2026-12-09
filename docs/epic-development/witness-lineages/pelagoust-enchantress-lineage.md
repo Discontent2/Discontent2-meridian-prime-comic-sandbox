@@ -1,7 +1,7 @@
 ---
 development_id: MP-WIT-PEL-001
 title: "Pelagoust — The Enchantress and the Mistress of the Deep"
-version: "0.4"
+version: "0.5"
 status: "Creator-approved composite attribution direction; sandbox only; non-canon"
 tags: [pelagoust, seven-witnesses, enchantress, temptress, hollow-mountain, first-garden, chronovore, medusa, composite-witness, antagonist-lineage, age-iii]
 ---
@@ -53,3 +53,10 @@ Creator corrects the timing of the proposed conception: Meridiary and the future
 > I agree with your suggestions
 
 Interpreted as approval of the immediately preceding C+D recommendation: Meridiary knows that the future Enchantress remains committed to her original beloved, initially resists their mutual attraction, but consciously gives in before their impending separation at the end of their first shared Age III adventure. Both adults retain agency and responsibility; neither is coerced. She believes herself barren; their encounter results in their firstborn, whose development comes to fruition after Meridiary continues his separate quest. Meridiary's own commitment status remains open; refusal of an unwanted arranged marriage is not itself infidelity. His knowing involvement in her infidelity is an additional moral failing after his initial withheld warning, not a justification for the subsequent abandonment of Pelagoust. Her first transgression and the later Beast-Keeper's refusal provide contrasting choices. Preserve original beloved, distinct Returning Betrayer, distinct adopted child, independent future Enchantress, two actual encounters, reciprocal Aioniary rescue, six mandatory Witness encounters and all established Hollow Mountain events. No guaranteed or predetermined moral outcome. Exact developmental mechanism, timing of discovery relative to betrayal, who knows of conception and encounter, firstborn identity and later relationship, whether Meridiary learns of fatherhood at the garden reunion, and his own eventual redemption remain open. No main canon changes.
+
+
+## Creator proposal: the firstborn entrusted to a garden nest
+
+> I think she deposits the egg in a nest in the garden believing it may have a chance but cant stay with it because of circumstances. Could this be a Moses type story developing are there allegories in Greek mythology?
+
+Creator favors external egg deposition for the firstborn: Pelagoust places the egg in a garden nest in hope of survival, then circumstances prevent her staying. Not deliberate disposal or rejection; Meridiary has already continued his own quest. This supports oviparity as the favored species-development direction but does not yet settle universal Aeonolacertian reproductive anatomy, retention, clutch sizes, unfertilized eggs, incubation duration, or communal hatcheries. Main canon species guide lacks explicit reproductive rules; prior sandbox flower/egg pre-deposition intervention remains intact. Which garden, exact timing of deposition relative to Hollow Mountain betrayal and residence, cause of separation, incubation and hatching mechanism, who finds the egg or hatchling, whether either biological parent learns of survival, and later firstborn identity remain open. Proposed foundling narrative inspired by Exodus 2 (protective placement and foster upbringing), Euripides' Ion (hidden cave child and recognition; distinct nonconsensual origin not imported), Telephus and Atalanta (wild animal protection followed by human fostering), and Perseus (survival in a vessel). These are author-facing analogues, not in-world Earth origins or fixed retellings. The firstborn remains distinct from the Returning Betrayer's child adopted by the Beast-Keeper; no mandatory divine destiny, powers, time travel or later rescue. No main canon changes.
