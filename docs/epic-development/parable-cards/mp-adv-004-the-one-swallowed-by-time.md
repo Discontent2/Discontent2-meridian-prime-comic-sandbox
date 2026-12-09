@@ -1,7 +1,7 @@
 ---
 story_id: MP-ADV-004
 title: "The One Swallowed by Time"
-version: "0.24"
+version: "0.25"
 status: "Creator-approved Age III to Age II crossing, obligation-avoidance hunt, unwanted marriage, refused warning and required six Witness encounters; other implementation under development; sandbox only; non-canon"
 tags: [first-time-traverser, first-traverser, jonah, whalefall, tyrm, meridiary, seven-witnesses, age-iii, age-ii, great-proliferation, revelation, living-ark]
 ---
@@ -209,3 +209,9 @@ Return active development to MP-ADV-004 The One Swallowed by Time. The protagoni
 ## Creator revision: the Craton, Genesis and the next Chronal adventure (2026-12-09)
 
 Creator agrees to A+D and explicitly revises original Genesis location. The original lies beneath/within the natural Stone Heart in the Anticlinal Craton, while Hydropolis contains its functional successor. This supersedes earlier original-Genesis-under-Hydropolis references. See [Genesis biography v1.17](../../archives/original-meridian-prime/genesis-core-biography.md). The favored setting of the next proposed adventure, The City That Remembered Tomorrow, is ancient Aquapolis within the Craton, potentially remembering later Hydropolis and the defended Craton. Ancient Aquapolis's population division, First Garden placement within the Craton and Garden-Born civic inheritance are favored directions requiring details; no final plot, memory mechanism, branch, exact age or Chronal identity yet selected. Preserve Meridiary's original warning and homecoming, his two actual encounters with Pelagoust, Aioniary's reciprocal rescue and all six Witness encounters. Aioniary's historical anchor/access route remains open; do not assume modern Hydropolis exists in Age II. The Stone Heart's nature is protected sandbox backstory; Dry Port/Claw remains unresolved. No main-canon changes.
+
+## Creator decision: Chronal and the Genesis negotiations; firstborn migration proposal (2026-12-09)
+
+> Agreed Chronal should pivital in the eventual negotiations to replace the aging original Genesis core. And maybe pelagousts first born leads the Aeonolacertians to the new Hydropolis location?
+
+Creator agrees to B+D: Meridiary encounters Chronal in ancient Aquapolis during the original Genesis's decline, approaching the transition to abandonment and succession. Chronal is pivotal in eventual negotiations to replace the aging original Genesis. Exact treaty terms, negotiators, location selection, success/failure in securing safe retirement, motives, age and duration remain open; no claim that Meridiary witnesses the entire succession or that Chronal alone determines the outcome. Creator asks whether Pelagoust's firstborn might lead Aeonolacertians to the new Hydropolis site; record as active proposal, not yet selected implementation. Preserve the firstborn's egg rescue to Age VII and foster upbringing unless explicitly revised. A possible adult return via a natural Tyrm-derived passage to Age III/IV, potentially in connection with but not replacing the approved Age IV Exodus + Double Traverse, may permit her to guide a saurian migration toward the Mirror Basin. Her foster culture, knowledge, route, relationship to refugees, parents' recognition, exact role and whether succession spans Ages remain open. No closed causal loop, forced biological transformation or main-canon promotion. Meridiary's warning and homecoming remain central.
