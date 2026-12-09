@@ -1,11 +1,13 @@
 ---
 story_id: MP-ADV-004
 title: "The One Swallowed by Time"
-version: "0.23"
+version: "0.24"
 status: "Creator-approved Age III to Age II crossing, obligation-avoidance hunt, unwanted marriage, refused warning and required six Witness encounters; other implementation under development; sandbox only; non-canon"
 tags: [first-time-traverser, first-traverser, jonah, whalefall, tyrm, meridiary, seven-witnesses, age-iii, age-ii, great-proliferation, revelation, living-ark]
 ---
 # The One Swallowed by Time
+
+**Location revision (2026-12-09):** Original Genesis: Anticlinal Craton, beneath/within the natural Stone Heart. Functional successor: beneath Hydropolis. Earlier contrary location references are superseded; see the final revision.
 
 ## Creator direction
 > I want to develop a Jonah and the Whale myth/epic story that involves someone (a hero?) being swallowed by a Tyrm loosely mirroring the events inside the whale in the Whalefall book but when they finally escape the Tyrm they are in a different age. Essentially this is the story of the first time traverser.
@@ -203,3 +205,7 @@ Creator requests exploration of a Rome-inspired founding myth for the Anticlinal
 Creator agrees with the preceding A+B+limited C synthesis: Pelagoust remains the actual mother and raises her two Garden-Born offspring within the First Garden; the resident Chronovore provides territorial protection, tolerated proximity and occasional surrogate care, including a possible period of maternal absence/incapacity when the beast's protection helps them survive. Exact care behavior, duration, circumstances, nutrition, and developmental physiology remain open; do not require literal suckling, cross-species nursing, magical control or exclusive animal upbringing. Later Craton legend may compress this shared upbringing into the claim that the two founders were raised by the Chronovore. Mythic twins with historically ambiguous twin status remain a favored possibility, not a confirmed biological fact. Preserve two distinct Garden-Born, the Lost Firstborn, Scattered Children and Last Child, and all established Hollow Mountain events. Park further development of the proposed Children of the World Maw / Romulus and Remus-inspired Craton foundation, founding Age, rivalry, names, fate and civic myth; no main canon changes.
 
 Return active development to MP-ADV-004 The One Swallowed by Time. The protagonist's first encounter with the future Enchantress in Age III ends in their knowing romantic transgression and conception of the firstborn, followed by separate quests. Second actual encounter in the garden remains required but its timing and consequences open. Resume Meridiary's journey after the first encounter: original warning and homecoming still unresolved, Aioniary's younger-life rescue still pending, Aioniary's whereabouts after the Road of Ancient Giants not fixed, four other Witness identities yet to be encountered (Chronal, Solivaran, Umbrielor and favored Hermar candidate). Preserve previous decisions, branching route limitations and no mandatory one-Witness-per-Age structure. No new onward destination or episode approved by this pause request.
+
+## Creator revision: the Craton, Genesis and the next Chronal adventure (2026-12-09)
+
+Creator agrees to A+D and explicitly revises original Genesis location. The original lies beneath/within the natural Stone Heart in the Anticlinal Craton, while Hydropolis contains its functional successor. This supersedes earlier original-Genesis-under-Hydropolis references. See [Genesis biography v1.17](../../archives/original-meridian-prime/genesis-core-biography.md). The favored setting of the next proposed adventure, The City That Remembered Tomorrow, is ancient Aquapolis within the Craton, potentially remembering later Hydropolis and the defended Craton. Ancient Aquapolis's population division, First Garden placement within the Craton and Garden-Born civic inheritance are favored directions requiring details; no final plot, memory mechanism, branch, exact age or Chronal identity yet selected. Preserve Meridiary's original warning and homecoming, his two actual encounters with Pelagoust, Aioniary's reciprocal rescue and all six Witness encounters. Aioniary's historical anchor/access route remains open; do not assume modern Hydropolis exists in Age II. The Stone Heart's nature is protected sandbox backstory; Dry Port/Claw remains unresolved. No main-canon changes.
