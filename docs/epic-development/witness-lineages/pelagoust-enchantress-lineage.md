@@ -1,7 +1,7 @@
 ---
 development_id: MP-WIT-PEL-001
 title: "Pelagoust — The Enchantress and the Mistress of the Deep"
-version: "0.11"
+version: "0.12"
 status: "Creator-approved composite attribution direction; sandbox only; non-canon"
 tags: [pelagoust, seven-witnesses, enchantress, temptress, hollow-mountain, first-garden, chronovore, medusa, composite-witness, antagonist-lineage, age-iii]
 ---
@@ -110,3 +110,9 @@ Return active development to MP-ADV-004 The One Swallowed by Time. The protagoni
 > Agreed Chronal should pivital in the eventual negotiations to replace the aging original Genesis core. And maybe pelagousts first born leads the Aeonolacertians to the new Hydropolis location?
 
 Creator asks whether Pelagoust and Meridiary's firstborn might lead Aeonolacertians to the new Hydropolis location. Record as an active possibility, not a settled historical event. Preserve her recovery as an egg by an Age VII scientific expedition and foster upbringing, distinct from the Garden-Born pair and Last Child. A possible adult return to an earlier age via a viable natural Tyrm-derived passage would preserve the existing chronology; her relationship with the future Antisapien refugees, foster family, migration route, age, motivations and recognition by biological parents remain open. Distinguish a saurian settlement/migration from Antisapien ancestry transformation and later Hydropolis sovereignty. See [First Traverser](../parable-cards/mp-adv-004-the-one-swallowed-by-time.md). No main-canon change.
+
+## Creator decision: the Lost Firstborn's clandestine one-way mission (2026-12-09)
+
+> Agreed but it was a clandestine mission from which she could never return.
+
+Creator agrees with the preceding development recommendation, with explicit new constraint: the firstborn's adult return to antiquity is a clandestine mission from which she can never return to her Age VII home. The preceding B+D knowledge/motivation combination is favored under this agreement: she knows she was recovered from an ancient garden, not her biological parentage; her initial mission has scientific or humanitarian purpose rather than simply seeking her parents. Preserve her conception by Meridiary and Pelagoust in Age III, recovery as an egg by an Age VII scientific expedition, incubation and foster upbringing; Antisapien adoptive parents in modern Hydropolis and her later leadership of a saurian migration toward the Mirror Basin are approved working directions under the broad agreement. Her association with the Age IV Exodus + Double Traverse and the two Garden-Born siblings' contribution to Craton sovereignty remain favored development directions; do not replace the established defining Tyrm breach or refugee agency. The exact mission sponsor, secrecy motive, objective, whether she knows before departure that return is impossible, route/branch, mechanism of irreversible loss of return, relation to refugee expedition, parentage discovery, and ultimate fate are not yet selected. Never assume all historical travel is one-way, a guaranteed closed causal loop, an artificial portal, or that she single-handedly founds Hydropolis. Distinguish her subjective chronology and source history from the receiving history; a later city at the same location does not constitute return to her original life. Preserve Chronal's pivotal Genesis negotiations, Meridiary's warning and eventual homecoming, and the protected Stone Heart and Dry Port mysteries. No main-canon changes.
