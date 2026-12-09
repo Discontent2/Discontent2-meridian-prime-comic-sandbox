@@ -1,7 +1,7 @@
 ---
 development_id: MP-MYTH-LAB-001
 title: "The Twelve Echoes — Foundational Parable Development"
-version: "0.20"
+version: "0.21"
 date: 2026-12-06
 status: "Creator-approved sandbox development direction; individual historical details and final texts remain provisional; non-canon"
 source_sandbox_revision: 687abb9fad9714811a7225e87d7bc402115ca8a1
@@ -127,3 +127,8 @@ Creator proposes alternating manufactured matter/antimatter crystalline layers w
 ## The Forsaken Genesis
 
 [Genesis v1.16](../archives/original-meridian-prime/genesis-core-biography.md), [Shepherds of Eternity v0.8](epic-architecture/shepherds-of-eternity-conjugate-translocation.md), and [Tyrm ecology v2.8](../archives/original-meridian-prime/tyrm-temporal-ecology-concept-review.md) record variable competing-anchor interference range with regional implications, and the confirmed conditional regional hazard of an abandoned Genesis whose non-shedding nucleus becomes exposed in an incompatible environment. Functional access and physical safety are independent. Exact interference range, current condition beneath Hydropolis, second Genesis, Dry Port and prior catastrophe attribution remain unresolved. Sandbox only.
+
+
+## The Road of Ancient Giants: return obstacle
+
+[MP-ADV-004 v0.13](parable-cards/mp-adv-004-the-one-swallowed-by-time.md) records creator approval of A+B+E: closed feeding window, conjugate containment limitation for Meridiary, and a natural Tyrm migration route potentially leading home. The expedition must proceed together; precise route, next Witness, exact profession, chapter divisions and outcome remain open. Sandbox only.
