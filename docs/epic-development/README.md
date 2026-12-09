@@ -1,7 +1,7 @@
 ---
 development_id: MP-MYTH-LAB-001
 title: "The Twelve Echoes — Foundational Parable Development"
-version: "0.30"
+version: "0.31"
 date: 2026-12-06
 status: "Creator-approved sandbox development direction; individual historical details and final texts remain provisional; non-canon"
 source_sandbox_revision: 687abb9fad9714811a7225e87d7bc402115ca8a1
@@ -177,3 +177,8 @@ Creator proposes slower local time within the First Garden: Pelagoust's initial 
 ## Two Garden-Born and proposed Craton founding myth
 
 [MP-ADV-004 v0.22](parable-cards/mp-adv-004-the-one-swallowed-by-time.md), [Pelagoust lineage v0.9](witness-lineages/pelagoust-enchantress-lineage.md), and [Hollow Mountain hub v0.11](epic-architecture/hollow-mountain-trilogy-and-nest-siblings.md) record creator approval of two Garden-Born offspring and exploration of a Romulus/Remus-inspired Craton founding tradition. Exact founders, rivalry, twins, Age, migration and boundary outcome remain proposals; preserve Craton canon refuge/re-rooting and Stone Heart mystery. Sandbox only.
+
+
+## Garden-Born shared rearing approved; Craton development parked
+
+[MP-ADV-004 v0.23](parable-cards/mp-adv-004-the-one-swallowed-by-time.md), [Pelagoust lineage v0.10](witness-lineages/pelagoust-enchantress-lineage.md), and [Hollow Mountain hub v0.12](epic-architecture/hollow-mountain-trilogy-and-nest-siblings.md) record approval of maternal upbringing by Pelagoust with Chronovore protection and occasional surrogate care, later remembered as beast-rearing in founding legend. Mythic twins, precise care and Craton foundation remain open. Creator pauses the Craton epic and resumes MP-ADV-004 after the first Pelagoust encounter. No main canon changes.
