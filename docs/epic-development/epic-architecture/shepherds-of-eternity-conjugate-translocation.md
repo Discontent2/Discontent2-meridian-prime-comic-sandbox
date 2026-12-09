@@ -1,7 +1,7 @@
 ---
 development_id: MP-COS-CONJ-001
 title: "Shepherds of Eternity — Conjugate Translocation and Temporal Husbandry"
-version: "0.9"
+version: "0.10"
 status: "Creator-approved sandbox development direction; physical details and cosmological dependency unresolved; non-canon"
 tags: [absconditian, àæonos, aeonos, genesis, tyrm, core, temporal-husbandry, conjugate-translocation, beacon, anchor, aioniary, hydropolis, dry-port]
 ---
@@ -101,3 +101,11 @@ Creator explicitly confirms that an abandoned Genesis can remain hazardous after
 ## Creator revision: Genesis succession from the Craton to Hydropolis (2026-12-09)
 
 The original ancestral Genesis is now located beneath or within the natural Stone Heart / Thunder Egg in the Anticlinal Craton (Inner Anticline); Hydropolis contains its functional successor deep beneath the Mirror Basin. This supersedes prior original-Genesis-under-Hydropolis location statements. See [Genesis biography v1.17](../../archives/original-meridian-prime/genesis-core-biography.md). The original is abandoned, not safely retired; exact deactivation, containment condition, timing, motive and succession method remain open. Preserve variable interference range, natural Tyrm-derived access, compatible crossing windows and sealed Contact Frames. Hydropolis remains the sole known legitimate stable contact port. The Stone Heart is not a confirmed functional port and World Works' escarpment-side Dry Port/Claw hypothesis remains independent and unresolved. Aioniary's Age II route must use the historically appropriate anchor; its exact location and which anchor existed then remain open. Ancient Aquapolis and the First Garden in the Craton are favored associated development directions, not settled detailed history. No main-canon changes.
+
+## Creator direction: matter-side representatives and the ancestry revelation (2026-12-09)
+
+> Agreed. In reality true absconditians probably genetically modified Aeonolacertians into Antisapiens on the original timeline though as their matter representitives?
+
+Creator agrees with B+C+D from the ancestry-knowledge discussion: contradictory public traditions and lost knowledge among the displaced Antisapiens, restricted evidence within a small elite, and eventual independent corroboration of saurian ancestry by Chronal and the Seven Witnesses. Exact evidence, elite identities, culpability, and relationship to the firstborn's clandestine sponsors remain open.
+
+Creator proposes as favored author-facing source-history explanation that true Àæonos-origin Absconditians deliberately altered an Aeonolacertian ancestral population to develop matter-compatible representatives on Meridian Prime. This adds intentional intervention to the prior combined adaptation / Conjugate Breach / generational emergence model, rather than requiring instantaneous conversion or abandoning the independent evolution of true Absconditians. The precise fictional mechanism, whether modifications initiate or accelerate existing heritable adaptations, timing relative to the source-history Age VI breach, participating faction, consent, intended duties, and degree of subsequent autonomy remain unselected. Canon species guide describes Antisapiens as naturally produced after contact and explicitly leaves origin mechanism open; direct intervention is protected sandbox hypothesis requiring reconciliation before main-canon promotion. Distinguish heritable biological adaptation and subsequent reproduction from engineered origin; no direct antimatter mixing, routine Chimera status, or assumption that all Absconditians participated or all Antisapiens remain agents of Àæonos. Age IV refugees in the receiving history may create the appearance of deliberate local creation by Absconditians even if the actual intervention happened in the source history. No obligatory bootstrap loop or source-history erasure. Preserve the Lost Firstborn's one-way mission and Chronal's negotiations; no new mission sponsor or exact refugee relationship selected. No main-canon changes.
