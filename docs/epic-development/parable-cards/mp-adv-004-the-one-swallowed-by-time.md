@@ -1,7 +1,7 @@
 ---
 story_id: MP-ADV-004
 title: "The One Swallowed by Time"
-version: "0.12"
+version: "0.13"
 status: "Creator-approved Age III to Age II crossing, obligation-avoidance hunt, unwanted marriage, refused warning and required six Witness encounters; other implementation under development; sandbox only; non-canon"
 tags: [first-time-traverser, first-traverser, jonah, whalefall, tyrm, meridiary, seven-witnesses, age-iii, age-ii, great-proliferation, revelation, living-ark]
 ---
@@ -115,3 +115,10 @@ Creator-approved broad direction: see [MP-COS-CONJ-001, Shepherds of Eternity](.
 ## Creator revision: Aioniary's crossing requires Genesis
 
 See [Shepherds of Eternity v0.3](../epic-architecture/shepherds-of-eternity-conjugate-translocation.md) and [Genesis biography v1.11](../../archives/original-meridian-prime/genesis-core-biography.md). Aioniary's proposed conjugate translocation now requires Genesis; its modern location is deep beneath Hydropolis. A local feeding Tyrm beacon and compatible descendant Core may assist navigation but do not independently substitute for Genesis. Ancient Mirror Basin arrival, exact required anchor type, Aioniary's historical access route and return failure remain open. Do not treat contemporary Hydropolis as existing in Age II. No main canon changes.
+
+
+## Creator decision: why the Road of Ancient Giants is necessary
+
+> Agreed
+
+Interpreted as approval of the immediately preceding A+B+E obstacles: A, the Tyrm feeding window that enabled Aioniary's arrival has closed as the animal moves on; B, conjugate translocation to Àæonos cannot safely carry Meridiary as an uncontained matter-origin traveler; E, Aioniary knows of a natural migration route that may lead toward Meridiary's home Age. Aioniary therefore accompanies Meridiary on a physical expedition in Age II rather than simply returning him through an Absconditian port. He has deliberately accepted the risk of this rescue. Exact arrival site, his personal equipment and whether he anticipated the closure are still open. Genesis-class anchorage is necessary for interworld access; the historical Genesis lies beneath the region of future Hydropolis, but Aioniary's exact arrival location is not yet settled. No spacecraft, independently artificial portal, routine matter-antimatter contact, guaranteed return, deterministic loop or arbitrary destination choice. The Tyrms remain wild and the heroes seek natural tunnels preceding their current locations, not repeat ingestion or control of an animal. Preserve the approved encounter with rare Chronovores and the mandatory eventual meetings with the remaining five Witnesses. Aioniary's precise occupation, the proposed chapter/book divisions, damaged-frame rescue, outcome of the expedition, and precise route remain open. See [Shepherds of Eternity v0.8](../epic-architecture/shepherds-of-eternity-conjugate-translocation.md). No main canon changes.
