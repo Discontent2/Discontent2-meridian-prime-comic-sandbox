@@ -1,9 +1,9 @@
 ---
 review_id: MP-TYRM-001
 title: "The Tyrm — Living Ark and Temporal Ecology"
-version: "2.8"
+version: "2.9"
 creator_review: "Eight foundational categories and nine additional developments approved for Proposal II on 2026-12-06"
-date: 2026-12-06
+date: 2026-12-09
 status: "Creator-approved Proposal II development / sandbox / not promoted to canon"
 development_track: "Epic Development Proposal II"
 source_archive: README.md
@@ -12,6 +12,8 @@ tags: [temporal-extinction, mythic-rarity, temporal-mortality, chronal-spyhoppin
 ---
 
 # The Tyrm
+
+**Location revision (2026-12-09):** Original Genesis: Anticlinal Craton, beneath/within the natural Stone Heart. Functional successor: beneath Hydropolis. Earlier contrary location references are superseded; see the final revision.
 ## Living Ark and Temporal Ecology
 
 **Review ID:** MP-TYRM-001 | **Version:** 2.1 | **Status:** Creator-approved for Proposal II development; not main canon.
@@ -509,3 +511,7 @@ See [Genesis biography v1.15](genesis-core-biography.md). One Genesis anchor can
 ## Creator decision: variable anchor interference and abandoned Genesis hazard
 
 See [Genesis biography v1.16](genesis-core-biography.md). Creator agrees with variable interference range with regional implications (C with A practical consequence), and confirms that an abandoned Genesis can cause regional disaster if its permanent nucleus is exposed in an incompatible conjugate environment. Distinguish anchor function, natural potency, structural containment and environmental compatibility. No inevitable countdown, planet-wide destruction, confirmed damage beneath Hydropolis, or attribution of prior catastrophes. Exact range and simultaneous distant operation remain unresolved. Ordinary Tyrm ecology and manufactured Genesis lifecycle remain distinct. No main canon changes.
+
+## Creator revision: location of the original Genesis (2026-12-09)
+
+See [Genesis biography v1.17](genesis-core-biography.md). The original ancestral Meridian Genesis lies abandoned beneath/within the natural Stone Heart in the Anticlinal Craton; the functional successor lies deep beneath Hydropolis. This supersedes earlier original-Genesis-under-Hydropolis placement. Original nucleus containment, deactivation, succession timing and motives remain open; loss of anchor function is distinct from potency and containment failure. Preserve natural Tyrm ecology, variable competing-anchor interference, conditional regional hazard, and necessary qualified Genesis-class anchor for conjugate access. No automatic portal from ordinary descendant Cores; no confirmed Dry Port or main-canon change.
