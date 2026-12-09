@@ -1,8 +1,8 @@
 ---
 review_id: MP-GENESIS-001
 title: "The Genesis Core: Biography of the First Ark"
-version: "1.16"
-date: 2026-12-06
+version: "1.17"
+date: 2026-12-09
 status: "Creator-approved Proposal II direction; implementation details under review; non-canon"
 development_track: "Epic Development Proposal II"
 related: [tyrm-temporal-ecology-concept-review.md, seven-ages-breach-horizons.md]
@@ -12,7 +12,9 @@ tags: [unremembered-world, genesis-core, genesis-spire, celestial-core, exposed-
 # The Genesis Core
 ## Biography of the First Ark
 
-**Review ID:** MP-GENESIS-001 | **Version:** 1.8 | **Scope:** Proposal II only; no main-canon promotion.
+**Current location revision (2026-12-09):** The original Genesis lies beneath/within the natural Stone Heart in the Anticlinal Craton; Hydropolis contains its functional successor. Earlier Hydropolis-origin placement statements below are preserved as superseded development history. See the final creator revision.
+
+**Review ID:** MP-GENESIS-001 | **Version:** 1.17 | **Scope:** Proposal II only; no main-canon promotion.
 
 ### Creator decision, verbatim
 
@@ -226,3 +228,15 @@ Genesis Succession must account for this restriction. Candidate procedures inclu
 Interpret agreement with preceding C interference-range recommendation and its regional practical consequence A: effective interference range varies with anchor condition and conjugate properties; closely situated competing anchors cannot be presumed to furnish reliable simultaneous access. Geographic separation may permit non-overlapping access, but exact distances, overlap conditions, scope across historical branches and feasibility of simultaneous distant operations remain open. No confirmed second Meridian Genesis or Dry Port resolution.
 
 Creator explicitly confirms that an abandoned Genesis can remain hazardous after loss of functional conjugate access. Exposure of its permanent non-shedding nucleus to an incompatible matter/antimatter environment may result in regional catastrophe, particularly under careless or reckless stewardship. Hazard is conditional on incompatible environmental phase and loss of containment, not automatic from abandonment, age, anchor interference or declining potency. A nucleus in a compatible environment does not present the same opposed-phase exposure hazard. Distinguish natural potency decay, conjugate alignment/access, engineered laminate integrity and nucleus/environment compatibility. Do not establish a fixed countdown, inevitable structural degradation, automatic planetary destruction, or practical methods for inducing exposure. Suggested descriptive condition classes: dormant, weathered, compromised and exposed; not mandatory successive stages or established diagnostic criteria. Working mythic name The Forsaken Genesis. The possibility of deliberate abandonment as political leverage remains; no confirmed abandonment, current damage, planned exposure or catastrophe beneath Hydropolis. Normal Genesis succession, retrieval and recrystallization remain available in principle. Prior source-world catastrophe, Age VI Time Wars, A-30 Catastrophic Interaction and Dry Port remain distinct unresolved matters; do not retroactively attribute them to an exposed nucleus without approval. Preserve natural conjugate Tyrm ecology, finite engineered layers with compatible mantle accretion, no ordinary visitor-induced layer consumption, and non-contact containment rules. No main canon changes.
+
+## Creator revision: Original Genesis beneath the Stone Heart (2026-12-09)
+
+> Agreed and let's revise the original Genesis core location
+
+The creator approves the immediately preceding A+D recommendation. This supersedes the earlier placement of the original, biologically ancestral Meridian Genesis beneath Hydropolis. Its first Meridian Prime anchorage and present abandoned location are within the Anticlinal Craton, associated with the Inner Anticline: the original Genesis and its permanent non-shedding conjugate nucleus lie buried beneath or enclosed by the natural mountain-sized Stone Heart / Thunder Egg. The Stone Heart is not identical to the engineered Genesis artifact. Its exact geological relationship to the manufactured laminate and accretion mantle, depth, condition, and extent of custodial knowledge remain open.
+
+Hydropolis retains the functional successor Genesis-class anchor deep beneath the Mirror Basin, and remains the only known legitimate stable matter-side visitation port. This is a replacement artifact, not necessarily the same nucleus or equally ancient; ordinary descendant Cores are not substitutes. The original was abandoned rather than safely retired to Àæonos. The timing, motives (including deliberate Harvester leverage versus other causes), commissioning sequence, present containment integrity and precise means of functional deactivation/isolation remain open. The Craton guards the abandoned original; potential regional danger follows only from loss of containment exposing the nucleus to an incompatible environment. Do not assume imminent catastrophe, fixed countdown, ordinary visitor-induced depletion, or a working second port. Preserve variable interference range, competing-anchor restrictions, natural Tyrm-derived crossing windows and sealed Contact Frames.
+
+Associated favored mythic architecture from the preceding discussion: ancient Aquapolis within the Craton, later migration and cultural inheritance of its name by Hydropolis, and the First Garden within a Hollow Mountain of the Craton. These are development directions; exact geography, population history, succession chronology, relation to the Age IV Exodus + Double Traverse, and the Garden-Born founding tradition require further review. World Works may suspect the Stone Heart's contact potential but faces Craton sovereignty and grave political risk; this is not confirmation of World Works' knowledge or a functional port. Keep the escarpment-side Dry Port/Claw hypothesis separate and unresolved. Do not disclose the Stone Heart's Genesis identity in Book One or public-facing canon; this is protected creator-approved sandbox backstory, not main-canon promotion.
+
+The City That Remembered Tomorrow is the next proposed Chronal adventure in ancient Aquapolis. The city may recover impressions of later Hydropolis and the defended Craton, but provenance, mechanism, branch relationship, setting Age, Chronal's identity and plot remain uncommitted. Meridiary's original warning and homecoming remain central. See [First Traverser](../../epic-development/parable-cards/mp-adv-004-the-one-swallowed-by-time.md) and [Shepherds of Eternity](../../epic-development/epic-architecture/shepherds-of-eternity-conjugate-translocation.md).
