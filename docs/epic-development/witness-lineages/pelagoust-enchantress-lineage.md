@@ -1,7 +1,7 @@
 ---
 development_id: MP-WIT-PEL-001
 title: "Pelagoust — The Enchantress and the Mistress of the Deep"
-version: "0.10"
+version: "0.11"
 status: "Creator-approved composite attribution direction; sandbox only; non-canon"
 tags: [pelagoust, seven-witnesses, enchantress, temptress, hollow-mountain, first-garden, chronovore, medusa, composite-witness, antagonist-lineage, age-iii]
 ---
@@ -104,3 +104,9 @@ Creator requests exploration of a Rome-inspired founding myth for the Anticlinal
 Creator agrees with the preceding A+B+limited C synthesis: Pelagoust remains the actual mother and raises her two Garden-Born offspring within the First Garden; the resident Chronovore provides territorial protection, tolerated proximity and occasional surrogate care, including a possible period of maternal absence/incapacity when the beast's protection helps them survive. Exact care behavior, duration, circumstances, nutrition, and developmental physiology remain open; do not require literal suckling, cross-species nursing, magical control or exclusive animal upbringing. Later Craton legend may compress this shared upbringing into the claim that the two founders were raised by the Chronovore. Mythic twins with historically ambiguous twin status remain a favored possibility, not a confirmed biological fact. Preserve two distinct Garden-Born, the Lost Firstborn, Scattered Children and Last Child, and all established Hollow Mountain events. Park further development of the proposed Children of the World Maw / Romulus and Remus-inspired Craton foundation, founding Age, rivalry, names, fate and civic myth; no main canon changes.
 
 Return active development to MP-ADV-004 The One Swallowed by Time. The protagonist's first encounter with the future Enchantress in Age III ends in their knowing romantic transgression and conception of the firstborn, followed by separate quests. Second actual encounter in the garden remains required but its timing and consequences open. Resume Meridiary's journey after the first encounter: original warning and homecoming still unresolved, Aioniary's younger-life rescue still pending, Aioniary's whereabouts after the Road of Ancient Giants not fixed, four other Witness identities yet to be encountered (Chronal, Solivaran, Umbrielor and favored Hermar candidate). Preserve previous decisions, branching route limitations and no mandatory one-Witness-per-Age structure. No new onward destination or episode approved by this pause request.
+
+## Creator proposal: the Lost Firstborn and the founding migration (2026-12-09)
+
+> Agreed Chronal should pivital in the eventual negotiations to replace the aging original Genesis core. And maybe pelagousts first born leads the Aeonolacertians to the new Hydropolis location?
+
+Creator asks whether Pelagoust and Meridiary's firstborn might lead Aeonolacertians to the new Hydropolis location. Record as an active possibility, not a settled historical event. Preserve her recovery as an egg by an Age VII scientific expedition and foster upbringing, distinct from the Garden-Born pair and Last Child. A possible adult return to an earlier age via a viable natural Tyrm-derived passage would preserve the existing chronology; her relationship with the future Antisapien refugees, foster family, migration route, age, motivations and recognition by biological parents remain open. Distinguish a saurian settlement/migration from Antisapien ancestry transformation and later Hydropolis sovereignty. See [First Traverser](../parable-cards/mp-adv-004-the-one-swallowed-by-time.md). No main-canon change.
