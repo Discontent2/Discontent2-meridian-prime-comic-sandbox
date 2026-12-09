@@ -1,7 +1,7 @@
 ---
 development_id: MP-WIT-PEL-001
 title: "Pelagoust — The Enchantress and the Mistress of the Deep"
-version: "0.1"
+version: "0.2"
 status: "Creator-approved composite attribution direction; sandbox only; non-canon"
 tags: [pelagoust, seven-witnesses, enchantress, temptress, hollow-mountain, first-garden, chronovore, medusa, composite-witness, antagonist-lineage, age-iii]
 ---
@@ -30,3 +30,11 @@ Her dispersed biological offspring may independently contribute stories to Pelag
 
 ## Deferred decisions
 Develop the contrasting oral accounts and symbols, how Pelagoust's lost traditions were transmitted or obscured, the contributions of individual descendants and other independent historical figures, and links to the Age VII expedition. Retain ambiguity about the celestial Pelagoust and the Aeonos/Àæonos origin layer. No main canon changes.
+
+
+## Creator decision: two actual encounters with the Enchantress (A+C)
+
+> A + C
+> Agreed please proceed
+
+Creator explicitly selects A (the Adventurer, before betrayal and stranding) and C (the Mistress of the Garden, during prolonged Hollow Mountain residence). Meridiary meets the same historical woman twice: first in Age III following his return from Age II, before her own expedition into Hollow Mountain; later in his subjective journey during her established garden period. Mutual recognition and contrast between her earlier self and changed circumstances are favored; exact chronology, degree of temporal displacement, encounter outcomes and Aioniary's presence remain open. She contributes to composite Pelagoust and is the second other Witness encountered under the current itinerary, not the original or sole Witness. Do not merge her with Meridiary's intended bride/Hermar or Solivaran. Preserve her independent former lover, jealous companion's subsequent betrayal, injured Chronovore alliance, garden life, later Beast-Keeper and Returning Betrayer episodes, offspring, death and adoption. Meridiary must not inadvertently replace the established Betrayer or Beast-Keeper, and his earlier meeting does not imply foreknowledge of her tragedy. The Woman Who Sought Tomorrow is a proposed working title for the prequel adventure. Three unselected development routes: (A) The Trail of the Sleeping Giants, ecological field expedition using Meridiary's Age II experience to interpret Chronovore traces; (B) The Village of Unfinished Spring, relief expedition in a community experiencing impaired development and a decision between urgent assistance and the search for a remedy; (C) The Map Beneath the Mountain, survey of ancient ecological records and abandoned field sites to locate a living subterranean habitat. Exact original lover's reproductive condition, initial meeting, shared expedition, character flaw and how she learns of Hollow Mountain remain open; no flower-only cure, egg theft, fixed relationship to the later Unfinished Generation or guaranteed fertility outcome. No main canon changes.
