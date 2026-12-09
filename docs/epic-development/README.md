@@ -1,14 +1,16 @@
 ---
 development_id: MP-MYTH-LAB-001
 title: "The Twelve Echoes — Foundational Parable Development"
-version: "0.31"
-date: 2026-12-06
+version: "0.32"
+date: 2026-12-09
 status: "Creator-approved sandbox development direction; individual historical details and final texts remain provisional; non-canon"
 source_sandbox_revision: 687abb9fad9714811a7225e87d7bc402115ca8a1
 source_main_revision: 53948f2703bf2d00640dd9d20b91b2522d43d1a2
 ---
 
 # Meridian Prime Mythopoeia Lab — The Twelve Echoes
+
+**Location revision (2026-12-09):** Original Genesis: Anticlinal Craton, beneath/within the natural Stone Heart. Functional successor: beneath Hydropolis. Earlier contrary location references are superseded; see the final revision.
 
 ## Creator decision
 > I Agree with all your findings
@@ -182,3 +184,7 @@ Creator proposes slower local time within the First Garden: Pelagoust's initial 
 ## Garden-Born shared rearing approved; Craton development parked
 
 [MP-ADV-004 v0.23](parable-cards/mp-adv-004-the-one-swallowed-by-time.md), [Pelagoust lineage v0.10](witness-lineages/pelagoust-enchantress-lineage.md), and [Hollow Mountain hub v0.12](epic-architecture/hollow-mountain-trilogy-and-nest-siblings.md) record approval of maternal upbringing by Pelagoust with Chronovore protection and occasional surrogate care, later remembered as beast-rearing in founding legend. Mythic twins, precise care and Craton foundation remain open. Creator pauses the Craton epic and resumes MP-ADV-004 after the first Pelagoust encounter. No main canon changes.
+
+## Latest creator revision: original Genesis in the Craton (2026-12-09)
+
+[Genesis biography v1.17](../archives/original-meridian-prime/genesis-core-biography.md) supersedes the prior original-Genesis-under-Hydropolis placement. Creator approves original abandoned Genesis buried beneath/within the natural Stone Heart / Thunder Egg of the Anticlinal Craton, with a functional successor Genesis-class anchor beneath Hydropolis. Exact succession chronology, deactivation, containment condition, custody and motives remain open. The Stone Heart's potential contact role does not confirm a functional second port; preserve the escarpment Dry Port/Claw protected mystery. See [Shepherds of Eternity](epic-architecture/shepherds-of-eternity-conjugate-translocation.md), [First Traverser](parable-cards/mp-adv-004-the-one-swallowed-by-time.md) and [Tyrm ecology](../archives/original-meridian-prime/tyrm-temporal-ecology-concept-review.md). Associated favored directions: ancient Aquapolis in the Craton, Hydropolis as cultural successor, First Garden in the Craton, and The City That Remembered Tomorrow as next Chronal adventure; exact historical and narrative implementation open. Sandbox only; no main-canon promotion.
