@@ -1,7 +1,7 @@
 ---
 development_id: MP-MYTH-HM-001
 title: "Hollow Mountain Trilogy and Nest-Siblings Adventure Cycle"
-version: "0.7"
+version: "0.8"
 status: "Creator-approved development directions and indexed story records; sandbox only; non-canon"
 age: III
 tags: [wanderer-cycle, hollow-mountain, first-garden, chronovore, tyrm, chronolith, beast-keeper, enchantress, betrayer, burrow-queen, nest-siblings, chosen-kinship, lost-world, frontier-rescue, monster-route, sanctuary-of-the-last-breath, borrowed-years, mythopoeia, parable, stop-motion]
@@ -72,3 +72,8 @@ Creator approves C+D: Meridiary knows of Pelagoust's commitment, initially resis
 ## Firstborn foundling proposal
 
 Creator proposes Pelagoust deposits her firstborn's egg in a garden nest hoping it may survive, but circumstances force separation. Moses / Greek foundling analogues under consideration. See [MP-ADV-004 v0.18](../parable-cards/mp-adv-004-the-one-swallowed-by-time.md). Exact garden, separation timing, finder, hatching, parent knowledge and reproductive biology remain open. Distinct from the adopted child of the Returning Betrayer. No main canon changes.
+
+
+## Firstborn foundling: approved A+C+D
+
+Creator approves indirect Chronovore nest protection, recovery and physical transport of the egg through a natural Tyrm passage to another Age, and foster upbringing in a civilization historically hostile to Meridiary's people. Female firstborn favored; Sacred Hatchery optional. See [MP-ADV-004 v0.19](../parable-cards/mp-adv-004-the-one-swallowed-by-time.md) and [Pelagoust lineage v0.6](../witness-lineages/pelagoust-enchantress-lineage.md). Destination, discovery, separation, reproductive details and recognition remain open. Distinct from Returning Betrayer's child. No main canon changes.
