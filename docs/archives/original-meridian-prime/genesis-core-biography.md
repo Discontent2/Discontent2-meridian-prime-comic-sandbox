@@ -1,7 +1,7 @@
 ---
 review_id: MP-GENESIS-001
 title: "The Genesis Core: Biography of the First Ark"
-version: "1.17"
+version: "1.18"
 date: 2026-12-09
 status: "Creator-approved Proposal II direction; implementation details under review; non-canon"
 development_track: "Epic Development Proposal II"
@@ -14,7 +14,7 @@ tags: [unremembered-world, genesis-core, genesis-spire, celestial-core, exposed-
 
 **Current location revision (2026-12-09):** The original Genesis lies beneath/within the natural Stone Heart in the Anticlinal Craton; Hydropolis contains its functional successor. Earlier Hydropolis-origin placement statements below are preserved as superseded development history. See the final creator revision.
 
-**Review ID:** MP-GENESIS-001 | **Version:** 1.17 | **Scope:** Proposal II only; no main-canon promotion.
+**Review ID:** MP-GENESIS-001 | **Version:** 1.18 | **Scope:** Proposal II only; no main-canon promotion.
 
 ### Creator decision, verbatim
 
@@ -240,3 +240,9 @@ Hydropolis retains the functional successor Genesis-class anchor deep beneath th
 Associated favored mythic architecture from the preceding discussion: ancient Aquapolis within the Craton, later migration and cultural inheritance of its name by Hydropolis, and the First Garden within a Hollow Mountain of the Craton. These are development directions; exact geography, population history, succession chronology, relation to the Age IV Exodus + Double Traverse, and the Garden-Born founding tradition require further review. World Works may suspect the Stone Heart's contact potential but faces Craton sovereignty and grave political risk; this is not confirmation of World Works' knowledge or a functional port. Keep the escarpment-side Dry Port/Claw hypothesis separate and unresolved. Do not disclose the Stone Heart's Genesis identity in Book One or public-facing canon; this is protected creator-approved sandbox backstory, not main-canon promotion.
 
 The City That Remembered Tomorrow is the next proposed Chronal adventure in ancient Aquapolis. The city may recover impressions of later Hydropolis and the defended Craton, but provenance, mechanism, branch relationship, setting Age, Chronal's identity and plot remain uncommitted. Meridiary's original warning and homecoming remain central. See [First Traverser](../../epic-development/parable-cards/mp-adv-004-the-one-swallowed-by-time.md) and [Shepherds of Eternity](../../epic-development/epic-architecture/shepherds-of-eternity-conjugate-translocation.md).
+
+## Creator decision: Chronal's role in Genesis succession (2026-12-09)
+
+> Agreed Chronal should pivital in the eventual negotiations to replace the aging original Genesis core. And maybe pelagousts first born leads the Aeonolacertians to the new Hydropolis location?
+
+Creator approves declining original Genesis/approaching transition (B+D) as the setting of the next Chronal adventure and makes Chronal pivotal in eventual negotiations to replace the original anchor. Exact negotiation terms, authority, outcome of retirement requests, Harvester motives, replacement date and commissioning procedure remain unresolved. Original abandoned Genesis remains under/within the natural Stone Heart in the Craton; functional successor remains beneath Hydropolis. Creator raises Pelagoust's firstborn as possible leader of the Aeonolacertian migration to the new Hydropolis site. This is a proposal requiring reconciliation with her approved Age VII rescue and upbringing, natural Tyrm travel, and Age IV Exodus + Double Traverse. See [First Traverser](../../epic-development/parable-cards/mp-adv-004-the-one-swallowed-by-time.md). No main-canon change.
