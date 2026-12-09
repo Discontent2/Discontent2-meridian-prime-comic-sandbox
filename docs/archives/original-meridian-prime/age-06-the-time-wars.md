@@ -1,8 +1,8 @@
 ---
 review_id: MP-EPIC-II-AGE-VI-001
 title: "Age VI: The Time Wars"
-version: "0.4"
-date: 2026-12-06
+version: "0.5"
+date: 2026-12-09
 status: "Creator-approved Proposal II direction; detailed war and cosmology mechanics under review; non-canon"
 related: [age-04-convergence.md, age-05-the-age-of-silence.md, seven-ages-breach-horizons.md, tyrm-temporal-ecology-concept-review.md]
 tags: [age-vi, time-wars, accelerationists, conjugate-breach, aeonos, àæonos, absconditians, antisapiens, causal-saturation, proposal-ii]
@@ -103,3 +103,11 @@ Genesis-derived Tyrm lineages and the Cores formed from their remains inherit th
 - How does this history relate to the established A-30 crisis without conflating them?
 
 The aesthetic of resonance machinery, black glass, signal infrastructure and contested tunnels is proposed. No main canon changes.
+
+## Creator direction: combined Antisapien emergence and apparent self-creation (2026-12-09)
+
+> I think a combination makes sense also the timing along with the Antisapiens arrival could historically look like they were a product of absconditian interference essentially they created themselves though?
+
+Creator favors the preceding A+B+C combined fictional biological emergence model: gradual heritable changes associated with long-term conjugate contact in a saurian ancestral population; intensification through a Conjugate Breach in the source history (Age VI favored); subsequent generations developing stable matter-compatible Antisapien phenotypes, potentially with temporal ecology accelerating generational adaptation. Exact mechanism, timing, regional scope, rate and genetics remain open; this is fictional biology, not a real-world evolutionary claim. No instantaneous universal conversion, direct matter-antimatter mixing, or creation of true Àæonos-origin Absconditians. Preserve their independent evolutionary origin.
+
+Creator raises apparent Absconditian creation/interference and Antisapien self-creation as a historical and philosophical interpretation. Ancient Aquapolis's Genesis succession negotiations, arrival of already transformed future Antisapien refugees in Age IV, and migration toward the Mirror Basin may become compressed or misattributed by later histories. The newcomers could participate in founding a receiving-history civilization and conditions that contribute to a local descendant lineage, without causing their own original biological existence. Source history persists; genuine bootstrap loop, deliberate genetic engineering, refugee knowledge of ancestry, exact chronology of local transformation and participation in it remain unselected. Preserve approved Age IV Exodus + Double Traverse, contradictory ancestry traditions, Witnesses' eventual ancestry revelation, withheld Time Wars knowledge and Great Forgetting; the Lost Firstborn's clandestine one-way mission and precise relationship to the refugee expedition remain to be developed. Chronal's pivotal Genesis negotiations, original abandoned anchor at the Craton and functional successor beneath Hydropolis remain intact. No main-canon changes.
