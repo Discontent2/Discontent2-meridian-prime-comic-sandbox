@@ -1,7 +1,7 @@
 ---
 development_id: MP-MYTH-HM-001
 title: "Hollow Mountain Trilogy and Nest-Siblings Adventure Cycle"
-version: "0.4"
+version: "0.5"
 status: "Creator-approved development directions and indexed story records; sandbox only; non-canon"
 age: III
 tags: [wanderer-cycle, hollow-mountain, first-garden, chronovore, tyrm, chronolith, beast-keeper, enchantress, betrayer, burrow-queen, nest-siblings, chosen-kinship, lost-world, frontier-rescue, monster-route, sanctuary-of-the-last-breath, borrowed-years, mythopoeia, parable, stop-motion]
@@ -57,3 +57,8 @@ Creator approved B+C: the Enchantress contributes to the composite Pelagoust ide
 ## Crossover with the First Traverser
 
 Creator selects A+C: Meridiary encounters the same Enchantress before her betrayal and again during her prolonged garden residence. See [MP-ADV-004 v0.15](../parable-cards/mp-adv-004-the-one-swallowed-by-time.md) and [MP-WIT-PEL-001 v0.2](../witness-lineages/pelagoust-enchantress-lineage.md). The first meeting may develop into a standalone prequel adventure (working title The Woman Who Sought Tomorrow); three alternatives remain unselected. All approved trilogy events, distinct characters, reproductive ecology and composite Witness lineage remain intact. No main canon changes.
+
+
+## Firstborn of Meridiary and the future Enchantress
+
+Creator places conception at the end of their first encounter, before Hollow Mountain. Selects C: the future Enchantress remains committed to her original lover but succumbs to her attraction to Meridiary; her transformation begins before betrayal. She believes herself barren, and their firstborn comes to fruition after Meridiary continues his separate quest. Exact developmental mechanism, discovery, parentage revelation and firstborn's later life remain open. The child is distinct from the focal adopted child fathered by the Returning Betrayer. See [MP-ADV-004 v0.16](../parable-cards/mp-adv-004-the-one-swallowed-by-time.md) and [MP-WIT-PEL-001 v0.3](../witness-lineages/pelagoust-enchantress-lineage.md). Preserve all established trilogy outcomes. No main canon changes.
