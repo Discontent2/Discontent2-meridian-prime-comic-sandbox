@@ -1,7 +1,7 @@
 ---
 development_id: MP-MYTH-LAB-001
 title: "The Twelve Echoes — Foundational Parable Development"
-version: "0.28"
+version: "0.29"
 date: 2026-12-06
 status: "Creator-approved sandbox development direction; individual historical details and final texts remain provisional; non-canon"
 source_sandbox_revision: 687abb9fad9714811a7225e87d7bc402115ca8a1
@@ -167,3 +167,8 @@ Creator proposes alternating manufactured matter/antimatter crystalline layers w
 ## The Garden Outside the Years
 
 Creator proposes slower local time within the First Garden: Pelagoust's initial short stay corresponds to a longer interval outside, discovered upon her initial departure. See [MP-ADV-004 v0.20](parable-cards/mp-adv-004-the-one-swallowed-by-time.md), [Pelagoust lineage v0.7](witness-lineages/pelagoust-enchantress-lineage.md) and [Hollow Mountain hub v0.9](epic-architecture/hollow-mountain-trilogy-and-nest-siblings.md). Exact ratio, cause, firstborn separation, and proposed Age VII scientific rescue remain open. Preserve previously approved egg passage unless revised. Sandbox only.
+
+
+## The Mother of Generations: approved garden sovereignty and scattered eggs
+
+[MP-ADV-004 v0.21](parable-cards/mp-adv-004-the-one-swallowed-by-time.md), [Pelagoust lineage v0.8](witness-lineages/pelagoust-enchantress-lineage.md) and [Hollow Mountain hub v0.10](epic-architecture/hollow-mountain-trilogy-and-nest-siblings.md) record creator approval of the initial garden departure, loss of firstborn egg to an Age VII scientific rescue during her absence, possessive garden guardianship, subsequent external egg deposition and repeated return, variable historical separation and eventual physiological dependence. Lost Firstborn, Scattered Children and Last Child remain distinct; Garden-Born minority is an active proposal awaiting decision. Exact reproductive mechanism, expedition, foster culture, ratios and sibling identities remain open. Sandbox only.
