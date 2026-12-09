@@ -1,7 +1,7 @@
 ---
 development_id: MP-MYTH-LAB-001
 title: "The Twelve Echoes — Foundational Parable Development"
-version: "0.23"
+version: "0.24"
 date: 2026-12-06
 status: "Creator-approved sandbox development direction; individual historical details and final texts remain provisional; non-canon"
 source_sandbox_revision: 687abb9fad9714811a7225e87d7bc402115ca8a1
@@ -142,3 +142,8 @@ Creator proposes alternating manufactured matter/antimatter crystalline layers w
 ## Two Pelagoust encounters and proposed prequel
 
 [MP-ADV-004 v0.15](parable-cards/mp-adv-004-the-one-swallowed-by-time.md), [MP-WIT-PEL-001 v0.2](witness-lineages/pelagoust-enchantress-lineage.md) and [Hollow Mountain hub v0.4](epic-architecture/hollow-mountain-trilogy-and-nest-siblings.md) record creator approval of A+C: Meridiary meets the future Enchantress before her betrayal and again during her garden residence. The Woman Who Sought Tomorrow prequel, with three proposed adventure routes, remains under development. Preserve the trilogy and remaining Witness encounters. Sandbox only.
+
+
+## The first transgression and firstborn
+
+[MP-ADV-004 v0.16](parable-cards/mp-adv-004-the-one-swallowed-by-time.md), [Pelagoust lineage v0.3](witness-lineages/pelagoust-enchantress-lineage.md), [Hollow Mountain hub v0.5](epic-architecture/hollow-mountain-trilogy-and-nest-siblings.md) and [MP-ADV-001 v0.19](parable-cards/mp-adv-001-seven-trials-of-the-hollow-mountain.md) record creator selection C: still committed to her original lover, the future Enchantress becomes romantically involved with Meridiary at the close of their first adventure before Hollow Mountain, conceiving their firstborn who comes to fruition after his departure. Exact development, knowledge and later revelation open. No main canon promotion.
