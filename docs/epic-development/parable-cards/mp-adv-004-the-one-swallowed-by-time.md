@@ -1,7 +1,7 @@
 ---
 story_id: MP-ADV-004
 title: "The One Swallowed by Time"
-version: "0.13"
+version: "0.14"
 status: "Creator-approved Age III to Age II crossing, obligation-avoidance hunt, unwanted marriage, refused warning and required six Witness encounters; other implementation under development; sandbox only; non-canon"
 tags: [first-time-traverser, first-traverser, jonah, whalefall, tyrm, meridiary, seven-witnesses, age-iii, age-ii, great-proliferation, revelation, living-ark]
 ---
@@ -122,3 +122,10 @@ See [Shepherds of Eternity v0.3](../epic-architecture/shepherds-of-eternity-conj
 > Agreed
 
 Interpreted as approval of the immediately preceding A+B+E obstacles: A, the Tyrm feeding window that enabled Aioniary's arrival has closed as the animal moves on; B, conjugate translocation to Àæonos cannot safely carry Meridiary as an uncontained matter-origin traveler; E, Aioniary knows of a natural migration route that may lead toward Meridiary's home Age. Aioniary therefore accompanies Meridiary on a physical expedition in Age II rather than simply returning him through an Absconditian port. He has deliberately accepted the risk of this rescue. Exact arrival site, his personal equipment and whether he anticipated the closure are still open. Genesis-class anchorage is necessary for interworld access; the historical Genesis lies beneath the region of future Hydropolis, but Aioniary's exact arrival location is not yet settled. No spacecraft, independently artificial portal, routine matter-antimatter contact, guaranteed return, deterministic loop or arbitrary destination choice. The Tyrms remain wild and the heroes seek natural tunnels preceding their current locations, not repeat ingestion or control of an animal. Preserve the approved encounter with rare Chronovores and the mandatory eventual meetings with the remaining five Witnesses. Aioniary's precise occupation, the proposed chapter/book divisions, damaged-frame rescue, outcome of the expedition, and precise route remain open. See [Shepherds of Eternity v0.8](../epic-architecture/shepherds-of-eternity-conjugate-translocation.md). No main canon changes.
+
+
+## Creator decision: the Road of Ancient Giants itinerary and return to Age III
+
+> I agree with your suggestions
+
+Interpreted as approval of the immediately preceding recommended B → A → C → E encounter sequence: (B) The Forgotten People, an encounter with early Aeonolacertians with Aioniary mediating the language barrier; (A) The Valley of Fallen Giants, a Tyrmfall ecosystem in which Aioniary teaches the distinction between recent remains and ancient mineralized Cores; (C) The Hunting Grounds of the Chronovore, a rare predator stalking a Tyrm during its vulnerable Long Dream and a dangerous passage through its territory; (E) The Passage of No Return, a deteriorating naturally excavated temporal tunnel that the two decide to risk. D (The First Anchorage, direct encounter with Genesis) is deferred for a later revelation, not discarded. Meridiary and Aioniary have complementary practical survival and scientific skills; no universal translator, precise migration forecast, domesticated Tyrm, repeat ingestion, or guaranteed navigation. Exact ancestor discovery, geology, encounter outcomes, passage conditions and travel duration remain open. The approved destination is Age III: Revelation, outside Meridiary's original home region; the exact historical offset and branch, whether he can still fulfill his original warning in the relevant continuity, and Aioniary's subsequent whereabouts remain open. The Enchantress of Hollow Mountain is the favored potential next actual Witness encounter (a contributor to composite Pelagoust), not yet fixed to a particular episode, life stage or outcome. Preserve all existing Hollow Mountain trilogy events, the independent intended bride / possible Hermar contribution, reciprocal Aioniary rescue and required encounters with all other Witnesses. No main canon changes.
