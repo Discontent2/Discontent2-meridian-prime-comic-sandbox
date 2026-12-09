@@ -1,7 +1,7 @@
 ---
 development_id: MP-MYTH-HM-001
 title: "Hollow Mountain Trilogy and Nest-Siblings Adventure Cycle"
-version: "0.8"
+version: "0.9"
 status: "Creator-approved development directions and indexed story records; sandbox only; non-canon"
 age: III
 tags: [wanderer-cycle, hollow-mountain, first-garden, chronovore, tyrm, chronolith, beast-keeper, enchantress, betrayer, burrow-queen, nest-siblings, chosen-kinship, lost-world, frontier-rescue, monster-route, sanctuary-of-the-last-breath, borrowed-years, mythopoeia, parable, stop-motion]
@@ -77,3 +77,10 @@ Creator proposes Pelagoust deposits her firstborn's egg in a garden nest hoping 
 ## Firstborn foundling: approved A+C+D
 
 Creator approves indirect Chronovore nest protection, recovery and physical transport of the egg through a natural Tyrm passage to another Age, and foster upbringing in a civilization historically hostile to Meridiary's people. Female firstborn favored; Sacred Hatchery optional. See [MP-ADV-004 v0.19](../parable-cards/mp-adv-004-the-one-swallowed-by-time.md) and [Pelagoust lineage v0.6](../witness-lineages/pelagoust-enchantress-lineage.md). Destination, discovery, separation, reproductive details and recognition remain open. Distinct from Returning Betrayer's child. No main canon changes.
+
+
+## Creator proposal: the First Garden's relative time and first departure
+
+> I think the garden experiences time dilation that's one of the reasons the enchantress spent so much time there when she left she noticed how much time had passed in her short initial stint there?
+
+Creator proposes a localized slow-time environment in the garden relative to the surrounding world. During her first residence, Pelagoust experiences a comparatively short interval; upon initially leaving she discovers substantially more time elapsed outside. This may motivate her return and extended residence, as the world and relationships she remembers have changed. Distinguish relative environmental time, temperature-dependent Chronovore egg dormancy/acceleration, and acquired biological temporal effects from prolonged egg proximity. Slow time alone does not guarantee embryo viability, immortality, permanent dormancy, or a fixed ratio; cause, boundary, stability, duration and local versus external chronology remain open. Preserve hopeful deposition of firstborn egg and forced separation; her initial departure is a candidate explanation for the separation, not yet the selected event. Timing of firstborn deposition, retrieval and her return to the garden relative to betrayal and later established episodes remain unresolved. Age VII scientific naturalist expedition and adoptive couple A+D are favored proposals pending commitment, superseding earlier preferred carrier options only if approved. If the nest survives into Age VII through slow local time, direct discovery in the later historical period is a new alternative to the previously approved egg transport through a natural Tyrm passage; retain that prior decision unless explicitly revised. No automatic historical travel merely by crossing the dilation boundary; subjective time advances. Preserve former beloved's survival and eventual relationship with Returning Betrayer, later Beast-Keeper and Returning Betrayer episodes, the distinct adopted child, final departure after Chronovore migration, fatal temporal pathology, and all established trilogy outcomes. No main canon changes.
