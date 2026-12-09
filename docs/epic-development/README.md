@@ -1,7 +1,7 @@
 ---
 development_id: MP-MYTH-LAB-001
 title: "The Twelve Echoes — Foundational Parable Development"
-version: "0.22"
+version: "0.23"
 date: 2026-12-06
 status: "Creator-approved sandbox development direction; individual historical details and final texts remain provisional; non-canon"
 source_sandbox_revision: 687abb9fad9714811a7225e87d7bc402115ca8a1
@@ -137,3 +137,8 @@ Creator proposes alternating manufactured matter/antimatter crystalline layers w
 ## Road of Ancient Giants: approved itinerary and destination
 
 [MP-ADV-004 v0.14](parable-cards/mp-adv-004-the-one-swallowed-by-time.md) records creator approval of B → A → C → E (Forgotten People, Valley of Fallen Giants, Chronovore hunting grounds, deteriorating natural passage) and return to Age III away from the original home region. First Anchorage / Genesis revelation deferred; Enchantress as a potential Pelagoust encounter favored, timing and circumstances open. Preserve Hollow Mountain trilogy and all outstanding route, warning, relationship and Witness decisions. Sandbox only.
+
+
+## Two Pelagoust encounters and proposed prequel
+
+[MP-ADV-004 v0.15](parable-cards/mp-adv-004-the-one-swallowed-by-time.md), [MP-WIT-PEL-001 v0.2](witness-lineages/pelagoust-enchantress-lineage.md) and [Hollow Mountain hub v0.4](epic-architecture/hollow-mountain-trilogy-and-nest-siblings.md) record creator approval of A+C: Meridiary meets the future Enchantress before her betrayal and again during her garden residence. The Woman Who Sought Tomorrow prequel, with three proposed adventure routes, remains under development. Preserve the trilogy and remaining Witness encounters. Sandbox only.
