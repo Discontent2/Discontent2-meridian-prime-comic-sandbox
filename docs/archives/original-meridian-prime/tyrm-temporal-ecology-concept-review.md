@@ -1,7 +1,7 @@
 ---
 review_id: MP-TYRM-001
 title: "The Tyrm — Living Ark and Temporal Ecology"
-version: "2.7"
+version: "2.8"
 creator_review: "Eight foundational categories and nine additional developments approved for Proposal II on 2026-12-06"
 date: 2026-12-06
 status: "Creator-approved Proposal II development / sandbox / not promoted to canon"
@@ -504,3 +504,8 @@ See [Genesis biography v1.14](genesis-core-biography.md). Creator permits replac
 ## Creator decision: competing Genesis anchors (C only)
 
 See [Genesis biography v1.15](genesis-core-biography.md). One Genesis anchor can yield a functional access point; two in close proximity can cancel usable conjugate access or produce unreliable crossings. Competing anchors, not a cooperative resonance model, is selected. Exact range, global versus regional exclusivity, conditions, and failures remain open. Cancellation does not imply annihilation or destruction of Tyrm ecology. Single-anchor access still depends on natural Tyrm-derived opportunities. Normal replacement and coercive dual anchorage must respect this constraint. No second Meridian Genesis or Dry Port resolution is established. No main canon changes.
+
+
+## Creator decision: variable anchor interference and abandoned Genesis hazard
+
+See [Genesis biography v1.16](genesis-core-biography.md). Creator agrees with variable interference range with regional implications (C with A practical consequence), and confirms that an abandoned Genesis can cause regional disaster if its permanent nucleus is exposed in an incompatible conjugate environment. Distinguish anchor function, natural potency, structural containment and environmental compatibility. No inevitable countdown, planet-wide destruction, confirmed damage beneath Hydropolis, or attribution of prior catastrophes. Exact range and simultaneous distant operation remain unresolved. Ordinary Tyrm ecology and manufactured Genesis lifecycle remain distinct. No main canon changes.
