@@ -1,7 +1,7 @@
 ---
 development_id: MP-MYTH-HM-001
 title: "Hollow Mountain Trilogy and Nest-Siblings Adventure Cycle"
-version: "0.3"
+version: "0.4"
 status: "Creator-approved development directions and indexed story records; sandbox only; non-canon"
 age: III
 tags: [wanderer-cycle, hollow-mountain, first-garden, chronovore, tyrm, chronolith, beast-keeper, enchantress, betrayer, burrow-queen, nest-siblings, chosen-kinship, lost-world, frontier-rescue, monster-route, sanctuary-of-the-last-breath, borrowed-years, mythopoeia, parable, stop-motion]
@@ -52,3 +52,8 @@ Creator-approved A+B+C (see MP-ADV-003 v0.8): the Enchantress has multiple biolo
 
 ## Approved composite Witness association
 Creator approved B+C: the Enchantress contributes to the composite Pelagoust identity and remains a distinct Medusa-like antagonist in other traditions. See [MP-WIT-PEL-001](../witness-lineages/pelagoust-enchantress-lineage.md). Her death and all established trilogy events remain intact; neither direct identity with Age VII Pelagoust nor any specific descendant attribution is established. No main canon changes.
+
+
+## Crossover with the First Traverser
+
+Creator selects A+C: Meridiary encounters the same Enchantress before her betrayal and again during her prolonged garden residence. See [MP-ADV-004 v0.15](../parable-cards/mp-adv-004-the-one-swallowed-by-time.md) and [MP-WIT-PEL-001 v0.2](../witness-lineages/pelagoust-enchantress-lineage.md). The first meeting may develop into a standalone prequel adventure (working title The Woman Who Sought Tomorrow); three alternatives remain unselected. All approved trilogy events, distinct characters, reproductive ecology and composite Witness lineage remain intact. No main canon changes.
