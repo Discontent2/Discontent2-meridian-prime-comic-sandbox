@@ -1,7 +1,7 @@
 ---
 story_id: MP-ADV-001
 title: "The Seven Trials of the Hollow Mountain"
-version: "0.18"
+version: "0.19"
 date: 2026-12-06
 status: "Creator-approved quest, protagonist, dual temptation, Enchantress, guardian creature and fertility/life-cycle crisis directions; details under development; sandbox only; non-canon"
 related: [../epic-architecture/mythic-adventure-cycle.md, ../README.md]
@@ -114,3 +114,8 @@ Approves all four proposed outcomes: (A) the Beast-Keeper and his beloved remain
 > I agree with your suggestion
 
 Approves C+E (fatal temporal pathology due to prolonged egg exposure, and departure after the Chronovore abandons the mountain, followed by the Enchantress's death during her journey with her child). Develop in [The Child of the Sleeping Mountain](mp-adv-002-the-child-of-the-sleeping-mountain.md), a separate adventure linked by the child's eventual adoption. Exact pathology, migration trigger, egg recovery, death and adoption logistics remain open. No main canon changes.
+
+
+## Prequel continuity: the Enchantress's first transgression
+
+Creator selects C: before the Hollow Mountain expedition, while still committed to her original beloved, the future Enchantress has a romantic encounter with Meridiary at the end of their first shared adventure. She believes herself barren but conceives their firstborn, whose development comes to fruition after Meridiary's departure. This is an early step in her transformation; it neither replaces nor excuses the subsequent betrayal. The Beast-Keeper's later refusal provides a deliberate contrast. Exact knowledge, reproductive mechanism, original lover's awareness, and parentage revelation remain open. Preserve the Returning Betrayer's distinct child and all established outcomes. See [MP-ADV-004 v0.16](mp-adv-004-the-one-swallowed-by-time.md). No main canon changes.
