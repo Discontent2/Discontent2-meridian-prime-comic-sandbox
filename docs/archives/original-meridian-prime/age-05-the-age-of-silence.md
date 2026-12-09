@@ -1,8 +1,8 @@
 ---
 review_id: MP-EPIC-II-AGE-V-001
 title: "Age V: The Age of Silence"
-version: "0.1"
-date: 2026-12-06
+version: "0.2"
+date: 2026-12-09
 status: "Creator-approved Proposal II direction; detailed breach, institutions and chronology under review; non-canon"
 related: [age-04-convergence.md, seven-ages-breach-horizons.md, tyrm-temporal-ecology-concept-review.md]
 tags: [age-v, age-of-silence, great-forgetting, knowledge-sequestration, broken-network, forbidden-breach, severance, time-wars, proposal-ii]
@@ -63,3 +63,11 @@ Earlier Age V Ash and Age VI Drowned assignments are superseded as the primary a
 - Which surviving records and techniques enable the Seven Witnesses to reconstruct earlier ages?
 
 The four explicitly deferred Age III tasks remain preserved in its own dossier. No main canon changes.
+
+## Creator decision: Unwitnessed Influence and the seeds of the Age of Silence (2026-12-09)
+
+> Agreed. Is this the begging of the age of silence?
+
+Creator agrees with preceding development of the Doctrine of Unwitnessed Influence (working name) and favored B+C+D character progression for the Lost Firstborn: a reluctant deceiver who struggles with the ethical cost of concealment, whose discovery of her biological parentage threatens her mission's discipline, and who eventually questions/rejects its doctrine. Exact discovery, disclosure, timing, consequences and individual choices remain open. Operational principles: concealment of temporal origin unless necessary, indirect cultivation of opportunities rather than overt dictation, discretionary disclosure, attempted preservation of local autonomy, and acceptance of irreversible consequences. These are an in-world strategic/ethical doctrine, not a physical law or guarantee of free will or predictable history. Source history persists and interventions can diverge.
+
+Creator asks whether this is the beginning of the Age of Silence. Distinguish ideological origins in late Age III/early Age IV (exact placement of the advance expedition open) from the formal Age V horizon. The clandestine mission's secrecy rationale is a favored precursor to the refugee policy of withholding Time Wars knowledge; its subsequent institutionalization may contribute to distrust, knowledge monopolization and the Great Forgetting. Do not make the Lost Firstborn solely responsible, equate all necessary discretion with oppression, or establish specific institutions or a single chain of transmission without further approval. Preserve the existing Age V Broken Network + Forbidden Breach event: a significant natural Tyrm breach exposes access to sequestered knowledge and compromises the network; authorities' attempts to suppress access contribute to collapse, isolating populations, records and specialists. This defines Age V, not the initial secret mission or Genesis succession. Preserve Age IV Exodus + Double Traverse as its own defining horizon, Age VI Time Wars, Age VII Reawakening, independent historical branches, and Chronal's pivotal negotiations. The contrast between Chronal's preservation of knowledge and Umbrielor's associations with concealed or inaccessible knowledge remains a thematic direction, not an assignment of personal culpability or a confirmed identity for Umbrielor. No main-canon changes.
