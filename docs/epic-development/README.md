@@ -1,7 +1,7 @@
 ---
 development_id: MP-MYTH-LAB-001
 title: "The Twelve Echoes — Foundational Parable Development"
-version: "0.19"
+version: "0.20"
 date: 2026-12-06
 status: "Creator-approved sandbox development direction; individual historical details and final texts remain provisional; non-canon"
 source_sandbox_revision: 687abb9fad9714811a7225e87d7bc402115ca8a1
@@ -122,3 +122,8 @@ Creator proposes alternating manufactured matter/antimatter crystalline layers w
 ## Competing Genesis anchors
 
 [Genesis v1.15](../archives/original-meridian-prime/genesis-core-biography.md), [Shepherds of Eternity v0.7](epic-architecture/shepherds-of-eternity-conjugate-translocation.md), and [Tyrm ecology v2.7](../archives/original-meridian-prime/tyrm-temporal-ecology-concept-review.md) record creator selection of C only: one functional Genesis anchor; close-proximity competition causes cancellation or unreliable access. Working Genesis Interference Principle. Local versus planet-wide exclusivity, interference range and succession safeguards remain open. No confirmed second Genesis, Dry Port resolution, or main canon promotion.
+
+
+## The Forsaken Genesis
+
+[Genesis v1.16](../archives/original-meridian-prime/genesis-core-biography.md), [Shepherds of Eternity v0.8](epic-architecture/shepherds-of-eternity-conjugate-translocation.md), and [Tyrm ecology v2.8](../archives/original-meridian-prime/tyrm-temporal-ecology-concept-review.md) record variable competing-anchor interference range with regional implications, and the confirmed conditional regional hazard of an abandoned Genesis whose non-shedding nucleus becomes exposed in an incompatible environment. Functional access and physical safety are independent. Exact interference range, current condition beneath Hydropolis, second Genesis, Dry Port and prior catastrophe attribution remain unresolved. Sandbox only.
