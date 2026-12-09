@@ -1,7 +1,7 @@
 ---
 development_id: MP-MYTH-LAB-001
 title: "The Twelve Echoes — Foundational Parable Development"
-version: "0.25"
+version: "0.26"
 date: 2026-12-06
 status: "Creator-approved sandbox development direction; individual historical details and final texts remain provisional; non-canon"
 source_sandbox_revision: 687abb9fad9714811a7225e87d7bc402115ca8a1
@@ -152,3 +152,8 @@ Creator proposes alternating manufactured matter/antimatter crystalline layers w
 ## Meridiary's knowing first transgression
 
 [MP-ADV-004 v0.17](parable-cards/mp-adv-004-the-one-swallowed-by-time.md), [Pelagoust lineage v0.4](witness-lineages/pelagoust-enchantress-lineage.md), [Hollow Mountain hub v0.6](epic-architecture/hollow-mountain-trilogy-and-nest-siblings.md) and [MP-ADV-001 v0.20](parable-cards/mp-adv-001-seven-trials-of-the-hollow-mountain.md) record C+D: Meridiary knows of her commitment, initially resists, then participates in infidelity. Firstborn development, disclosure and reunion circumstances remain open. Sandbox only.
+
+
+## Firstborn foundling direction
+
+[MP-ADV-004 v0.18](parable-cards/mp-adv-004-the-one-swallowed-by-time.md), [Pelagoust lineage v0.5](witness-lineages/pelagoust-enchantress-lineage.md) and [Hollow Mountain hub v0.7](epic-architecture/hollow-mountain-trilogy-and-nest-siblings.md) preserve creator proposal: hopeful placement of firstborn egg in a garden nest, forced separation, and possible Moses/Greek foundling mythology. Species reproductive details and rescue/recognition remain open. Sandbox only.
