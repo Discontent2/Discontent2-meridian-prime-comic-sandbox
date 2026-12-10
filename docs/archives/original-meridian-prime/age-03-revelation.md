@@ -1,7 +1,7 @@
 ---
 review_id: MP-EPIC-II-AGE-III-001
 title: "Age III: Revelation / Age of Iron"
-version: "0.1"
+version: "0.2"
 date: 2026-12-06
 status: "Creator-approved Proposal II direction; detailed civilization and breach design deferred; non-canon"
 related: [age-02-the-great-proliferation.md, tyrm-temporal-ecology-concept-review.md, seven-ages-breach-horizons.md]
@@ -60,3 +60,13 @@ These four tasks are intentionally deferred until later discussion. Potential id
 Age III contributes revelation and intelligent agency to the Seven Ages. Age IV and later directions remain separate proposals.
 
 No main canon changes.
+
+## Creator decision: rare sclerite armor and Meridiary's wearable history (2026-12-10)
+
+> Agreed and approved the protagonist armor would tell of ages past in its markings
+
+Creator approves the preceding sclerite scarcity, grades, prestige, early Age III warrior tradition and Meridiary armor progression. Usable sclerite is exceptionally rare even during the Great Proliferation: individual plate renewal is infrequent rather than wholesale molting, lost plates often remain inaccessible in subterranean passages, Tyrmfall decomposers/scavengers consume or degrade exposed material, and many recovered specimens are fractured, weathered or altered beyond armor-grade use. Exact rates and engineering properties remain open. Working cultural quality grades: I Bone Shard (calendars, small inscriptions/ornaments), II Keeper's Plate (intact ceremonial objects, tools, larger records), III War Sclerite (structurally suitable for armor), IV Crown Sclerite (exceptional structural quality, coloration or provenance). These are cultural classifications of quality and utility, not separate biological materials or necessarily formal Age II terminology. Sclerite ornaments, calendars, tools, bracers and breastplates can convey differing forms of responsibility, achievement, inheritance or prestige; a complete suit of genuine sclerite armor confers legendary heroic status. Ownership does not automatically prove virtue, rank or political authority. High-quality material is favored to offer exceptional abrasion resistance, high penetration and heat resistance, favorable protection-to-weight and flexibility in articulated assemblies; no quantified performance, invulnerability, active temporal shielding or time control. Preserve weak residual signatures and potential microscopic natural record, distinct from intentionally carved testimony.
+
+Approved working Age III warrior tradition (Sclerite Knights provisional name): individuals accumulate plates through extraordinary achievements, expeditions, inheritance and gifts of grateful communities. Heirloom suits may contain pieces from several Tyrms and generations; exact institutions, ranks, rites, locations and access to craftsmen remain open. No requirement to kill Tyrms for material. Bone Keepers remain a distinct decentralized record tradition; no automatic shared institution or military role.
+
+Meridiary's approved visual progression: initially his Bone Calendar is his sole sclerite possession; he acquires separate armor pieces over the course of the epic, eventually assembling a complete legendary suit. Creator explicitly directs that his armor's markings tell of Ages past. Treat its engraved/inscribed history as a wearable chronicle of his Traverse, informed by the Bone Keepers' commitment to preserving witnessed observations and honestly attributed testimony. Individual plates may carry different histories, signs of provenance, achievements and events; precise inscriptions, notation, acquisition sequence, allocation of pieces to Ages or Witnesses, craftsmen, when the suit is completed and its ultimate fate remain open. Do not assume one plate per Age or Witness, actual physical travel to dream-only Age I, a literal record of every event, self-writing armor, or automatic access to a plate's latent temporal information. Distinguish old material's provenance from Meridiary's own lifetime and receiving/source historical branches. Preserve his original geological warning and homecoming, Aioniary reciprocal rescue, all six actual Witness encounters, and existing Aquapolis adventure sequence. No main-canon changes.
