@@ -1,7 +1,7 @@
 ---
 review_id: MP-EPIC-II-AGE-II-001
 title: "Age II: The Great Proliferation / The Age of Giants"
-version: "0.3"
+version: "0.4"
 date: 2026-12-06
 status: "Creator-approved Proposal II direction; detailed chronology, ecology and species relationships under review; non-canon"
 related: [age-01-the-unremembered-world.md, genesis-core-biography.md, tyrm-temporal-ecology-concept-review.md, seven-ages-breach-horizons.md]
@@ -75,3 +75,11 @@ The transition from Tyrm proliferation to rarity is a natural ecological process
 No main canon changes.
 
 [Age I](age-01-the-unremembered-world.md) · [Genesis biography](genesis-core-biography.md) · [Tyrm ecology](tyrm-temporal-ecology-concept-review.md) · [Seven Ages](seven-ages-breach-horizons.md)
+
+## Creator decision: the Bone Calendar and Bone Keeper initiation (2026-12-10)
+
+Creator approves the preceding Bone Calendar and ceremonial development, including the explicit revision that Meridiary is permitted to copy an existing calendar rather than remove the original. A keeper trains him to interpret observations, reproduce marks faithfully and determine when a new mark is justified. Favored observational content A+D+F: recurring Tyrm migrations, intervals from precursory signs to activity/breach, and accumulated generational observations. Early pressure/heat/rhythm observations may anticipate the later formal Age-Signs; no precise predictive equations or reliable branch identification. The calendar helps Meridiary and Aioniary seek their departure passage, and Meridiary contributes his own independently justified observation. Exact notation, calendar name, and particular route remain open.
+
+Approved Bone Keeper initiation: observation, supervised copying, vigil, visionary ceremony (working name Rite of the Many Shadows), and independently warranted first inscription. Keepers preserve collective observations and warn communities of danger. Favored ceremonial organism B+C: a fictional psychoactive fungal/lichen-like organism associated with Tyrmfall remains, inspired by DMT-associated visionary experience, not terrestrial DMT or a real-world practice replicated verbatim. Exact taxonomy, ecological niche and fictional biology remain open. Visions vary, Meridiary's prior ingestion/traversal may influence his experience, and rare comparable experiences may survive in oral tradition (B+C+D). During ceremony he perceives overlapping shadows/versions of the calendar, initially identical and then differing in marks, with interference-like patterns as they overlap. Double-slit inspiration is metaphorical, not discovery of quantum mechanics, proof of parallel histories, conscious collapse of history, or a reliable alternate-history access method. Spiritual, biological and possible residual temporal interpretations remain unresolved. Aioniary may be intrigued but cannot verify the vision. The keeper's maxim 'The bone remembers what was witnessed. The shadows remember what might have been. Carve only what you know.' is approved working tradition; visions are not recorded as observed data. Preserve the artifact as a passive observational record rather than a supernatural device. Creator's new question about Tyrm bone versus protective armor inspired by Chrysomallon squamiferum is a material-development proposal under discussion, not a locked anatomical/material decision; prior ordinary animal bone design remains subject to this review. Preserve established lithozooid-secreted articulated armor, Tyrmfall/Core distinction, Age II journey and warning obligation.
+
+No main-canon changes.
