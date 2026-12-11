@@ -256,3 +256,7 @@ Both songs are ordinary underground recordings in the proposed artist continuity
 ## Search aliases
 
 Tenet's mother, Tenets mom, Tenet Noctsid mother, Sable Sail, Sable Venn (superseded provisional name), Private Transmission, False Intimacy, Lodestar underground music, Lodestar discotheque, The Cereus, The Afterimage (superseded provisional venue), Night Bloom Records, Residual Pop, Spire Tapes, Mother Song, Song Before the Singer.
+
+## Creator decision: Violet Vein relationship (2026-12-11)
+
+Author-only sandbox development: Sable Sail discovers Violet Vein through an anonymously submitted recording, recognizes its artistic potential, and over time develops a friendship with the artist based on discretion and mutual respect. Sable is entrusted with the artist's real identity and protects that confidence. See [Violet Vein artist master](violet-vein.md) for restricted identity and narrative guardrails. Do not assume Sable knows the artist's restricted medical history or tells Tenet. The exact discovery, signing, chronology and ownership of Night Bloom Records remain open. Preserve Sable's independent recording career and retirement from live performance/DJing. Creator approval: "I agree with your suggestions." No main-canon changes.
