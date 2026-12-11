@@ -32,3 +32,7 @@ Boutique underground label associated with The Cereus; hypnagogic pop, lo-fi psy
 ## Search aliases
 
 Night Bloom Records, Sable Sail, Tenet's mother, The Cereus, Lodestar music, underground label, Private Transmission, False Intimacy, Residual Pop.
+
+## Roster expansion (2026-12-11)
+
+Creator-approved sandbox artist: [Violet Vein](../collectives/violet-vein.md), experimental electronic vocalist/producer, Oneiric Goth / Nautwave crossover, original Nordic-accented vocal identity. First documented additional artist beyond Sable Sail. Proposed song development: The Walls Know My Name and Under My Skin; no confirmed release or live residency. Public identity, label ownership and signing circumstances remain open. Artist profile contains author-only development; do not disclose it in in-world publicity.
