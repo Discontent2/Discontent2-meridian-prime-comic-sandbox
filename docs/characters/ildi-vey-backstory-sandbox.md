@@ -517,3 +517,7 @@ These are now allowed restricted-development questions:
 ## Restricted creative development: Violet Vein (2026-12-11)
 
 Creator selected Option B ("I like Option B"): Ildi Vey has a secret recording identity, Violet Vein, associated with Night Bloom Records. See [artist master](../music/collectives/violet-vein.md). Approved sandbox development only, no main-canon promotion. Maintain early Book One reveal discipline and Ildi's technical identity. No automatic public disclosure, live performance history, knowledge by Sable Sail or Tenet, or literal autobiographical interpretation of lyrics. Exact career chronology and identity access remain open. Nordic-accented singing is a production direction; Ildi's speaking accent and ancestry are not established by this decision.
+
+## Creator decision: Violet Vein confidence and Book One beat (2026-12-11)
+
+Creator approves A+D: Sable Sail discovers Ildi's music through an anonymous submission and later becomes a trusted friend who knows and protects Ildi's secret artist identity. Sable's knowledge of Ildi's medical history is not established. A favored understated MITE II scene is approved: Tenet listens to Violet Vein without recognizing Ildi as the artist; Ildi recognizes the recording and remains silent. Exact chapter, song, timing and eventual disclosure remain open. Under My Skin is favored as the signature song, not confirmed release history. See [Violet Vein artist master](../music/collectives/violet-vein.md). Keep author-only identity and established reveal discipline. No main-canon changes.
