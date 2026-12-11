@@ -513,3 +513,7 @@ These are now allowed restricted-development questions:
 ## Final Restricted Backstory Principle
 
 **Ildi Vey is not strange because she is mystical. She is strange because someone made survival into a containment protocol inside her body, then she learned to read every system that tried to turn that survival into property.**
+
+## Restricted creative development: Violet Vein (2026-12-11)
+
+Creator selected Option B ("I like Option B"): Ildi Vey has a secret recording identity, Violet Vein, associated with Night Bloom Records. See [artist master](../music/collectives/violet-vein.md). Approved sandbox development only, no main-canon promotion. Maintain early Book One reveal discipline and Ildi's technical identity. No automatic public disclosure, live performance history, knowledge by Sable Sail or Tenet, or literal autobiographical interpretation of lyrics. Exact career chronology and identity access remain open. Nordic-accented singing is a production direction; Ildi's speaking accent and ancestry are not established by this decision.
