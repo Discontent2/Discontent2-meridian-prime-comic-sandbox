@@ -1,7 +1,7 @@
 ---
 review_id: MP-EPIC-II-AGE-III-001
 title: "Age III: Revelation / Age of Iron"
-version: "0.17"
+version: "0.18"
 date: 2026-12-06
 status: "Creator-approved Proposal II direction; detailed civilization and breach design deferred; non-canon"
 related: [age-02-the-great-proliferation.md, tyrm-temporal-ecology-concept-review.md, seven-ages-breach-horizons.md]
@@ -230,3 +230,18 @@ Creator approves Oneirinaut as umbrella term for anyone voluntarily entering a D
 Explicit creator refinement of A+B+C residual-personality proposal: recognizable aspects of a Tyrm's dream personality, physiological/emotional condition and possible fragmentary memory impressions are primarily inherited while the original dream-active chemicals remain viable. As chemical activity dissipates, the remaining fictional Oneiric Resonance produces experiences more determined by the observer's own memories, emotions, fears, expectations and desires. This is a relative shift in influence, not a fixed binary threshold or proof that chemical residues store complete memories, that all experiences agree, or that older tunnels retain no source information. Preserve fallible interpretation, no verified historical memory retrieval by hallucination, real blind branch geometry, distinct short chemical and long calcification-linked resonance decay, and ordinary atmospheric hazards. Exact biochemical mechanism, source memory transfer, duration and energetic support remain open.
 
 Creator explicitly favors Nautwave as an in-world musical subculture rooted in oneiric experiences and Tyrm Songprints, and expresses interest in rave and goth scenes, with possible post-punk and black metal scenes. Approved cultural foundations include underground parties and experimental music that evoke oneiric experiences through hypnotic rhythms, analog synthesis, reverberation and artistic interpretation of Tyrm songs. Ordinary recordings/music do not inherently reproduce fictional dream-inducing properties. The proposed genre taxonomy, names of individual branches, bands, labels, festivals, scene geography and chronology are not yet finalized. Preserve creative distinction between cultural scenes and the geological/neurological dangers of actual fictional Dream Tunnels; no real-world endorsement of unsafe cave entry or exposure. No main-canon changes.
+
+## Creator decision: four Oneirinaut musical genres (2026-12-11)
+
+> Please commit the new proposed genre names
+
+Creator approves the four genre names and their immediately preceding musical identities:
+
+| Genre | Musical identity |
+| --- | --- |
+| Nautwave | Hypnotic electronic music, acid house, trance and underground rave culture. |
+| Oneiric Goth | Darkwave, ethereal wave and atmospheric gothic rock. |
+| Deadwave | Angular post-punk, coldwave, industrial textures and urban alienation. |
+| Dreadmetal | Atmospheric black metal, dissonance, ritualistic percussion and subterranean ambience. |
+
+Nautwave retains its previously approved name. These four genres belong to the broader Oneirinaut musical culture, with overlapping audiences and influences rather than mutually exclusive affiliations. Ordinary music can artistically evoke Tyrm Songprints and oneiric experiences without inherently producing the fictional neurological effects of Dream Tunnels. Specific artists, bands, labels, venues, fashion, festivals, origins, chronology and regional variations remain open for development. Do not assume that these musical scenes existed in Age III merely because their development is documented alongside the ancient ecology and epic. No main-canon changes.
