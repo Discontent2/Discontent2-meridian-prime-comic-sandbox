@@ -206,3 +206,9 @@ When a new song is created, add it to:
 ```text
 docs/music/song-index.md
 ```
+
+## New artist entry (2026-12-11)
+
+| Artist | Style | Label | Profile | Status |
+|---|---|---|---|---|
+| Violet Vein (formerly working name Vesper Coil) | Oneiric Goth / Nautwave / experimental dark electronic pop | Night Bloom Records | [Artist master](collectives/violet-vein.md) | Creator-approved sandbox artist; proposed songs The Walls Know My Name and Under My Skin; no confirmed album or release. Profile contains author-only development. |
