@@ -33,3 +33,10 @@ Sources: main canon [Ildi Vey](https://github.com/Discontent2/meridian-prime/blo
 
 No audio, approved take, saved Suno Persona, release order or album title verified. Keep prompts original. Earlier Vesper Coil debut album and alternate names are proposals, not fixed release history.
 
+## Creator decision: Sable Sail relationship and MITE II listening scene (2026-12-11)
+
+> I agree with your suggestions
+
+Creator approves the preceding A+D relationship proposal: Sable Sail discovers Violet Vein through an anonymously submitted recording and recognizes its artistic potential. Over time Sable and Ildi develop a friendship founded on discretion and mutual respect; Sable becomes one of the few people entrusted with Ildi's real identity and protects that confidence. No inference that Sable owns Night Bloom Records, that she knows Ildi's restricted medical history, or that she discloses the identity to Tenet. Exact submission mechanism, first meeting, signing circumstances, chronology and other confidants remain open. Preserve Sable's retirement from live performance and DJing, continuing private recording career, and founding membership of The Cereus.
+
+Approved favored Book One beat: Tenet listens to Violet Vein's music aboard MITE II, unaware that Ildi Vey, 409's driver and forward systems operator, is the singer. Ildi recognizes the track and says nothing. Exact chapter, location, playback medium, song and later reveal remain open; do not require Tenet to identify her through voice alone. Maintain technical-professional introduction and existing restricted reveal discipline. Under My Skin is favored as Violet Vein's signature song; this is an artistic direction, not a confirmed release, audio take, saved Suno Persona or album assignment. The Walls Know My Name remains in development. No main-canon changes.
