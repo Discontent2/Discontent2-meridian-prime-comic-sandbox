@@ -23,6 +23,17 @@ Seductive, eccentric, defiant and unexpectedly tender, *Private Anatomy* is a jo
 
 This is fictional album copy, not a claim of a real-world release. In-world release date, catalogue number, physical format, sales, actual audio durations, Suno links and selected audio masters remain unspecified. No main-canon promotion.
 
+## Suno reproduction archive
+
+- [Side A: Transformation — complete style prompts, lyrics and exclusions for tracks 01–05](private-anatomy-side-a-suno.md)
+- [Side B: Reclamation — complete style prompts, lyrics and exclusions for tracks 06–10](private-anatomy-side-b-suno.md)
+
+These songbooks preserve chat-written material, including the earlier Pleasure Circuit lyric draft under the final sequence title Vicious Bliss and the revised Unauthorized. They do not establish final generated takes.
+
+### Reusable Violet Vein vocal identity prompt
+
+Distinctive female Nordic contralto, pronounced Icelandic accent with subtle Norwegian inflections, dark husky lower register, crystalline expressive upper register, unusual vowel shaping, lightly tapped R sounds, intimate breathy articulation, unpredictable melodic phrasing, restrained vibrato, haunting emotional vulnerability, guarded androgynous timbre, alternating detached spoken-singing and sudden passionate melodic flourishes, raw organic vocal texture, unmistakably eccentric and otherworldly.
+
 ## Tracklist and production targets
 
 | # | Track | BPM | Key | Musical lane | Emotional identity | Weirdness / Style influence |
