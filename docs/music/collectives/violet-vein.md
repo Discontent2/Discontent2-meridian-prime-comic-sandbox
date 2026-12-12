@@ -53,3 +53,7 @@ Creator identifies Soft Damage (72 BPM proposed, minimal Oneiric Goth / dark dub
 - Your Silence Is Warm: intimacy without expectation; suggested next quiet track, extremely sparse percussion and deep dub bass.
 
 No album assignment, release order or real audio master verified. No main-canon changes.
+
+## Debut album: Private Anatomy (2026-12-11)
+
+[Private Anatomy album master](violet-vein/private-anatomy.md) is the creator-requested ten-track album archive, containing description, sequence, production targets, artwork directions, promotional single proposals, and search aliases. This supersedes the earlier unassigned album status for these ten tracks. Your Silence Is Warm graduates from the deferred queue to track 10; the other five quieter ideas remain deferred. No actual release date, chosen audio masters or main-canon promotion.
