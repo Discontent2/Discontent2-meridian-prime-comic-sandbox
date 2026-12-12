@@ -26,6 +26,7 @@ Suno album prompt lookup
 
 | Album / Project | Artist | Type | Status | Primary Style | Notes |
 |---|---|---|---|---|---|
+| Private Anatomy | Violet Vein | Debut studio album / 10 tracks | Creator-requested sandbox archive | Oneiric Goth / Nautwave / industrial acid / dark dub | Night Bloom Records. [Album master](collectives/violet-vein/private-anatomy.md). Tracklist, cover direction, production targets and album copy saved; no verified audio masters. |
 | Creature Tracks | Gentrification | Song cycle / creature-track project | Working sandbox project | Underground Beach Goth | Creature songs based on Collab intake encounter-fauna concepts. Dirty cassette surf-goth, haunted beach carnival, trash humor, roadside dread. |
 | Route to Hell-Wreck Deluxe | Time Bastard | Studio album concept | Working sandbox project | Zombie Style / horror-boogie rock | Studio-album lane for Time Bastard. Low Road myth, Hell-Wreck imagery, Rob Holliday / Horus song material, no live crowd baked into prompts unless specifically useful. |
 | Live from the Low Road Road House | Time Bastard | Live album / style-card context | Existing sandbox style context | Zombie Style | Existing album context from `zombie-style.md`. Live roadhouse crowd energy belongs here, not automatically on studio tracks. |
@@ -194,3 +195,21 @@ docs/music/collectives/wet-signal-district/after-the-terminals-closed-roadmap.md
 |---|---|---|---|
 | Blue Light Burial | morosecodeclique x Gloomed Vug | Drafted and saved | Antisapian blue-light heartbreak fused with Aeonolacertian grave-trap. File: `docs/music/songs/arrestthemall-crossovers/blue-light-burial.md`. |
 | Rain in the Vug Mouth | Down Pour x Gloomed Vug | Drafted and saved | Cleaned all-male crossover track with no spoken samples, no dialogue samples, no field-tape voices. File: `docs/music/songs/arrestthemall-crossovers/rain-in-the-vug-mouth.md`. |
+
+
+## Private Anatomy: Violet Vein
+
+| # | Track | BPM target | Style |
+|---:|---|---:|---|
+| 01 | The Walls Know My Name | 108 | Oneiric Goth / Nautwave |
+| 02 | Correctly Unstable | 126 | Psychedelic acid Nautwave |
+| 03 | Second Pulse | 136 | Acid Nautwave / Oneiric Goth |
+| 04 | Beautiful Abomination | 104 | Industrial Oneiric Goth |
+| 05 | Vicious Bliss | 132 | Industrial acid Nautwave |
+| 06 | Filthy Frequency | 124 | Psychedelic acid Nautwave / fuzz funk |
+| 07 | Unauthorized | 118 | Dark acid Nautwave / Belgian new beat |
+| 08 | Under My Skin | 92 | Sparse experimental Oneiric Goth |
+| 09 | Soft Damage | 72 | Minimal Oneiric Goth / dark dub |
+| 10 | Your Silence Is Warm | 64 | Minimal Oneiric Goth / dark dub |
+
+[Full album master](collectives/violet-vein/private-anatomy.md). Night Bloom Records; 1989 neon acid-house cover direction; Soft Damage creator favorite; Your Silence Is Warm album closer.
