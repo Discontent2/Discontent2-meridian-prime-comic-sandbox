@@ -36,3 +36,7 @@ Night Bloom Records, Sable Sail, Tenet's mother, The Cereus, Lodestar music, und
 ## Roster expansion (2026-12-11)
 
 Creator-approved sandbox artist: [Violet Vein](../collectives/violet-vein.md), experimental electronic vocalist/producer, Oneiric Goth / Nautwave crossover, original Nordic-accented vocal identity. First documented additional artist beyond Sable Sail. Proposed song development: The Walls Know My Name and Under My Skin; no confirmed release or live residency. Public identity, label ownership and signing circumstances remain open. Artist profile contains author-only development; do not disclose it in in-world publicity.
+
+## Album catalogue: Violet Vein
+
+[Private Anatomy](../collectives/violet-vein/private-anatomy.md), Violet Vein's ten-track debut studio album (creator-requested sandbox archive), expands Night Bloom Records into dark acid Nautwave, industrial Oneiric Goth, psychedelic electronica and minimal dark dub. Album cover uses blue-skinned stylized portrait and 1989 neon-grid acid-house graphics. Proposed club circulation includes The Cereus and Low Road Road House. No confirmed release date, catalogue number, venue appearance or audio master.
