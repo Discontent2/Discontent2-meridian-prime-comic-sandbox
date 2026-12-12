@@ -27,6 +27,16 @@ Suno song index
 
 | Song | Artist | Album / Project | Status | Style | Notes |
 |---|---|---|---|---|---|
+| The Walls Know My Name | Violet Vein | [Private Anatomy](collectives/violet-vein/private-anatomy.md) | Drafted in chat; album details archived | Oneiric Goth / Nautwave | Track 01; 108 BPM target; Disorientation; observer-shaped dreams. |
+| Correctly Unstable | Violet Vein | [Private Anatomy](collectives/violet-vein/private-anatomy.md) | Drafted in chat; album details archived | Psychedelic acid Nautwave | Track 02; 126 BPM target; Transformation. |
+| Second Pulse | Violet Vein | [Private Anatomy](collectives/violet-vein/private-anatomy.md) | Drafted in chat; album details archived | Acid Nautwave / Oneiric Goth | Track 03; 136 BPM target; Awakening. |
+| Beautiful Abomination | Violet Vein | [Private Anatomy](collectives/violet-vein/private-anatomy.md) | Drafted in chat; album details archived | Industrial Oneiric Goth | Track 04; 104 BPM target; Self-reclamation. |
+| Vicious Bliss | Violet Vein | [Private Anatomy](collectives/violet-vein/private-anatomy.md) | Drafted in chat; album details archived | Industrial acid Nautwave | Track 05; 132 BPM target; Hedonism; former title Pleasure Circuit. |
+| Filthy Frequency | Violet Vein | [Private Anatomy](collectives/violet-vein/private-anatomy.md) | Drafted in chat; album details archived | Psychedelic acid Nautwave / fuzz funk | Track 06; 124 BPM target; Low Road Road House crossover. |
+| Unauthorized | Violet Vein | [Private Anatomy](collectives/violet-vein/private-anatomy.md) | Drafted in chat; album details archived | Dark acid Nautwave / Belgian new beat | Track 07; 118 BPM target; Secrecy; revised repetitive lyrics. |
+| Under My Skin | Violet Vein | [Private Anatomy](collectives/violet-vein/private-anatomy.md) | Drafted in chat; album details archived | Sparse experimental Oneiric Goth | Track 08; 92 BPM target; Autonomy; favored signature song. |
+| Soft Damage | Violet Vein | [Private Anatomy](collectives/violet-vein/private-anatomy.md) | Drafted in chat; album details archived | Minimal Oneiric Goth / dark dub | Track 09; 72 BPM target; Intimacy; creator favorite. |
+| Your Silence Is Warm | Violet Vein | [Private Anatomy](collectives/violet-vein/private-anatomy.md) | Drafted in chat; album details archived | Minimal Oneiric Goth / dark dub | Track 10; 64 BPM target; Acceptance; album closer. |
 | Private Transmission | Sable Sail (Tenet's mother; sandbox) | TBD; Night Bloom Records (artist label) | Creator praised; prompt archived | Hypnagogic pop / psychedelic darkwave / dub disco | 106 BPM target; 65% Weirdness, 85% Style Influence, Medium Variety suggested. [Full artist file and lyrics](collectives/tenets-mother-sable-venn.md#track-01--private-transmission). |
 | False Intimacy | Sable Sail (Tenet's mother; sandbox) | TBD; Night Bloom Records (artist label) | Creator requested archival; prompt archived | Psychedelic disco / dub-infused minimal house | 114 BPM target; 70% Weirdness, 85% Style Influence, Medium Variety suggested. [Full artist file and lyrics](collectives/tenets-mother-sable-venn.md#track-02--false-intimacy). |
 | The Second Light That Follows | Gentrification | Creature Tracks | Drafted in chat | Underground Beach Goth | Split-Lantern Tyranoslug song. False-refuge lights and roadside dread. |
