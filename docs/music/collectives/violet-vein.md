@@ -57,3 +57,5 @@ No album assignment, release order or real audio master verified. No main-canon 
 ## Debut album: Private Anatomy (2026-12-11)
 
 [Private Anatomy album master](violet-vein/private-anatomy.md) is the creator-requested ten-track album archive, containing description, sequence, production targets, artwork directions, promotional single proposals, and search aliases. This supersedes the earlier unassigned album status for these ten tracks. Your Silence Is Warm graduates from the deferred queue to track 10; the other five quieter ideas remain deferred. No actual release date, chosen audio masters or main-canon promotion.
+
+Complete song-generation archive: [Side A](violet-vein/private-anatomy-side-a-suno.md) and [Side B](violet-vein/private-anatomy-side-b-suno.md), containing all ten tracks' chat-developed lyrics, style prompts, exclusions and settings. See album master for the Vicious Bliss / Pleasure Circuit draft distinction.
