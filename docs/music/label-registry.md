@@ -129,3 +129,7 @@ relevant album or song registry
 ## Night Bloom roster update (2026-12-11)
 
 Sable Sail and [Violet Vein](collectives/violet-vein.md) are the documented sandbox artists. Violet Vein is the first documented additional artist, in the Oneiric Goth / Nautwave lane. Label ownership and signing history remain unresolved. Artist profile includes author-only development.
+
+### Night Bloom Records album entry: Private Anatomy
+
+[Violet Vein — Private Anatomy](collectives/violet-vein/private-anatomy.md): 10-track debut album, dark acid house / Oneiric Goth / Nautwave / dark dub. Creator-requested sandbox archive, no verified release date or audio masters.
