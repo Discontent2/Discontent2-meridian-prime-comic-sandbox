@@ -17,6 +17,11 @@ Established prestigious recording institution aboard the Lodestar, with roots in
 Vincent's acquisition was connected to a morally compromised arrangement securing his silence and the treatment that saved his wife Marcia. Exact financial/legal mechanism and details of the original transgression remain open. The label name is ironic given his private marriage history. Do not treat this private background as publicly known.
 
 ## Roster and releases
-Vincent Hale: owner / flagship singer. The Long Traverse is an existing creator-generated recording, now included in [The Best of Vincent Hale](../collectives/vincent-hale/the-best-of-vincent-hale.md), the creator-declared complete nine-track greatest hits compilation. No other roster members, founder name, dates, catalogue numbers or verified audio masters established.
+Vincent Hale: owner / flagship singer. The Long Traverse is an existing creator-generated recording, now included in [The Best of Vincent Hale](../collectives/vincent-hale/the-best-of-vincent-hale.md), the creator-declared complete nine-track greatest hits compilation. Founder name, dates, catalogue numbers and verified audio masters remain unestablished.
 
 [Artist master](../collectives/vincent-hale.md) · [The Long Traverse](../songs/vincent-hale/the-long-traverse.md)
+
+
+## Second artist / roster expansion (2026-12-13)
+
+[Ruby Ransom](../collectives/ruby-ransom.md), birth name Ruby Rourke, daughter of Victor and Gloria Rourke, is the second documented artist. Signing is part of Victor's longstanding business arrangement with Vincent, his childhood friend. Victor owns the Palladium and Officers' Club; helped Vincent secure Marcia's treatment and acquire the label (author-only, exact terms open). Vincent recognizes Ruby's talent and mentors her. Her garage soul, psychedelic doo-wop, surf rock and vintage rock and roll broaden the label. Nobody's Little Girl is the preferred debut single candidate, not yet written or recorded. No Ruby album or release established. Vincent remains owner; Victor is not established as co-owner. See [family continuity](../../worldbuilding/lodestar/hale-rourke-family-continuity.md).

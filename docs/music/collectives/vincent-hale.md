@@ -51,3 +51,10 @@ Exact transgression, illness and treatment, officer rank/department, chronology,
 
 ## Related
 [Officers' Club](../../worldbuilding/lodestar/the-officers-club.md) · [Marcia Hale](../../characters/humans/marcia-hale.md) · [Starlight Fidelity](../labels/starlight-fidelity-records.md)
+
+
+## Hale–Rourke family update (2026-12-13)
+
+[Victor Rourke](../../characters/humans/victor-rourke.md) and Vincent grew up together and remain genuine friends despite their business arrangements. Victor owns the [Palladium](../../worldbuilding/lodestar/the-palladium.md), including the Officers' Club; his wife Gloria directs its design, entertainment and private functions. Victor was instrumental in securing Marcia's treatment and Vincent's label acquisition (author-only; exact wrongdoing and terms open). Victor's daughter [Ruby Ransom](ruby-ransom.md) is the second documented Starlight Fidelity artist, signed as part of their deal. Vincent is her honorary uncle and mentor and recognizes her talent.
+
+Vincent and Marcia's son [Oliver Hale](../../characters/humans/oliver-hale.md) independently owns [Wolves Mouth](../../worldbuilding/lodestar/wolves-mouth.md), evolved from the families' Sunday dinners. Oliver refused financing from Vincent and Victor and remains affectionate toward both parents. Vincent has tasted Oliver's signature dessert Marcia's Garden but has never visited her garden. Full family dinners ceased after Marcia left. See [family continuity](../../worldbuilding/lodestar/hale-rourke-family-continuity.md).

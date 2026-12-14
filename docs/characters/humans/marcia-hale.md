@@ -25,3 +25,10 @@ She occasionally visits Vincent's performances aboard the Lodestar, leaving befo
 No precise residence, rose cultivar names, age, illness, public scandal details or reconciliation outcome set. Creator approved the foregoing relationship/garden details on 2026-12-13.
 
 [Vincent Hale](../../music/collectives/vincent-hale.md) · [The Officers' Club](../../worldbuilding/lodestar/the-officers-club.md)
+
+
+## Family and friendship update (2026-12-13)
+
+[Gloria Rourke](gloria-rourke.md) remains Marcia's close friend; visits her garden, shares tea, tends roses and reminisces. Gloria respects Marcia's decision to leave; Marcia cares for Gloria without judging her decision to stay with Victor. Gloria keeps confidences and occasionally incorporates Marcia's roses into Officers' Club arrangements, which Vincent recognizes. The women may dine together at Wolves Mouth.
+
+Marcia and Vincent's son [Oliver Hale](oliver-hale.md) is an accomplished chef and independently owns [Wolves Mouth](../../worldbuilding/lodestar/wolves-mouth.md), evolved from both families' Sunday dinners. He visits Marcia regularly; she supplies suitable edible roses, herbs or garden ingredients. His signature dessert Marcia's Garden is the final course and only permanent dish. Vincent has tasted it but never visited her garden. See [family continuity](../../worldbuilding/lodestar/hale-rourke-family-continuity.md).
