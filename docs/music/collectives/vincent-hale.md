@@ -22,7 +22,7 @@ His wife is [Marcia Hale](../../characters/humans/marcia-hale.md), pronounced Ma
 
 Marcia occasionally visits his performances without announcement and leaves before they finish. She leaves a rose from her garden at his table. He preserves the roses, dates them and keeps a handwritten ledger of her visits. She returns extravagant gifts but accepts unusual rose varieties. Vincent has never visited her garden. Her roses are competition-worthy but she does not enter competitions. She has an independent, fulfilling life. The rose garden includes lineages descended from botanical collections carried aboard the original Traverse. Their shared happier years matter as much as the estrangement for the repertoire.
 
-The visits are not calculated cruelty. She can enjoy his singing without accepting his decisions. He does not abandon the stage to follow her, repeating the original separation. A reserved table, second glass as invitation rather than memorial, discreet staff and no public dedication by name are agreed-in-principle scene details. The exact closing song remains a proposal (Stay Until the Music Ends); no lyrics or recording for it established.
+The visits are not calculated cruelty. She can enjoy his singing without accepting his decisions. He does not abandon the stage to follow her, repeating the original separation. A reserved table, second glass as invitation rather than memorial, discreet staff and no public dedication by name are agreed-in-principle scene details. Stay Until the Music Ends is now developed and included in the greatest hits collection; its recurring use as the closing song when Marcia visits remains the proposed performance ritual.
 
 ## Musical identity
 External reference: Andy Williams-type 1960s orchestral lounge singer; use artist-free production language in Suno. Effortless legato, rounded mature male resonance, clear diction, gentle controlled vibrato, soaring sustained notes. Rich strings, piano, upright bass, brushed drums, vibraphone, muted trumpet and tenor sax. Traditional romantic pop, elegant supper-club atmosphere, warm analog recordings. Quiet residency performances may use a piano trio, grand occasions and recordings a full orchestra (arrangement proposal). Themes: love, separation, travel, aging, nostalgia, joy and regret; romantic lyrics with darker subtext rather than every song being a confession. Avoid making his performance sound strained. Original recording of The Long Traverse is the creator's preferred vocal reference; creator praised singing despite reservations about lyrics; no audio master supplied for inspection.
@@ -30,11 +30,21 @@ External reference: Andy Williams-type 1960s orchestral lounge singer; use artis
 ### Working Suno style foundation (not tested)
 1960s orchestral easy listening, traditional romantic pop, elegant supper club ballad, warm mature male crooner voice, rounded resonance, effortless legato, impeccable diction, gentle controlled vibrato, soaring sustained notes, lush sweeping strings, grand piano, upright bass, brushed drums, vibraphone, muted trumpet, soft tenor sax, rich analog tape warmth, vintage orchestral recording, romantic refined melancholy.
 
-### Repertoire
-- [The Long Traverse](../songs/vincent-hale/the-long-traverse.md): existing creator-generated song, original lyrics and prompt preserved.
-- Where the Roses Grow: preferred next ballad candidate, not yet written.
-- Stay Until the Music Ends: candidate recurring closing number, not yet written.
-Other candidate titles only: The Rose You Left Behind; A Garden I Cannot Enter; One Rose for Remembrance; When the Roses Bloom Again; The Color of Your Goodbye; Somewhere in Your Garden; All the Roses in the World; The Price of Forever; Your Empty Chair; A Beautiful Excuse. No album title, tracklist, release date or catalogue number approved.
+### Repertoire (updated 2026-12-13)
+
+[The Best of Vincent Hale](vincent-hale/the-best-of-vincent-hale.md): creator-declared complete nine-track greatest hits compilation, Starlight Fidelity Records. Approved cover art and description; full song prompts and lyrics archived. Proposed running order:
+
+1. [Every Little Thing You Do](../songs/vincent-hale/every-little-thing-you-do.md)
+2. [Before There Was Goodbye](../songs/vincent-hale/before-there-was-goodbye.md)
+3. [Beyond the Evening Star](../songs/vincent-hale/beyond-the-evening-star.md)
+4. [The Long Traverse](../songs/vincent-hale/the-long-traverse.md)
+5. [The Measure of a Man](../songs/vincent-hale/the-measure-of-a-man.md)
+6. [The Summer We Had](../songs/vincent-hale/the-summer-we-had.md)
+7. [Where the Roses Grow](../songs/vincent-hale/where-the-roses-grow.md)
+8. [Stay Until the Music Ends](../songs/vincent-hale/stay-until-the-music-ends.md)
+9. [A Thousand Ways to Love You](../songs/vincent-hale/a-thousand-ways-to-love-you.md)
+
+A Thousand Ways to Love You is the creator-approved closer. The Long Traverse is the original vocal reference and included track. No verified audio masters, actual release dates or catalogue numbers. Other candidate titles from prior development remain unused. The Shadow of Your Smile was only suggested as a possible external reference; not developed or included.
 
 ## Open matters
 Exact transgression, illness and treatment, officer rank/department, chronology, precise financial mechanism, Marcia's residence, age, appearance and public knowledge of the scandal remain unspecified. No automatic affiliation with Night Bloom Records. Creator approved development details in conversation on 2026-12-13 and requested sandbox archival; no mainline canon promotion.

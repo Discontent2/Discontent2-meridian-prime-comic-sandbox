@@ -4,7 +4,7 @@ artist: Vincent Hale
 label: Starlight Fidelity Records
 status: "Creator-generated existing recording; original text archived; sandbox"
 bpm_target: 72
-album: TBD
+album: The Best of Vincent Hale
 created: 2026-12-13
 ---
 
@@ -112,3 +112,7 @@ Of mine...
 ```
 
 [Artist profile](../../collectives/vincent-hale.md)
+
+## Collection placement (2026-12-13)
+
+Creator explicitly included this existing song in [The Best of Vincent Hale](../../collectives/vincent-hale/the-best-of-vincent-hale.md), proposed Side A track 04. Original style and lyrics above unchanged.

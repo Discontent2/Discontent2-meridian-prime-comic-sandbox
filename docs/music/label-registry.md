@@ -134,3 +134,7 @@ Sable Sail and [Violet Vein](collectives/violet-vein.md) are the documented sand
 ### Night Bloom Records album entry: Private Anatomy
 
 [Violet Vein — Private Anatomy](collectives/violet-vein/private-anatomy.md): 10-track debut album, dark acid house / Oneiric Goth / Nautwave / dark dub. Creator-requested sandbox archive, no verified release date or audio masters.
+
+## Starlight Fidelity Records release update (2026-12-13)
+
+[The Best of Vincent Hale](collectives/vincent-hale/the-best-of-vincent-hale.md), nine-track greatest hits compilation, declared complete by creator. Full Suno prompts and lyrics archived, approved cover described; no verified audio masters or release date.

@@ -17,6 +17,6 @@ Established prestigious recording institution aboard the Lodestar, with roots in
 Vincent's acquisition was connected to a morally compromised arrangement securing his silence and the treatment that saved his wife Marcia. Exact financial/legal mechanism and details of the original transgression remain open. The label name is ironic given his private marriage history. Do not treat this private background as publicly known.
 
 ## Roster and releases
-Vincent Hale: owner / flagship singer. The Long Traverse is an existing creator-generated recording; formal release and album placement not set. No other roster members, founder name, dates, catalogue numbers, album title or verified audio masters established.
+Vincent Hale: owner / flagship singer. The Long Traverse is an existing creator-generated recording, now included in [The Best of Vincent Hale](../collectives/vincent-hale/the-best-of-vincent-hale.md), the creator-declared complete nine-track greatest hits compilation. No other roster members, founder name, dates, catalogue numbers or verified audio masters established.
 
 [Artist master](../collectives/vincent-hale.md) · [The Long Traverse](../songs/vincent-hale/the-long-traverse.md)
