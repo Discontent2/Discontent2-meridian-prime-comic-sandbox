@@ -27,6 +27,7 @@ Suno song index
 
 | Song | Artist | Album / Project | Status | Style | Notes |
 |---|---|---|---|---|---|
+| The Long Traverse | Vincent Hale | TBD; Starlight Fidelity Records | Existing creator-generated recording; original prompt and lyrics archived | 1960s orchestral lounge ballad | 72 BPM target; creator praised vocal performance. [Original song](songs/vincent-hale/the-long-traverse.md). |
 | The Walls Know My Name | Violet Vein | [Private Anatomy](collectives/violet-vein/private-anatomy.md) | Drafted in chat; full prompt archived | Oneiric Goth / Nautwave | Track 01; 108 BPM target; Disorientation; observer-shaped dreams. [Lyrics and Suno prompt](collectives/violet-vein/private-anatomy-side-a-suno.md#01--the-walls-know-my-name). |
 | Correctly Unstable | Violet Vein | [Private Anatomy](collectives/violet-vein/private-anatomy.md) | Drafted in chat; full prompt archived | Psychedelic acid Nautwave | Track 02; 126 BPM target; Transformation. [Lyrics and Suno prompt](collectives/violet-vein/private-anatomy-side-a-suno.md#02--correctly-unstable). |
 | Second Pulse | Violet Vein | [Private Anatomy](collectives/violet-vein/private-anatomy.md) | Drafted in chat; full prompt archived | Acid Nautwave / Oneiric Goth | Track 03; 136 BPM target; Awakening. [Lyrics and Suno prompt](collectives/violet-vein/private-anatomy-side-a-suno.md#03--second-pulse). |

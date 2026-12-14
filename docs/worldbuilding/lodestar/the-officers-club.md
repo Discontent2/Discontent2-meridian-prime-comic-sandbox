@@ -1,0 +1,21 @@
+---
+name: "The Officers' Club"
+location: The Lodestar
+type: Casino piano bar / former officers' club
+status: "Creator-approved sandbox development; non-canon until promoted"
+tags: [officers-club, lodestar, casino, piano-bar, vincent-hale, marcia-hale, solvency]
+created: 2026-12-13
+---
+
+# The Officers' Club
+
+A piano bar located within the casino aboard the Lodestar, named for the actual old officers' club in which it is housed. [Vincent Hale](../../music/collectives/vincent-hale.md), a former commissioned officer and traditional orchestral lounge singer, performs there regularly. The venue preserves a genuine historical identity rather than a themed imitation. Its upper-tier patrons include officers and executives; it is a discreet social space for business, favors, romantic encounters and private conversations. Vincent listens and knows many of their secrets.
+
+## Visual / performance proposals
+Traditional dark walnut, polished brass, burgundy velvet, cream tablecloths, crystal glasses, amber lamps and original mission photographs and nameplates. A grand piano, possibly original, and large observation windows overlooking Meridian Prime. Piano trio for ordinary sets, full orchestra for special events. Refined old-world elegance within the Lodestar's corporate environment.
+
+## Private recurring scene
+Vincent's estranged wife [Marcia Hale](../../characters/humans/marcia-hale.md) occasionally attends his performances and departs before they finish, leaving a rose from her garden at his table. Vincent keeps these roses and a ledger of her visits; he stays to finish the performance. A reserved table, a second glass as an invitation rather than a memorial, staff discretion and unannounced visits are associated working scene details. Exact closing song not fixed. No venue ownership or management assigned to Vincent.
+
+## Continuity
+The casino's name, exact deck and room, ownership, floor plan, admission policy and relationship to SOLVENCY gaming tables are not established. SOLVENCY is an existing upper-tier casino/salon custom; its presence at this exact venue has not been separately confirmed. See [Solvency rules](solvency-double-ledger-v2.0-rc1.md). Mainline background: [Meridian Prime Bible](https://github.com/Discontent2/meridian-prime/blob/main/docs/meridian-prime-bible.md) describes the Lodestar's original generation-ship mission and present World Works headquarters role.

@@ -29,6 +29,7 @@ Meridian Prime music lookup
 
 | Band / Project Identity | Primary Style | Repo Status | Main Style Card | Albums / Projects | Notes |
 |---|---|---|---|---|---|
+| Vincent Hale | 1960s orchestral lounge / traditional romantic pop | Creator-approved sandbox artist | [Artist master](collectives/vincent-hale.md) | The Long Traverse; album TBD; Starlight Fidelity Records | Former Lodestar officer, resident singer at the Officers' Club, label owner. |
 | Sable Sail (Tenet's mother; sandbox) | Hypnagogic pop / lo-fi psychedelic disco / underground darkwave / ethereal gothic electronica | Sandbox artist master and two song prompts saved | [Artist master](collectives/tenets-mother-sable-venn.md) | Private Transmission; False Intimacy; album TBD; Night Bloom Records | Original Book of Tenet Ch. 10; former performer and DJ, continuing founding member of The Cereus; music remains popular in Lodestar underground scene; continues private recording and releases through Night Bloom Records; later intimate dark records and disco-darkwave singles; hidden entrance, secret password, timed invitations via text/email. |
 | Mergenta | Pink Style | Sandbox style card exists | `docs/music/bad-influence/style-cards/pink-style.md` | Singles / creature-adjacent horror-pop tracks | Haunted VHS horror-pop, cassette bedroom weirdness, lower creepy lo-fi vocal, toy-synth dread. |
 | The Snifters | Growlers Style | Sandbox style card exists | `docs/music/bad-influence/style-cards/growlers-style.md` | TBD | Surf-goth garage rock, beach-noir roadhouse psych, smoky slacker croon, raw vintage looseness. |
@@ -46,6 +47,7 @@ Meridian Prime music lookup
 
 | Label / Imprint | Type | Founder / Anchor | Primary Lane | Profile / Registry |
 |---|---|---|---|---|
+| Starlight Fidelity Records | Traditional prestige label | Vincent Hale (owner) | Orchestral pop, jazz, easy listening | [Label profile](labels/starlight-fidelity-records.md) |
 | Night Bloom Records | Underground record label | Sable Sail (associated artist); label founders/ownership TBD | Hypnagogic pop, psychedelic disco, underground darkwave (proposed lane) | [Label profile](labels/night-bloom-records.md); co-founding association with The Cereus |
 | Arrestthemall Records | Underground DIY label identity | Dead Mile Cypher / Dead Mile Cipher ecosystem | Underground rap, field-tape testimony, grave-trap, cyber-emo, label crossovers | `docs/music/collectives/dead-mile-cipher/group-history-live-identity.md`; `docs/music/label-registry.md` |
 | Pulse Width Music / PWM | Electronic imprint / label identity | Enum Rage Engine; signed roster includes Wet Signal District | Cartridge soundtracks, lo-fi industrial EBM, Antisapian console music, rainfield ambient electronic, cyber-ambient, route-signal electronics, game-continuity OSTs | `docs/music/labels/pulse-width-music.md`; `docs/music/label-registry.md` |

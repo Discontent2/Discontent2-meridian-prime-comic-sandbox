@@ -5,6 +5,8 @@
 
 | Character | File | People / Species | Role | Primary Setting Tie | Status | Key Tags |
 |---|---|---|---|---|---|---|
+| Vincent Hale | `docs/music/collectives/vincent-hale.md` | Human | Former officer, lounge singer, record label owner | Lodestar / Officers' Club | Creator-approved sandbox | vincent-hale, starlight-fidelity, crooner |
+| Marcia Hale | `docs/characters/humans/marcia-hale.md` | Human | Retired bookkeeper, rose gardener | Meridian Prime / Lodestar | Creator-approved sandbox | marcia-hale, rose-garden, bookkeeper |
 | Dragulies, Crown Stonebound | `docs/characters/aeonolacertians/dragulies-crown-stonebound.md` | Aeonolacertian / Tyranosapien / Tyrannosauroid | Famous Crown Stonebound, Geodeum fighter, trial-by-stone survivor, the Verdict-Breaker; associated with Stonejaw's Lift Rig | Craton Geodeums / Mech Geodeum | Canon Reference Mirror / Use For Development | `dragulies`, `crown-stonebound`, `verdict-breaker`, `stonebound`, `tyranosapien`, `aeonolacertian`, `craton-geodeum`, `mech-geodeum`, `stonejaws-lift-rig`, `dragulies-mech`, `trial-by-stone` |
 
 ## Search Terms
