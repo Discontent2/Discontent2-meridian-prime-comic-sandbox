@@ -27,6 +27,7 @@ Suno song index
 
 | Song | Artist | Album / Project | Status | Style | Notes |
 |---|---|---|---|---|---|
+| Nobody's Little Girl | Ruby Ransom | TBD; Starlight Fidelity Records | Preferred debut single candidate; not written or recorded | Primitive garage doo-wop / soul | [Artist master and candidate catalogue](collectives/ruby-ransom.md); theme of artistic independence. |
 | Every Little Thing You Do | Vincent Hale | [The Best of Vincent Hale](collectives/vincent-hale/the-best-of-vincent-hale.md) | Creator-completed collection; full prompt archived | Orchestral romantic pop / easy listening | Track 1; 124 BPM target. [Song archive](songs/vincent-hale/every-little-thing-you-do.md). |
 | Before There Was Goodbye | Vincent Hale | [The Best of Vincent Hale](collectives/vincent-hale/the-best-of-vincent-hale.md) | Creator-completed collection; full prompt archived | Orchestral romantic pop / easy listening | Track 2; 108 BPM target. [Song archive](songs/vincent-hale/before-there-was-goodbye.md). |
 | Beyond the Evening Star | Vincent Hale | [The Best of Vincent Hale](collectives/vincent-hale/the-best-of-vincent-hale.md) | Creator-completed collection; full prompt archived | Orchestral romantic pop / easy listening | Track 3; 78 BPM target. [Song archive](songs/vincent-hale/beyond-the-evening-star.md). |

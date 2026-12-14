@@ -138,3 +138,7 @@ Sable Sail and [Violet Vein](collectives/violet-vein.md) are the documented sand
 ## Starlight Fidelity Records release update (2026-12-13)
 
 [The Best of Vincent Hale](collectives/vincent-hale/the-best-of-vincent-hale.md), nine-track greatest hits compilation, declared complete by creator. Full Suno prompts and lyrics archived, approved cover described; no verified audio masters or release date.
+
+## Starlight Fidelity roster expansion (2026-12-13)
+
+[Ruby Ransom](collectives/ruby-ransom.md), Ruby Rourke, is the second documented artist. Signing part of Vincent's business arrangement with Victor Rourke. Garage soul, psychedelic doo-wop, surf rock and vintage rock and roll. Nobody's Little Girl is first-single candidate, not yet written. Vincent remains owner of [Starlight Fidelity Records](labels/starlight-fidelity-records.md).
