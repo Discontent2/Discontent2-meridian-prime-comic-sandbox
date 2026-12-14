@@ -1,0 +1,17 @@
+---
+name: The Palladium
+location: The Lodestar
+type: Casino / luxury hospitality and entertainment
+owner: Victor Rourke
+creative_entertainment_director: Gloria Rourke
+status: Creator-approved sandbox development; non-canon until promoted
+tags: [palladium, casino, lodestar, officers-club, hale-rourke]
+created: 2026-12-13
+---
+# The Palladium
+
+The creator-approved name of the Lodestar casino containing [The Officers' Club](the-officers-club.md). Owned by businessman and organized-crime figure [Victor Rourke](../../characters/humans/victor-rourke.md). His wife [Gloria Rourke](../../characters/humans/gloria-rourke.md) oversees interior design, entertainment programming and private social functions; instrumental in transforming the historical officers' club into its present piano bar. Old-world luxury, sophisticated entertainment, wealth, public respectability and concealed corruption. Gambling halls, restaurants, private salons and entertainment venues are intended scope.
+
+Vincent Hale: regular lounge singer, Victor's childhood friend and business associate, owner of separate Starlight Fidelity Records. Ruby Ransom: daughter of Victor and Gloria, signed to Vincent's label as part of their business arrangement. Oliver Hale: former chef here, now independent proprietor of Wolves Mouth. Casino and label connected through personal and commercial relationships, not established as one legal entity. Wolves Mouth is not part of the Palladium empire.
+
+Exact deck, floor plan, ownership history, acquisition terms, admission and gaming procedures remain open. SOLVENCY is an existing upper-tier casino and salon custom; whether and where played here not fixed. See [Solvency rules](solvency-double-ledger-v2.0-rc1.md). See [family continuity](hale-rourke-family-continuity.md) for author-only history. No specific criminal operation established.
