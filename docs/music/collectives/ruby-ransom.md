@@ -5,7 +5,7 @@ species: Human
 birthplace: The Lodestar
 age_working: 26
 record_label: Starlight Fidelity Records
-status: Creator-approved sandbox artist development; no completed recordings
+status: Creator-approved sandbox artist development; two songs developed
 genre: [garage soul, psychedelic doo-wop, surf rock, vintage rock and roll, girl-group pop]
 tags: [ruby-ransom, ruby-rourke, victor-rourke, gloria-rourke, vincent-hale, starlight-fidelity, wolves-mouth]
 created: 2026-12-13
@@ -30,7 +30,7 @@ Husky contralto/low mezzo, sweet raspy delivery, expressive vibrato, natural cra
 ### Preliminary Suno foundation (not tested)
 Late-1950s doo-wop, early-1960s girl-group pop, vintage garage soul, surf rock, psychedelic garage rock, raw romantic rock and roll. Powerful husky female contralto, rich chest resonance, gravelly soulful delivery, expressive vibrato, tender verses erupting into passionate raspy belts, natural vocal cracks. Melodic electric bass, spring-reverb surf guitar, vintage fuzz guitar, Farfisa organ, stomping acoustic drums, tambourine, handclaps, theatrical doo-wop backing harmonies, infectious melodic hooks. Warm analog tape saturation, vintage microphone overload, narrow stereo, natural room ambience, imperfect live-band performance. Romantic desperation, rebellious femininity, eccentric vintage glamour, bittersweet nostalgia.
 
-### Candidate catalogue (not completed songs)
+### Candidate catalogue (original planning table; see recording updates below)
 | Reference | Original candidate | Direction |
 |---|---|---|
 | Ozma | Nobody's Little Girl | Emotional garage doo-wop, independence from father |
@@ -42,4 +42,12 @@ Late-1950s doo-wop, early-1960s girl-group pop, vintage garage soul, surf rock, 
 | Broke My Own | Daddy's Money | Grand orchestral soul |
 | The Moon Is in the Wrong Place | All the Stars Are Wrong | Surreal psychedelic pop |
 
-Nobody's Little Girl is preferred first single: primitive garage doo-wop, ragged powerful female voice, stomping drums, surf guitar, organ, exuberant harmonies. Victor would likely adore it without appreciating it concerns him. No lyrics, song-specific full prompt, album, recording, release date or verified audio. Artist-free Suno production language and original lyrics. See [family continuity](../../worldbuilding/lodestar/hale-rourke-family-continuity.md).
+Nobody's Little Girl is preferred first single: primitive garage doo-wop, ragged powerful female voice, stomping drums, surf guitar, organ, exuberant harmonies. Victor would likely adore it without appreciating it concerns him. No lyrics or full song-specific prompt for Nobody's Little Girl yet; no album, release date or verified audio established. Artist-free Suno production language and original lyrics. See [family continuity](../../worldbuilding/lodestar/hale-rourke-family-continuity.md).
+
+## Recording update (2026-12-15)
+
+Two songs developed before Ruby's temporary break:
+- [Passenger Seat](../songs/ruby-ransom/passenger-seat.md), reference Corvette; creator: "That was great." First developed recording and suggested vocal reference. Actual audio not supplied.
+- [Love Me When I'm Gone](../songs/ruby-ransom/love-me-when-im-gone.md), reference Rip Van Winkle; full prompt and lyrics developed, result unconfirmed.
+
+**Creator instruction:** reinforce that the lead singer is female and her prescribed husky raspy female contralto in every sung section, including verses, refrains, bridges and outros. Clearly separate backing vocals. The second track uses female backing only to reduce voice switching. Keep Suno style prompt artist-free. Nobody's Little Girl remains a candidate, not a completed track. No final album sequence established. Creator paused Ruby to develop Miles Buhrstone and test new Suno models.
