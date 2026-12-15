@@ -20,7 +20,7 @@ Creator approved prior biography and the preferred Rolling Stone direction: marr
 
 ## Starlight Fidelity Records
 
-Creator explicitly placed Miles on [Starlight Fidelity Records](../labels/starlight-fidelity-records.md), third documented artist after Vincent and Ruby. Established artist rather than new discovery; Vincent may have acquired his back catalogue when he acquired the label (working arrangement; exact rights and dates open). Mutual professional respect: Vincent values polish, Miles personality. Miles could produce Ruby Ransom and eventually record male/female duets with her (future possibility, not completed collaboration). Vincent knows of Miles's relationship with Marcia and is genuinely happy for them. No rivalry required. Vincent continues their professional recording relationship; specific producer credits not fixed.
+Creator explicitly placed Miles on [Starlight Fidelity Records](../labels/starlight-fidelity-records.md), third documented artist after Vincent and Ruby. Established artist rather than new discovery; Vincent may have acquired his back catalogue when he acquired the label (working arrangement; exact rights and dates open). Mutual professional respect: Vincent values polish, Miles personality. Miles could produce Ruby Ransom and record male/female duets with her (track 04 prompt/lyrics developed and creator praised result). Vincent knows of Miles's relationship with Marcia and is genuinely happy for them. No rivalry required. Vincent continues their professional recording relationship; specific producer credits not fixed.
 
 ## Wolves Mouth and Marcia Hale
 
@@ -61,9 +61,17 @@ Creator reported Suno 6.1 Pro and 6.1 Wild release, Dec 15 conversation. Aim: te
 
 ## Album
 
-[Nowhere Special](miles-buhrstone/nowhere-special.md) (creator-selected title, replacing The Long Way to Nowhere). Three developed tracks, first two positively received; third prompted new relationship development.
+[Nowhere Special](miles-buhrstone/nowhere-special.md) (creator-selected title, replacing The Long Way to Nowhere). Six developed tracks; first two positively received; third prompted new relationship development; fourth features Ruby Ransom and was praised.
 - [Nowhere Special](../songs/miles-buhrstone/nowhere-special.md)
 - [Nothing](../songs/miles-buhrstone/nothing.md) (formerly Nothing Left but the Road, creator renamed)
 - [Three Almost Happy Homes](../songs/miles-buhrstone/three-almost-happy-homes.md)
+
+- [A Woman Made of Rain](../songs/miles-buhrstone/a-woman-made-of-rain.md) (feat. Ruby Ransom)
+- [The Man Who Sold Tomorrow](../songs/miles-buhrstone/the-man-who-sold-tomorrow.md)
+- [Seven Miles of Silence](../songs/miles-buhrstone/seven-miles-of-silence.md)
+
+## Patsy Lane (author-only)
+
+Miles was the first radio broadcaster to play [Patsy Lane](patsy-lane.md), the future unnamed femme fatale's early roadhouse identity. He may own an early pressing and recognize her later. Creator wants lost tapes to remain lost; no recovered recording or new Patsy track established.
 
 No final album sequence, release date, cover art, catalogue number or verified audio master yet. Keep author-only biography distinct from public lyrics.
