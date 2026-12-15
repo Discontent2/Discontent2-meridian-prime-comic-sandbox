@@ -51,3 +51,8 @@ Two songs developed before Ruby's temporary break:
 - [Love Me When I'm Gone](../songs/ruby-ransom/love-me-when-im-gone.md), reference Rip Van Winkle; full prompt and lyrics developed, result unconfirmed.
 
 **Creator instruction:** reinforce that the lead singer is female and her prescribed husky raspy female contralto in every sung section, including verses, refrains, bridges and outros. Clearly separate backing vocals. The second track uses female backing only to reduce voice switching. Keep Suno style prompt artist-free. Nobody's Little Girl remains a candidate, not a completed track. No final album sequence established. Creator paused Ruby to develop Miles Buhrstone and test new Suno models.
+
+
+## Guest collaboration (2026-12-15)
+
+Ruby performs the mysterious female character on Miles Buhrstone's [A Woman Made of Rain](../songs/miles-buhrstone/a-woman-made-of-rain.md), working track 04 of Nowhere Special. Creator called it beautiful. Alternating male 4/4 and female 3/4 is an arrangement target; no verified master. Not a literal romantic relationship between Miles and Ruby.

@@ -6,6 +6,7 @@
 | Character | File | People / Species | Role | Primary Setting Tie | Status | Key Tags |
 |---|---|---|---|---|---|---|
 | Miles Buhrstone | `docs/music/collectives/miles-buhrstone.md` | Human | Former Traverse hauler, broadcaster, singer-songwriter and producer | Meridian Prime / Lodestar / Starlight Fidelity | Creator-approved sandbox | miles-buhrstone, nowhere-special, cowboy-pop, wolves-mouth, marcia-hale |
+| Patsy Lane (first stage alias; later name undecided) | `docs/music/collectives/patsy-lane.md` | Human | Roadhouse singer / future femme fatale | Prime Ops / Lodestar / Palladium | Creator-approved sandbox | patsy-lane, lost-recordings, starlight-fidelity |
 | Victor Rourke | `docs/characters/humans/victor-rourke.md` | Human | Casino proprietor, organized-crime figure | Lodestar / Palladium | Creator-approved sandbox | victor-rourke, palladium |
 | Gloria Rourke | `docs/characters/humans/gloria-rourke.md` | Human | Casino creative and entertainment director | Lodestar / Palladium | Creator-approved sandbox | gloria-rourke, marcia-hale |
 | Ruby Rourke / Ruby Ransom | `docs/music/collectives/ruby-ransom.md` | Human | Aspiring singer-songwriter | Lodestar / Starlight Fidelity | Creator-approved sandbox | ruby-ransom, garage-soul |
