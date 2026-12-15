@@ -34,3 +34,8 @@ Ruby and Oliver seek independent artistic identities: Ruby accepts contract arra
 - The Cereus remains distinct underground nightlife and associated with Night Bloom Records.
 
 Creator approved musical direction, selected Victor and Gloria, specified Gloria's roles and continuing friendship with Marcia, approved Palladium and family traditions, specified Wolves Mouth evolution, storytelling and independent ownership, accepted Oliver as son and chef, supplied five-stage culinary career and approved associated suggestions. Archive 2026-12-13. Oliver 38 and Ruby 26 working ages, not fixed birth dates. Mentor, exact chronology, crime specifics, substance details, other siblings, venue layouts, Ruby recordings remain open. Dominic Voss, Vivian Rourke and Ruby Voss superseded.
+
+
+## Miles Buhrstone update (2026-12-15; author-only)
+
+[Miles Buhrstone](../../music/collectives/miles-buhrstone.md), former Traverse hauler, radio broadcaster, established artist and producer, is on Vincent's Starlight Fidelity Records and a welcome guest at Wolves Mouth. Creator confirmed Miles and Marcia became romantically involved after her separation from Vincent; Vincent knows and is genuinely happy for them, while she remains his muse. The existing marriage/estrangement and rose tradition remain unchanged. No rivalry required. Gloria/Oliver's knowledge, Victor's reaction and the exact relationship arrangements remain open. See [private relationship continuity](miles-marcia-vincent-continuity.md). Ruby's first two developed songs and female vocal continuity are now in her [artist profile](../../music/collectives/ruby-ransom.md).

@@ -39,3 +39,8 @@ Gloria and Marcia sometimes dine together. Ruby's earliest informal singing took
 Approved anthology/framing concept, not completed manuscript. A guest takes their seat and recounts true-life experiences; courses intersperse stories, and seemingly unrelated accounts can gradually reveal connections. Candidate guest prompts (not established events): retired shuttle pilot with unexplained encounter, modern Traverse member who lost reputation saving companions, technician discovering abandoned infrastructure, botanist rediscovering plant, former prisoner remembering kindness, musician who performed in vanished settlement. Stories can involve Tyrm, lost expeditions, romance or ordinary life. The location opens the world beyond the main novels.
 
 See [family continuity](hale-rourke-family-continuity.md) and [Oliver's culinary Traverse](../../characters/humans/oliver-hale.md).
+
+
+## Miles Buhrstone (2026-12-15)
+
+[Miles Buhrstone](../../music/collectives/miles-buhrstone.md), former Traverse hauler and independent radio broadcaster turned artist/producer, is a welcome guest whose travel stories Oliver appreciates. May develop songs from stories heard here with storyteller's permission; no business discussion or negotiation at table. A private conversation with Vincent about Marcia is a scene proposal only (see [author-only relationship continuity](miles-marcia-vincent-continuity.md)); not a confirmed event.
