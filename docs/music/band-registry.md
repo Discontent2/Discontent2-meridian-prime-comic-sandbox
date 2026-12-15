@@ -29,7 +29,8 @@ Meridian Prime music lookup
 
 | Band / Project Identity | Primary Style | Repo Status | Main Style Card | Albums / Projects | Notes |
 |---|---|---|---|---|---|
-| Ruby Ransom (Ruby Rourke) | Garage soul / psychedelic doo-wop / surf rock | Creator-approved sandbox artist; no completed tracks | [Artist master and Suno foundation](collectives/ruby-ransom.md) | Nobody's Little Girl (candidate); Starlight Fidelity Records | Victor and Gloria Rourke's daughter, Vincent's honorary niece and second label artist. |
+| Miles Buhrstone | Psychedelic cowboy pop / cinematic country / desert folk | Creator-approved sandbox artist | [Artist profile](collectives/miles-buhrstone.md) | [Nowhere Special](collectives/miles-buhrstone/nowhere-special.md) | Former Traverse hauler and broadcaster; established Starlight Fidelity artist and producer. |
+| Ruby Ransom (Ruby Rourke) | Garage soul / psychedelic doo-wop / surf rock | Creator-approved sandbox artist; two songs developed | [Artist master and Suno foundation](collectives/ruby-ransom.md) | Passenger Seat; Love Me When I'm Gone; Nobody's Little Girl (candidate); Starlight Fidelity Records | Victor and Gloria Rourke's daughter, Vincent's honorary niece and second label artist. |
 | Vincent Hale | 1960s orchestral lounge / traditional romantic pop | Creator-approved sandbox artist | [Artist master](collectives/vincent-hale.md) | [The Best of Vincent Hale](collectives/vincent-hale/the-best-of-vincent-hale.md); 9 tracks; Starlight Fidelity Records | Former Lodestar officer, resident singer at the Officers' Club, label owner. |
 | Sable Sail (Tenet's mother; sandbox) | Hypnagogic pop / lo-fi psychedelic disco / underground darkwave / ethereal gothic electronica | Sandbox artist master and two song prompts saved | [Artist master](collectives/tenets-mother-sable-venn.md) | Private Transmission; False Intimacy; album TBD; Night Bloom Records | Original Book of Tenet Ch. 10; former performer and DJ, continuing founding member of The Cereus; music remains popular in Lodestar underground scene; continues private recording and releases through Night Bloom Records; later intimate dark records and disco-darkwave singles; hidden entrance, secret password, timed invitations via text/email. |
 | Mergenta | Pink Style | Sandbox style card exists | `docs/music/bad-influence/style-cards/pink-style.md` | Singles / creature-adjacent horror-pop tracks | Haunted VHS horror-pop, cassette bedroom weirdness, lower creepy lo-fi vocal, toy-synth dread. |
@@ -219,3 +220,7 @@ docs/music/song-index.md
 ## Starlight Fidelity roster update (2026-12-13)
 
 Vincent Hale (owner and flagship artist) and [Ruby Ransom](collectives/ruby-ransom.md) (second documented artist). [Label](labels/starlight-fidelity-records.md) · [Hale–Rourke continuity](../worldbuilding/lodestar/hale-rourke-family-continuity.md).
+
+## Starlight Fidelity roster update (2026-12-15)
+
+Vincent Hale, Ruby Ransom and Miles Buhrstone. Search: Miles Buhrstone, Nowhere Special, Nothing Left but the Road, Nothing, Three Almost Happy Homes, Passenger Seat, Love Me When I'm Gone, psychedelic cowboy pop, cinematic country, garage soul. [Label](labels/starlight-fidelity-records.md).

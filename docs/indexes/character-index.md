@@ -5,6 +5,7 @@
 
 | Character | File | People / Species | Role | Primary Setting Tie | Status | Key Tags |
 |---|---|---|---|---|---|---|
+| Miles Buhrstone | `docs/music/collectives/miles-buhrstone.md` | Human | Former Traverse hauler, broadcaster, singer-songwriter and producer | Meridian Prime / Lodestar / Starlight Fidelity | Creator-approved sandbox | miles-buhrstone, nowhere-special, cowboy-pop, wolves-mouth, marcia-hale |
 | Victor Rourke | `docs/characters/humans/victor-rourke.md` | Human | Casino proprietor, organized-crime figure | Lodestar / Palladium | Creator-approved sandbox | victor-rourke, palladium |
 | Gloria Rourke | `docs/characters/humans/gloria-rourke.md` | Human | Casino creative and entertainment director | Lodestar / Palladium | Creator-approved sandbox | gloria-rourke, marcia-hale |
 | Ruby Rourke / Ruby Ransom | `docs/music/collectives/ruby-ransom.md` | Human | Aspiring singer-songwriter | Lodestar / Starlight Fidelity | Creator-approved sandbox | ruby-ransom, garage-soul |
@@ -50,3 +51,7 @@ trial by stone
 public contest chamber
 stone witness
 ```
+
+## Relationship lookup (author-only, 2026-12-15)
+
+[Miles Buhrstone, Marcia Hale and Vincent Hale](../worldbuilding/lodestar/miles-marcia-vincent-continuity.md): approved post-separation romance, Vincent knows and is happy for them, Marcia remains his muse. See individual profiles and Hale–Rourke continuity.

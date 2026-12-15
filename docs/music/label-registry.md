@@ -142,3 +142,7 @@ Sable Sail and [Violet Vein](collectives/violet-vein.md) are the documented sand
 ## Starlight Fidelity roster expansion (2026-12-13)
 
 [Ruby Ransom](collectives/ruby-ransom.md), Ruby Rourke, is the second documented artist. Signing part of Vincent's business arrangement with Victor Rourke. Garage soul, psychedelic doo-wop, surf rock and vintage rock and roll. Nobody's Little Girl is first-single candidate, not yet written. Vincent remains owner of [Starlight Fidelity Records](labels/starlight-fidelity-records.md).
+
+## Starlight Fidelity roster and album update (2026-12-15)
+
+[Miles Buhrstone](collectives/miles-buhrstone.md) is the third documented artist, established singer-songwriter and producer. [Nowhere Special](collectives/miles-buhrstone/nowhere-special.md) album in development with three songs. Ruby Ransom has two developed songs, Passenger Seat and Love Me When I'm Gone. Vincent remains current owner. No completed Ruby album or verified audio masters. See [label profile](labels/starlight-fidelity-records.md).

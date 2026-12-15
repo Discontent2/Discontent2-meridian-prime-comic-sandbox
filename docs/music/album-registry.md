@@ -26,6 +26,7 @@ Suno album prompt lookup
 
 | Album / Project | Artist | Type | Status | Primary Style | Notes |
 |---|---|---|---|---|---|
+| Nowhere Special | Miles Buhrstone | Studio album in development | Three songs developed; further candidates | Psychedelic cowboy pop / cinematic orchestral country | Starlight Fidelity Records; [album master](collectives/miles-buhrstone/nowhere-special.md); title track, Nothing (formerly Nothing Left but the Road), Three Almost Happy Homes. No verified audio masters. |
 | The Best of Vincent Hale | Vincent Hale | Greatest hits compilation / 9 tracks | Creator-declared creatively complete | 1960s orchestral romantic pop / lounge / easy listening | Starlight Fidelity Records; [album master](collectives/vincent-hale/the-best-of-vincent-hale.md); A Thousand Ways to Love You is approved closer; The Long Traverse included. Cover approved; source asset record only, no binary or audio masters. |
 | Private Anatomy | Violet Vein | Debut studio album / 10 tracks | Creator-requested sandbox archive | Oneiric Goth / Nautwave / industrial acid / dark dub | Night Bloom Records. [Album master](collectives/violet-vein/private-anatomy.md). Tracklist, cover direction, production targets and album copy saved; no verified audio masters. |
 | Creature Tracks | Gentrification | Song cycle / creature-track project | Working sandbox project | Underground Beach Goth | Creature songs based on Collab intake encounter-fauna concepts. Dirty cassette surf-goth, haunted beach carnival, trash humor, roadside dread. |
