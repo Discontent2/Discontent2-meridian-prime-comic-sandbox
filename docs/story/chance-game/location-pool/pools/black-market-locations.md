@@ -399,3 +399,7 @@ It must not be used to:
 ## Final Guiding Principle
 
 The Low Road Roadhouse does not reveal the truth behind the route. It reveals who profits when the route is lied about.
+
+## Music continuity cross-reference (2026-12-15)
+
+Creator approved this venue as the first professional singing venue of [Patsy Lane](../../../music/collectives/patsy-lane.md), approximately nineteen. [Miles Buhrstone](../../../music/collectives/miles-buhrstone.md) frequented it as a hauler, recognized her talent and later first broadcast a Patsy Lane recording. His association with Low Road Radio is possible, not fixed. Venue age, exact chronology, ownership and recording circumstances open. Later alias Dela Primevère is author-only link to origins. No change to non-canon/hold-in-sandbox status, Book One placement, local false-report or protected-object/signal/geology guardrails.

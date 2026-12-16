@@ -84,3 +84,7 @@ Ten-track album sequence developed, cover approved, sleeve catalogue SF-1074. Re
 - [Don't Wait Up](../songs/miles-buhrstone/dont-wait-up.md)
 
 [Approved cover-art record](miles-buhrstone/cover-art.md). Working producer credit Miles Buhrstone; tracklist and descriptions archived in album master. No real recording master uploaded.
+
+## Low Road / Dela Primevère update (2026-12-15)
+
+Creator approved [The Low Road Roadhouse](../../story/chance-game/location-pool/pools/black-market-locations.md) as Patsy's first professional venue at approximately nineteen. Miles frequented it as a hauler, recognized her talent and later first broadcast her recording. Possible association with Low Road Radio remains open. Venue founding date and Book One placement guardrails unchanged. Her approved later alias is [Dela Primevère](patsy-lane.md), still unsigned. A Little Less Forever retains original Patsy Lane credit and unresolved provenance/rights. No more lost tapes recovered. Blurry woman on Nowhere Special sleeve remains unidentified.

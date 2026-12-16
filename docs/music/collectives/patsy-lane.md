@@ -1,6 +1,8 @@
 ---
 artist: Patsy Lane
-identity: First professional alias; birth name and later stage name undecided
+identity: First professional alias; birth name undecided
+later_stage_name: Dela Primevère
+later_debut_concept: Controlling Interest
 species: Human
 age_working: 37
 status: Creator-approved sandbox character development; author-only details
@@ -10,19 +12,19 @@ genres_later: [noir jazz, vintage lounge, orchestral blues, exotica]
 tags: [patsy-lane, femme-fatale, prime-ops, roadhouse, palladium, starlight-fidelity, lost-recordings]
 created: 2026-12-15
 ---
-# Patsy Lane / unnamed later identity
+# Patsy Lane / Dela Primevère
 
-Patsy Lane is the creator-selected **first professional identity**, not her birth name or later glamorous stage name. Do not assign Judith Mercer, Lana Devereaux, Cleo Vane or any other suggested name without approval. Human woman, working age 37, born on Meridian Prime near Prime Ops. Outsider seeking entry into the Lodestar entertainment establishment. Genuine musical talent, sophisticated witty glamorous public persona, disciplined financial habits, exceptional social intelligence, fear of dependency, sometimes mistakes kindness for weakness. Champagne gold, scarlet and black suggested palette. Real-world creative references: Catherine Tramell (psychological ambiguity), Peggy Lee (restrained smoky delivery), Jessica Rabbit (theatrical glamour); not in-world people. Not a conventional villain or murderer.
+Patsy Lane is the creator-selected **first professional identity**, not her birth name. Her creator-approved mature stage identity is **Dela Primevère**. Birth name remains undecided. Human woman, working age 37, born on Meridian Prime near Prime Ops. Outsider seeking entry into the Lodestar entertainment establishment. Genuine musical talent, sophisticated witty glamorous public persona, disciplined financial habits, exceptional social intelligence, fear of dependency, sometimes mistakes kindness for weakness. Champagne gold, scarlet and black suggested palette. Real-world creative references: Catherine Tramell (psychological ambiguity), Peggy Lee (restrained smoky delivery), Jessica Rabbit (theatrical glamour); not in-world people. Not a conventional villain or murderer.
 
 ## Author-only chronology
 
 - Impoverished industrial-district childhood; mother worked hospitality and sought security through relationships with wealthy men, without lasting success. Patsy learns affection and security are different things.
 - At 17–18 (working ages) she becomes a mother with her first genuine love, an unnamed working-class industrial mechanic near Prime Ops. He wanted a modest stable family life, she wanted to escape poverty. She left him; he eventually happily remarried, maintains close relationship with their daughter. She sometimes wonders about the life she left.
-- Around nineteen, begins singing at a roadhouse for haulers, industrial workers and traveling businessmen. Country ballads, blues standards, romantic songs; genuine warmth before polished glamour. Exact roadhouse name/location not established. Encounters unnamed older nightclub proprietor who becomes lover, mentor and unofficial business partner. He recognizes her talent, funds instruction/recordings and provides opportunities and a comfortable upbringing for her daughter, whom he genuinely cares for. He is not the biological father.
+- Around nineteen, begins singing at a roadhouse for haulers, industrial workers and traveling businessmen. Country ballads, blues standards, romantic songs; genuine warmth before polished glamour. Creator subsequently selected The Low Road Roadhouse on the NCI / Prime Ops edge (see update below). Encounters unnamed older nightclub proprietor who becomes lover, mentor and unofficial business partner. He recognizes her talent, funds instruction/recordings and provides opportunities and a comfortable upbringing for her daughter, whom he genuinely cares for. He is not the biological father.
 - Early formative betrayal: proprietor persuades her to accept responsibility for a financial offense connected to his business that she only partially understood. She believes his promise of protection; receives a criminal conviction but avoids imprisonment. His intervention makes her feel indebted to him. Exact offense and jurisdiction not fixed. Her compositions and master recordings become company property; no specific separate plagiarism incident fixed. Miles Buhrstone is first radio broadcaster to play a Patsy Lane recording, recognizes her voice later. Possible rare first-single pressing; not an established recovered artifact.
 - Approx. 22–32: genuine early romance with proprietor gradually deteriorates into unofficial business partnership. He refuses to marry despite her contributions to the establishments. She has little legal ownership. His declining health is concealed; she discovers it and increasingly assumes responsibilities, cares for him, grows resentful and insecure.
 - Approx. 32–35: she arranges forged business ownership and recording rights agreements to obtain assets she believes she earned; not an amended will as preferred documents. He dies naturally from progressive illness; **she did not cause his death**. His adult children from previous marriage successfully challenge her claims to business and recordings, financially devastating her. No additional criminal conviction established for the forgery dispute; distinct from early financial conviction. Public rumors about death may be more sensational; she rarely corrects them. Heirs have legitimate grievances, not one-dimensional villains.
-- Approx. 35–37: financial recovery, reinvention, relocation to Lodestar under new stage identity (unnamed). Modest apartment and carefully maintained wardrobe; saves money relentlessly. Keeps former lover's wristwatch wound, never wears it publicly. Grief and dishonesty coexist. Age bands are working chronology, not absolute dates.
+- Approx. 35–37: financial recovery, reinvention, relocation to Lodestar under new stage identity (Dela Primevère). Modest apartment and carefully maintained wardrobe; saves money relentlessly. Keeps former lover's wristwatch wound, never wears it publicly. Grief and dishonesty coexist. Age bands are working chronology, not absolute dates.
 
 ## Daughter and relationships
 
@@ -38,7 +40,7 @@ Initial engagement in smaller cocktail lounge inside Palladium; Gloria recognize
 
 Early Patsy Lane: country lounge, acoustic/pedal steel guitar, gentle orchestral strings, youthful warmth and sincere phrasing; Patsy Cline is an external creative reference. **Creator instruction: leave remaining lost tapes lost for now.** Sole developed exception: A Little Less Forever, a lost original-era duet with Miles Buhrstone. No other new songs, recovered recordings, reissues or titles to be invented at this stage. In-world recording rights remain with former lover's company, possible private copies are not recovered production assets.
 
-Later identity: 1957–1969 vintage nightclub lounge, noir jazz, sophisticated orchestral blues, exotica. Smoky mature female low mezzo-soprano, controlled breath, precise diction, restrained vibrato, teasing conversational delivery, velvety lower register. Upright bass, finger snaps, brushed drums, muted trumpet, vibraphone, grand piano, subtle guitar, strings and woodwinds; warm analog ribbon microphone and chamber reverb. Contrast Ruby's raw garage soul. Lyrics use romance as a double meaning for ownership, leverage, independence. Candidate album titles Terms of Endearment, Controlling Interest, Everything Has a Price, The Art of Wanting, Assets and Affairs, A Woman of Means; none approved. No mature songs developed or released.
+Later identity: 1957–1969 vintage nightclub lounge, noir jazz, sophisticated orchestral blues, exotica. Smoky mature female low mezzo-soprano, controlled breath, precise diction, restrained vibrato, teasing conversational delivery, velvety lower register. Upright bass, finger snaps, brushed drums, muted trumpet, vibraphone, grand piano, subtle guitar, strings and woodwinds; warm analog ribbon microphone and chamber reverb. Contrast Ruby's raw garage soul. Lyrics use romance as a double meaning for ownership, leverage, independence. Creator subsequently approved Controlling Interest as the mature debut album concept; other titles superseded as debut candidates. No mature songs developed or released.
 
 ### Preliminary later-identity Suno style foundation
 ```text
@@ -47,10 +49,34 @@ Late-1950s and 1960s seductive noir jazz, vintage nightclub lounge, sophisticate
 
 ## Open decisions
 
-Birth name, later professional alias, daughter/father/proprietor names, roadhouse identity, offense specifics, precise contracts, chronological dates and eventual label acquisition all remain undecided. No further recording prompts for lost catalogue. All development sandbox only, non-canon until promoted.
+Birth name, daughter/father/proprietor names, roadhouse founding chronology, offense specifics, precise contracts, chronological dates and eventual label acquisition all remain undecided. No further recording prompts for lost catalogue. All development sandbox only, non-canon until promoted.
 
 [Starlight Fidelity](../labels/starlight-fidelity-records.md) · [Miles Buhrstone](miles-buhrstone.md) · [Palladium](../../worldbuilding/lodestar/the-palladium.md) · [Hale–Rourke continuity](../../worldbuilding/lodestar/hale-rourke-family-continuity.md).
 
 ## Lost duet — creator-confirmed exception
 
-[A Little Less Forever](../songs/miles-buhrstone/a-little-less-forever.md), track 07 on [Nowhere Special](miles-buhrstone/nowhere-special.md), features Patsy Lane under her original professional identity, not Ruby Ransom or Patsy's later alias. Creator corrected proposal of a newly recorded duet: “This is a lost track so it is Patsy.” Creator then praised the song. Working context: recorded during early career with Miles; included as previously lost recording on his album. Exact recording date, provenance, legal rights and reissue circumstances unresolved. No literal romance between performers established. Remaining tapes remain lost; no actual audio supplied. Later stage name still undecided.
+[A Little Less Forever](../songs/miles-buhrstone/a-little-less-forever.md), track 07 on [Nowhere Special](miles-buhrstone/nowhere-special.md), features Patsy Lane under her original professional identity, not Ruby Ransom or Patsy's later alias. Creator corrected proposal of a newly recorded duet: “This is a lost track so it is Patsy.” Creator then praised the song. Working context: recorded during early career with Miles; included as previously lost recording on his album. Exact recording date, provenance, legal rights and reissue circumstances unresolved. No literal romance between performers established. Remaining tapes remain lost; no actual audio supplied. Later stage name subsequently approved as Dela Primevère.
+
+## Creator-approved mature identity update (2026-12-15)
+
+**Dela Primevère** (exact spelling, grave accent and condensed Dela) is the approved mature recording identity. **Controlling Interest** is the approved debut title and concept. Creator selected Platinum Ice Queen appearance and refined smoky low mezzo-soprano vocal foundation. Human, approximately 37, industrial upbringing near Prime Ops. Still prospective Starlight Fidelity artist, not signed; Vincent remains owner. Sandbox continuity only.
+
+### Author-only naming rationale
+Creator perceives this social circle as Italian-inspired culturally, not literal Italian ancestry. A French-inspired name marks her as an outsider. Creator researched Devereaux, considered Delarue because of her start at The Low Road Roadhouse, then rejected the conspicuous road association. Prime Ops inspired Primevère (French for primrose); Dela deliberately condenses De La, reflecting her imperfect understanding of distant terrestrial culture and limited schooling. Her aspiration to a perfect name contains a human imperfection; do not correct spelling or make it a recurring joke. Botanical echoes of her daughter's horticulture and Marcia's garden are thematic readings, not the original motive. Suggested, not fixed: she chooses the alias herself without inventing French ancestry or an aristocratic backstory.
+
+### The Low Road years
+At approximately nineteen Patsy begins her professional singing career at [The Low Road Roadhouse](../../story/chance-game/location-pool/pools/black-market-locations.md), existing sandbox venue on unofficial spur at NCI / Prime Ops edge. Miles frequented it during his hauling years, recognized her talent and subsequently first broadcast a Patsy Lane recording. Possible association with Low Road Radio remains open (no station or employment fixed). Venue founding date and historical chronology open; preserve protected Book One route restrictions and existing non-canon status. No other recovered tapes or early songs authorized.
+
+### Approved visual direction and proposed details
+Platinum Ice Queen: mature mid-century glamour, champagne gold, scarlet, black, amber, ivory. Suggested specifics not individually locked: 5'7", sculpted shoulder-length platinum waves, natural dark blonde hair, pale grey-green eyes, fair warm ivory complexion, voluptuous statuesque hourglass figure, scarlet lipstick, winged eyeliner, small beauty mark near mouth, amber/iris/sandalwood fragrance, genuine diamond earrings, satin/silk and gloves. May bleach her own hair and dress more simply around daughter. No definitive portrait approved. Suggested mannerisms: low unhurried speaking voice, steady gaze, allows silence, warm genuine laugh beneath public laugh, remembers staff names, winds former lover's watch nightly (keeping it wound and not wearing it publicly already approved). Genuine enjoyment of rehearsals and generosity toward accompanying musicians proposed, not fixed. Three identities are psychological facets, not separate personalities. Oliver's independent ownership and Marcia's choices are thematic foils, not new events.
+
+### Approved refined Suno vocal foundation (artist-free)
+```text
+Late-1950s and 1960s sophisticated noir jazz, vintage cocktail lounge, orchestral blues and exotic pop. Distinctive mature female low mezzo-soprano, smoky velvet chest resonance, rich rounded lower register, intimate close-miked delivery, immaculate diction, controlled breath, subtle natural vibrato, conversational melodic phrasing, playful delayed phrasing behind the beat, restrained sensuality, elegant dry humor. Same recognizable female lead throughout. Never belts or oversings. Hypnotic upright bass, brushed acoustic drums, finger snaps, muted trumpet, vibraphone, grand piano, subtle hollow-body jazz guitar, mysterious woodwinds and cinematic strings. Spacious arrangements, dramatic pauses, natural chamber reverb, vintage ribbon microphone warmth, authentic analog tape saturation. Luxurious midnight atmosphere, dangerous romance, sophisticated femininity, psychological ambiguity.
+```
+Suggested exclusions: Modern pop vocals, youthful soprano, gravelly garage-rock vocals, aggressive belting, excessive melisma, exaggerated breathiness, theatrical Broadway singing, contemporary smooth jazz, modern R&B, EDM, trap percussion, modern synthesizers, autotune, glossy digital mastering.
+
+Vocal principle: intimacy without vulnerability; retain warmth while refining country inflections. Distinct from Ruby. Repeat gender/register/identity in every sung or spoken section. No verified audio or mature song yet.
+
+### Next development
+[Controlling Interest](dela-primevere/controlling-interest.md) is the approved concept, not existing release. Proposed next topic: former nightclub proprietor, possibly cultured self-made Italian-inspired Meridian Prime businessman. Name, offense, family history, exact details remain open. No new song. Main canon unchanged.
