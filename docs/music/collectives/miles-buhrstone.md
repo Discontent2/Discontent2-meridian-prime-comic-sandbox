@@ -61,7 +61,7 @@ Creator reported Suno 6.1 Pro and 6.1 Wild release, Dec 15 conversation. Aim: te
 
 ## Album
 
-[Nowhere Special](miles-buhrstone/nowhere-special.md) (creator-selected title, replacing The Long Way to Nowhere). Six developed tracks; first two positively received; third prompted new relationship development; fourth features Ruby Ransom and was praised.
+[Nowhere Special](miles-buhrstone/nowhere-special.md) (creator-selected title, replacing The Long Way to Nowhere). Ten developed tracks; first two positively received; third prompted new relationship development; fourth features Ruby Ransom and was praised; seventh is previously lost Patsy Lane duet, praised by creator.
 - [Nowhere Special](../songs/miles-buhrstone/nowhere-special.md)
 - [Nothing](../songs/miles-buhrstone/nothing.md) (formerly Nothing Left but the Road, creator renamed)
 - [Three Almost Happy Homes](../songs/miles-buhrstone/three-almost-happy-homes.md)
@@ -72,6 +72,15 @@ Creator reported Suno 6.1 Pro and 6.1 Wild release, Dec 15 conversation. Aim: te
 
 ## Patsy Lane (author-only)
 
-Miles was the first radio broadcaster to play [Patsy Lane](patsy-lane.md), the future unnamed femme fatale's early roadhouse identity. He may own an early pressing and recognize her later. Creator wants lost tapes to remain lost; no recovered recording or new Patsy track established.
+Miles was the first radio broadcaster to play [Patsy Lane](patsy-lane.md), the future unnamed femme fatale's early roadhouse identity. He may own an early pressing and recognize her later. Creator wants remaining lost tapes to remain lost. Exception: A Little Less Forever is an original-era lost duet featuring Patsy Lane, included on Nowhere Special; circumstances of rediscovery and rights unresolved.
 
-No final album sequence, release date, cover art, catalogue number or verified audio master yet. Keep author-only biography distinct from public lyrics.
+Ten-track album sequence developed, cover approved, sleeve catalogue SF-1074. Release date and verified audio masters not established. Keep author-only biography distinct from public lyrics.
+
+## Album completion update
+
+- [A Little Less Forever](../songs/miles-buhrstone/a-little-less-forever.md) (feat. Patsy Lane; previously lost recording, creator praised)
+- [Last Call at the End of the World](../songs/miles-buhrstone/last-call-at-the-end-of-the-world.md)
+- [Somewhere She Still Laughs](../songs/miles-buhrstone/somewhere-she-still-laughs.md)
+- [Don't Wait Up](../songs/miles-buhrstone/dont-wait-up.md)
+
+[Approved cover-art record](miles-buhrstone/cover-art.md). Working producer credit Miles Buhrstone; tracklist and descriptions archived in album master. No real recording master uploaded.

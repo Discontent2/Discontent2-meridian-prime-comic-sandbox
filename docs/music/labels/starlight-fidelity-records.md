@@ -35,3 +35,7 @@ Three documented artists: Vincent Hale (owner and flagship), [Ruby Ransom](../co
 ## Additional development (2026-12-15)
 
 [Nowhere Special](../collectives/miles-buhrstone/nowhere-special.md) now has six developed songs including Ruby duet [A Woman Made of Rain](../songs/miles-buhrstone/a-woman-made-of-rain.md), [The Man Who Sold Tomorrow](../songs/miles-buhrstone/the-man-who-sold-tomorrow.md) and [Seven Miles of Silence](../songs/miles-buhrstone/seven-miles-of-silence.md). No verified audio masters. Author-only prospective fourth artist: [Patsy Lane / unnamed later identity](../collectives/patsy-lane.md), a talented Palladium lounge singer with the long-term ambition to acquire the label. Gloria's patronage and Victor affair are developed future arc, not completed events. She is not yet signed; Vincent remains owner. Her early recordings remain lost to the production project by explicit creator instruction.
+
+## Album completion update — Nowhere Special
+
+Miles's [Nowhere Special](../collectives/miles-buhrstone/nowhere-special.md) now has ten complete song prompts and lyrics, an approved roadhouse sleeve ([cover record](../collectives/miles-buhrstone/cover-art.md)), proposed vinyl side sequence and short description. Sleeve reads STEREO SF-1074. Guest singers: Ruby Ransom on track 04, Patsy Lane on track 07 (lost recording from her original career, not her later identity). No change to label ownership or current roster; Patsy's later signing remains prospective. No verified audio masters, release date or legal transfer of old recording rights.

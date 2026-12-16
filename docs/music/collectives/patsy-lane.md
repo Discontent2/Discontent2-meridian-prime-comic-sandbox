@@ -36,7 +36,7 @@ Initial engagement in smaller cocktail lounge inside Palladium; Gloria recognize
 
 ## Musical direction
 
-Early Patsy Lane: country lounge, acoustic/pedal steel guitar, gentle orchestral strings, youthful warmth and sincere phrasing; Patsy Cline is an external creative reference. **Creator instruction: leave lost tapes lost for now.** No new songs, recovered recordings, audio assets, reissues or titles to be invented at this stage. In-world recording rights remain with former lover's company, possible private copies are not recovered production assets.
+Early Patsy Lane: country lounge, acoustic/pedal steel guitar, gentle orchestral strings, youthful warmth and sincere phrasing; Patsy Cline is an external creative reference. **Creator instruction: leave remaining lost tapes lost for now.** Sole developed exception: A Little Less Forever, a lost original-era duet with Miles Buhrstone. No other new songs, recovered recordings, reissues or titles to be invented at this stage. In-world recording rights remain with former lover's company, possible private copies are not recovered production assets.
 
 Later identity: 1957–1969 vintage nightclub lounge, noir jazz, sophisticated orchestral blues, exotica. Smoky mature female low mezzo-soprano, controlled breath, precise diction, restrained vibrato, teasing conversational delivery, velvety lower register. Upright bass, finger snaps, brushed drums, muted trumpet, vibraphone, grand piano, subtle guitar, strings and woodwinds; warm analog ribbon microphone and chamber reverb. Contrast Ruby's raw garage soul. Lyrics use romance as a double meaning for ownership, leverage, independence. Candidate album titles Terms of Endearment, Controlling Interest, Everything Has a Price, The Art of Wanting, Assets and Affairs, A Woman of Means; none approved. No mature songs developed or released.
 
@@ -47,6 +47,10 @@ Late-1950s and 1960s seductive noir jazz, vintage nightclub lounge, sophisticate
 
 ## Open decisions
 
-Birth name, later professional alias, daughter/father/proprietor names, roadhouse identity, offense specifics, precise contracts, chronological dates and eventual label acquisition all remain undecided. No new recording prompts for lost catalogue. All development sandbox only, non-canon until promoted.
+Birth name, later professional alias, daughter/father/proprietor names, roadhouse identity, offense specifics, precise contracts, chronological dates and eventual label acquisition all remain undecided. No further recording prompts for lost catalogue. All development sandbox only, non-canon until promoted.
 
 [Starlight Fidelity](../labels/starlight-fidelity-records.md) · [Miles Buhrstone](miles-buhrstone.md) · [Palladium](../../worldbuilding/lodestar/the-palladium.md) · [Hale–Rourke continuity](../../worldbuilding/lodestar/hale-rourke-family-continuity.md).
+
+## Lost duet — creator-confirmed exception
+
+[A Little Less Forever](../songs/miles-buhrstone/a-little-less-forever.md), track 07 on [Nowhere Special](miles-buhrstone/nowhere-special.md), features Patsy Lane under her original professional identity, not Ruby Ransom or Patsy's later alias. Creator corrected proposal of a newly recorded duet: “This is a lost track so it is Patsy.” Creator then praised the song. Working context: recorded during early career with Miles; included as previously lost recording on his album. Exact recording date, provenance, legal rights and reissue circumstances unresolved. No literal romance between performers established. Remaining tapes remain lost; no actual audio supplied. Later stage name still undecided.
