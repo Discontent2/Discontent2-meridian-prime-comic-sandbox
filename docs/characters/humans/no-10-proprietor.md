@@ -1,13 +1,14 @@
 ---
-name: Unnamed No. 10 proprietor
+name: Giovanni "Gio" Bellandi
+aliases: [Giovanni Bellandi, Gio Bellandi, No. 10 proprietor]
 species: Human
-status: Creator-approved working sandbox character; name unresolved; author-only history
+status: Creator-approved working sandbox character; author-only history
 location: Prime Ops
 role: Self-made hospitality and entertainment entrepreneur
 tags: [no-10-proprietor, no-10, patsy-lane, dela-primevere, widower, inheritance, hospitality, prime-ops, lost-recordings]
 created: 2026-12-15
 ---
-# No. 10 proprietor (unnamed)
+# Giovanni “Gio” Bellandi
 
 Former lover, mentor and unofficial business partner of [Patsy Lane / Dela Primevère](../../music/collectives/patsy-lane.md). Acquired and transformed the already-existing [No. 10](../../worldbuilding/prime-ops/no-10.md). Not Victor Rourke. Creator explicitly chose self-made man who escaped poverty and widower (option A). Subsequent agreement covers diversified business direction and inheritance development; specifics below distinguished from final locks.
 
@@ -27,6 +28,10 @@ Suggested dialogue (not a fixed scene): "We ought to put something in writing." 
 
 ## Appearance and unresolved decisions
 
-Preferred candidate Salvatore Bellandi (Sal), not selected. Other candidates Marcello Moretti, Augusto Vescari, Enzo Valenti, Vittorio Bellano, Renato Lombardi. Proposed age ~47 at first meeting and ~62 at death (working only); broad slightly heavy build, dark hair silver at temples, brown eyes, tailored suits, warm smile, quality over flash. No definitive portrait. Birth name, first wife's name, number/names of adult children, company names, exact assets, precise dates, diagnosis, offense, contracts and estate terms undecided. Wristwatch: established Patsy keeps it wound and does not wear publicly; proposed first expensive purchase and legitimate lifetime gift, not locked. Proposed ritual nightly winding. His denial of time and her obsession with ownership are thematic links to Controlling Interest, not new lyrics.
+Creator confirmed Giovanni “Gio” Bellandi. Earlier Salvatore Bellandi and alternative names superseded; not aliases. Proposed age ~47 at first meeting and ~62 at death (working only); broad slightly heavy build, dark hair silver at temples, brown eyes, tailored suits, warm smile, quality over flash. No definitive portrait. First wife's name, names of older two adult children, company names, exact assets, precise dates, diagnosis, offense, contracts and estate terms undecided. Wristwatch: established Patsy keeps it wound and does not wear publicly; proposed first expensive purchase and legitimate lifetime gift, not locked. Proposed ritual nightly winding. His denial of time and her obsession with ownership are thematic links to Controlling Interest, not new lyrics.
 
 Sandbox only. No new recordings, no main canon changes.
+
+## Family and name update (2026-12-15)
+
+Creator selected Giovanni “Gio” Bellandi and agreed to the Bellandi surname. Three adult children from his first marriage: eldest son, middle daughter and youngest son Luca Bellandi, later artist **No One Zero**. See [Bellandi family](../../worldbuilding/prime-ops/bellandi-family.md) and [No One Zero artist master](../../music/collectives/no-one-zero.md). Family is considerate of Luca's romantic ambiguity; no orientation assigned, no requirement to reveal or resolve it. Suggested Gio does not pressure him about marriage; disagreements focus on artistic ambitions and family business rather than private romantic identity. Suggested Gio is used by old employees/friends and Giovanni by Patsy in serious/intimate moments. Earlier proposed ages remain working only. Names Alessandro “Sandro” and Francesca, specific sibling jobs and allocations, and any specific creative partnership or inherited label are proposals. No change to established illness, death, inheritance or lost-recordings boundaries.
