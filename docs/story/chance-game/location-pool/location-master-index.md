@@ -27,3 +27,7 @@ None yet.
 ## Promoted-to-Canon Location Seeds
 
 - Craton Geodeum: owner-approved canon concept; full canon source lives in `Discontent2/meridian-prime/docs/worldbuilding/craton/craton-geodeums.md`.
+
+## Music cross-reference (2026-12-15)
+
+The Low Road Roadhouse is the creator-approved first professional singing venue of Patsy Lane (later Dela Primevère); see [artist profile](../../../music/collectives/patsy-lane.md). Existing placement and canon-review status unchanged.

@@ -146,3 +146,7 @@ Sable Sail and [Violet Vein](collectives/violet-vein.md) are the documented sand
 ## Starlight Fidelity roster and album update (2026-12-15)
 
 [Miles Buhrstone](collectives/miles-buhrstone.md) is the third documented artist, established singer-songwriter and producer. [Nowhere Special](collectives/miles-buhrstone/nowhere-special.md) album in development with three songs. Ruby Ransom has two developed songs, Passenger Seat and Love Me When I'm Gone. Vincent remains current owner. No completed Ruby album or verified audio masters. See [label profile](labels/starlight-fidelity-records.md).
+
+## Dela Primevère prospective artist update (2026-12-15)
+
+[Artist profile](collectives/patsy-lane.md) · [Controlling Interest](collectives/dela-primevere/controlling-interest.md). Creator-approved mature alias and debut concept, not a signed artist or release. Vincent Hale remains owner; no roster change. Miles's Nowhere Special is creatively complete (ten tracks), including original-era Patsy Lane lost duet.
