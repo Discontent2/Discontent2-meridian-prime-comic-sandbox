@@ -21,3 +21,7 @@ Approved Platinum Ice Queen aesthetic. Proposed champagne gold, scarlet, black, 
 
 ## Production workflow
 For each song: title/concept; researched reference analysis (published vs direct audio distinguished); Meridian Prime connection; tempo/meter/duration; artist-free style under 1,000 characters; original lyrics with bracketed arrangement instructions and repeated mature female low mezzo-soprano identity in EVERY sung/spoken section; exclusions; suggested Weirdness/Style/Audio Influence and model as creative recommendations, not guarantees. Analog recording character. No new Patsy Lane songs or recovered recordings; A Little Less Forever sole exception under original alias.
+
+## No. 10 thematic continuity (2026-12-15)
+
+See [No. 10](../../../worldbuilding/prime-ops/no-10.md) and [its unnamed proprietor](../../../characters/humans/no-10-proprietor.md). Patsy's years as singer and unofficial executive, her lover's denial of mortality and failure to secure her future, her unsuccessful forgery and the loss of access to recordings inform the mature album's themes of ownership, dependence, love and time. The story is author-only subtext, not a literal album narrative or approved song list. The wristwatch is an established private memorial; specific song use remains open.
