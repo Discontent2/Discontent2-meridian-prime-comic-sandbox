@@ -194,3 +194,15 @@
 | `midjourney-flow-capcut-suno` | The Thirteenth Gust | `docs/media/halloween/the-thirteenth-gust-broadcast-special.md` | Stills, eight-second video, editing, original score workflow |
 
 **Media lookup:** [Meridian Prime media index](../media/README.md) · [The Thirteenth Gust treatment](../media/halloween/the-thirteenth-gust-broadcast-special.md) · [KPRM-TV 13 Halloween Ident V1 — approved](../media/halloween/kprm-tv-13-halloween-ident-v1-approved.md).
+
+## No. 10 / Dela Primevère search aliases (2026-12-15)
+
+| Tag / Search phrase | Entry | File | Notes |
+|---|---|---|---|
+| `no-10`, No. 10, NO. 10, No 10, Number Ten, 10 | No. 10 | `docs/worldbuilding/prime-ops/no-10.md` | Prime Ops historic supper club; regulars call it 10 |
+| `mcmurdo`, `hut-10`, `coffee-house` | No. 10 | `docs/worldbuilding/prime-ops/no-10.md` | Real-world inspiration, not in-world venue names |
+| `the-house-ten-built`, `tenet-nocsid-i`, `rob-holliday`, `horus-skelton` | No. 10 historical patron connection | `docs/worldbuilding/prime-ops/no-10.md` | Distinct from protected main-canon cabin; historical visits only |
+| `no-10-proprietor`, nightclub proprietor, Salvatore Bellandi (candidate only) | Unnamed No. 10 proprietor | `docs/characters/humans/no-10-proprietor.md` | Self-made widower; personal name not fixed |
+| `patsy-lane`, `dela-primevere`, Dela Primevère | Dela Primevère / Patsy Lane | `docs/music/collectives/patsy-lane.md` | Mature alias approved; No. 10 years; unsigned |
+| `controlling-interest`, Controlling Interest | Dela Primevère album concept | `docs/music/collectives/dela-primevere/controlling-interest.md` | Approved concept, no songs |
+| `inheritance`, `lost-recordings`, `widower`, hospitality magnate | No. 10 proprietor | `docs/characters/humans/no-10-proprietor.md` | Author-only history; intentions unresolved |

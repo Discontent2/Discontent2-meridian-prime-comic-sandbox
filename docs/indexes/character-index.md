@@ -6,7 +6,8 @@
 | Character | File | People / Species | Role | Primary Setting Tie | Status | Key Tags |
 |---|---|---|---|---|---|---|
 | Miles Buhrstone | `docs/music/collectives/miles-buhrstone.md` | Human | Former Traverse hauler, broadcaster, singer-songwriter and producer | Meridian Prime / Lodestar / Starlight Fidelity | Creator-approved sandbox | miles-buhrstone, nowhere-special, cowboy-pop, wolves-mouth, marcia-hale |
-| Patsy Lane (first stage alias; later name undecided) | `docs/music/collectives/patsy-lane.md` | Human | Roadhouse singer / future femme fatale | Prime Ops / Lodestar / Palladium | Creator-approved sandbox | patsy-lane, lost-recordings, starlight-fidelity |
+| Dela Primevère / Patsy Lane | `docs/music/collectives/patsy-lane.md` | Human | Singer, unofficial hospitality executive, prospective Starlight artist | Low Road Roadhouse / No. 10 / Prime Ops / Palladium | Creator-approved sandbox | dela-primevere, patsy-lane, no-10, controlling-interest, lost-recordings, starlight-fidelity |
+| No. 10 proprietor (unnamed) | `docs/characters/humans/no-10-proprietor.md` | Human | Self-made hospitality and entertainment entrepreneur, widower, Patsy's former lover and mentor | Prime Ops / No. 10 | Creator-approved sandbox; name unresolved; author-only history | no-10-proprietor, inheritance, hospitality, patsy-lane, widower |
 | Victor Rourke | `docs/characters/humans/victor-rourke.md` | Human | Casino proprietor, organized-crime figure | Lodestar / Palladium | Creator-approved sandbox | victor-rourke, palladium |
 | Gloria Rourke | `docs/characters/humans/gloria-rourke.md` | Human | Casino creative and entertainment director | Lodestar / Palladium | Creator-approved sandbox | gloria-rourke, marcia-hale |
 | Ruby Rourke / Ruby Ransom | `docs/music/collectives/ruby-ransom.md` | Human | Aspiring singer-songwriter | Lodestar / Starlight Fidelity | Creator-approved sandbox | ruby-ransom, garage-soul |
