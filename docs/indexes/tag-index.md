@@ -202,7 +202,17 @@
 | `no-10`, No. 10, NO. 10, No 10, Number Ten, 10 | No. 10 | `docs/worldbuilding/prime-ops/no-10.md` | Prime Ops historic supper club; regulars call it 10 |
 | `mcmurdo`, `hut-10`, `coffee-house` | No. 10 | `docs/worldbuilding/prime-ops/no-10.md` | Real-world inspiration, not in-world venue names |
 | `the-house-ten-built`, `tenet-nocsid-i`, `rob-holliday`, `horus-skelton` | No. 10 historical patron connection | `docs/worldbuilding/prime-ops/no-10.md` | Distinct from protected main-canon cabin; historical visits only |
-| `no-10-proprietor`, nightclub proprietor, Salvatore Bellandi (candidate only) | Unnamed No. 10 proprietor | `docs/characters/humans/no-10-proprietor.md` | Self-made widower; personal name not fixed |
+| `no-10-proprietor`, `giovanni-bellandi`, `gio-bellandi`, Giovanni Bellandi, Gio Bellandi | Giovanni “Gio” Bellandi | `docs/characters/humans/no-10-proprietor.md` | Self-made widower; creator-selected name replaces Salvatore candidate |
 | `patsy-lane`, `dela-primevere`, Dela Primevère | Dela Primevère / Patsy Lane | `docs/music/collectives/patsy-lane.md` | Mature alias approved; No. 10 years; unsigned |
 | `controlling-interest`, Controlling Interest | Dela Primevère album concept | `docs/music/collectives/dela-primevere/controlling-interest.md` | Approved concept, no songs |
 | `inheritance`, `lost-recordings`, `widower`, hospitality magnate | No. 10 proprietor | `docs/characters/humans/no-10-proprietor.md` | Author-only history; intentions unresolved |
+
+## Bellandi family / No One Zero search aliases (2026-12-15)
+
+| Tag / Search phrase | Entry | File | Notes |
+|---|---|---|---|
+| `bellandi-family`, Bellandi siblings, Bellandi heirs | Bellandi family | `docs/worldbuilding/prime-ops/bellandi-family.md` | Three children; older siblings' proposed names not locked |
+| Alessandro Bellandi, Sandro Bellandi, Francesca Bellandi | Bellandi family | `docs/worldbuilding/prime-ops/bellandi-family.md` | Candidate names only |
+| `luca-bellandi`, Luca Bellandi, `no-one-zero`, No One Zero, NO ONE ZERO | No One Zero | `docs/music/collectives/no-one-zero.md` | Artist identity; youngest son of Gio |
+| `no-ones-hero`, No One's Hero, No. 10 wordplay | No One Zero | `docs/music/collectives/no-one-zero.md` | Childhood origin; possible album title only |
+| `orville-peck`, `masked-balladeer`, `gothic-western`, `cinematic-country`, frontier romanticism | No One Zero | `docs/music/collectives/no-one-zero.md` | External inspiration and proposed musical foundation |
