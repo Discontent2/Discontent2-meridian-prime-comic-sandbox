@@ -27,6 +27,18 @@ Suno song index
 
 | Song | Artist | Album / Project | Status | Style | Notes |
 |---|---|---|---|---|---|
+| Controlling Interest | Dela Primevère | Controlling Interest | Developed; excerpt archive | Noir jazz / lounge | [Track 1](collectives/dela-primevere/controlling-interest.md) |
+| Temperature Rising | Dela Primevère | Controlling Interest | Developed; excerpt archive | Noir jazz / lounge | [Track 2](collectives/dela-primevere/controlling-interest.md) |
+| Diamonds Don't Apologize | Dela Primevère | Controlling Interest | Developed; excerpt archive | Noir jazz / lounge | [Track 3](collectives/dela-primevere/controlling-interest.md) |
+| Make It Worth My While | Dela Primevère | Controlling Interest | Developed; excerpt archive | Noir jazz / lounge | [Track 4](collectives/dela-primevere/controlling-interest.md) |
+| Such a Lovely Liar | Dela Primevère | Controlling Interest | Developed | Noir jazz / lounge | [Track 5](collectives/dela-primevere/controlling-interest.md) |
+| Alone by Appointment | Dela Primevère | Controlling Interest | Developed | Noir jazz / lounge | [Track 6](collectives/dela-primevere/controlling-interest.md) |
+| Nothing for Sale | No One Zero | No One's Hero | Developed; excerpt archive | Gothic western / country | [Track 1](collectives/no-one-zero/no-ones-hero.md) |
+| Cold Front Coming | No One Zero | No One's Hero | Developed; excerpt archive | Gothic western / country | [Track 2](collectives/no-one-zero/no-ones-hero.md) |
+| All That Glitters | No One Zero | No One's Hero | Developed; excerpt archive | Gothic western / country | [Track 3](collectives/no-one-zero/no-ones-hero.md) |
+| Some Things Ain't Worth Buying | No One Zero | No One's Hero | Developed | Gothic western / country | [Track 4](collectives/no-one-zero/no-ones-hero.md) |
+| Pretty Little Truth | No One Zero | No One's Hero | Developed | Gothic western / country | [Track 5](collectives/no-one-zero/no-ones-hero.md) |
+| The Last Light on the Low Road | No One Zero | No One's Hero | Creator-selected recording; audio not attached | Gothic western / country | [Track 6](songs/no-one-zero/the-last-light-on-the-low-road.md) |
 | Passenger Seat | Ruby Ransom | Starlight Fidelity; album TBD | Creator positively received; prompt and lyrics archived | Psychedelic garage soul / surf rock | [Song](songs/ruby-ransom/passenger-seat.md); Corvette reference; suggested vocal reference. |
 | Love Me When I'm Gone | Ruby Ransom | Starlight Fidelity; album TBD | Prompt and lyrics developed; audio unconfirmed | Garage doo-wop / surf rock | [Song](songs/ruby-ransom/love-me-when-im-gone.md); female contralto specified in every lead section. |
 | Nowhere Special | Miles Buhrstone | [Nowhere Special](collectives/miles-buhrstone/nowhere-special.md) | Creator positively received; prompt and lyrics archived | Psychedelic country / desert folk | [Song](songs/miles-buhrstone/nowhere-special.md); working track 1, 96 BPM target. |
@@ -376,3 +388,6 @@ no realistic drums
 no real artist names
 no direct imitation
 ```
+
+## Bellandi song retrieval
+[Paired tracks and private meanings](bellandi-counterpoint.md); [Low Road revision history](songs/no-one-zero/the-last-light-on-the-low-road.md). Search: Dela Primevère, Dela Primevere, Patsy Lane, No One Zero, Luca Bellandi, yodeling, The Last Light on the Low Road, Weathered Voice, Lost Transmission, Forgotten Broadcast.
