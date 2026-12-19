@@ -391,3 +391,7 @@ no direct imitation
 
 ## Bellandi song retrieval
 [Paired tracks and private meanings](bellandi-counterpoint.md); [Low Road revision history](songs/no-one-zero/the-last-light-on-the-low-road.md). Search: Dela Primevère, Dela Primevere, Patsy Lane, No One Zero, Luca Bellandi, yodeling, The Last Light on the Low Road, Weathered Voice, Lost Transmission, Forgotten Broadcast.
+
+
+## Tender Machinery — Violet Vein (2026-12-19)
+Night Bloom Records; creator-approved sandbox album development. [Master](collectives/violet-vein/tender-machinery.md) · [Songbook, all 12](collectives/violet-vein/tender-machinery-suno.md) · [Experiments/recording](collectives/violet-vein/tender-machinery-experiments.md). Revised order: 01 Phantom Limb (formerly Phantom Pleasure), 02 Invisible Bruises, 03 Muscle Memory, 04 Blue Hours, 05 Benevolent Parasite, 06 Tender Machinery, 07 A Familiar Electricity, 08 Sleeping Beside You, 09 Almost Human, 10 Don't Explain Me, 11 Unmeasured (feat. NO ONE ZERO — imagined guitar only), 12 Nothing Between Us. Separate experiments: Benevolent Parasite reverse-reverb remix and Reverse Breath fresh attempt; Nothing Between Us Wub Wub Remix (call and response, creator successful). [Unmeasured selected style and exact embedded lyrics](collectives/violet-vein/tender-machinery-experiments.md), Suno ID 3d9a5684-09ee-4b55-8dc6-62bac860858d. No actual Zero vocals. Search: preverb, reverse breath, second voice, Auto-Tune, talking bass, Oneiric Western, After Ten.
