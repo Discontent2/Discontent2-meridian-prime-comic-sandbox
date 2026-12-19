@@ -220,3 +220,10 @@ docs/music/collectives/wet-signal-district/after-the-terminals-closed-roadmap.md
 
 ## Bellandi Counterpoint paired albums (2026-12-16)
 [Controlling Interest](collectives/dela-primevere/controlling-interest.md) and [No One's Hero](collectives/no-one-zero/no-ones-hero.md). [Author-only paired track ledger](bellandi-counterpoint.md). Next Dela 07 A Room Above the City; next Zero 07 The Ground Beneath Your Feet (proposed). Frontier folklore second Zero album proposed, untitled, not started.
+
+
+## Violet Vein sophomore album (2026-12-19)
+| Album | Artist | Status | Master / retrieval |
+|---|---|---|---|
+| Tender Machinery | Violet Vein | Creator-approved sandbox development, 12-track revised sequence, Night Bloom Records, approved cover; release date not fixed | [Album master](collectives/violet-vein/tender-machinery.md) · [Songbook](collectives/violet-vein/tender-machinery-suno.md) · [Experiments](collectives/violet-vein/tender-machinery-experiments.md) |
+| The Hours That Don't Belong | After Ten (proposed group) | Assistant-proposed title/10-track concept, no songs generated or approval; label undecided | [Group proposal](collectives/after-ten.md) |
