@@ -229,3 +229,10 @@ Vincent Hale, Ruby Ransom and Miles Buhrstone. Search: Miles Buhrstone, Nowhere 
 
 ## Bellandi Counterpoint (2026-12-16)
 [Author-only cross-album framework](bellandi-counterpoint.md). Dela Primevère / Patsy Lane, No One Zero / Luca Bellandi, Controlling Interest, No One's Hero, The Last Light on the Low Road. Both albums six developed tracks; ten planned each. Preserve selected Low Road recording and existing Side A.
+
+
+## Violet Vein / proposed After Ten update (2026-12-19)
+| Artist/group | Musical lane | Profile / album | Status |
+|---|---|---|---|
+| Violet Vein | Oneiric Goth, Nautwave, darkwave, dark dub, psychedelic electronic | [Artist](collectives/violet-vein.md) · [Tender Machinery](collectives/violet-vein/tender-machinery.md) | Creator-approved sophomore album development; 12 tracks; Night Bloom Records; selected artwork, actual Unmeasured metadata; restricted real identity |
+| After Ten (working name only) | Oneiric Western / experimental dark western / haunted country dub | [Proposal](collectives/after-ten.md) | Creator proposed Violet Vein + NO ONE ZERO group at No. 10; name, genre, formation and label unresolved; not canon |
