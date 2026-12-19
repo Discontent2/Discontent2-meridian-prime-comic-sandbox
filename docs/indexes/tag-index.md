@@ -216,3 +216,12 @@
 | `luca-bellandi`, Luca Bellandi, `no-one-zero`, No One Zero, NO ONE ZERO | No One Zero | `docs/music/collectives/no-one-zero.md` | Artist identity; youngest son of Gio |
 | `no-ones-hero`, No One's Hero, No. 10 wordplay | No One Zero | `docs/music/collectives/no-one-zero.md` | Childhood origin; possible album title only |
 | `orville-peck`, `masked-balladeer`, `gothic-western`, `cinematic-country`, frontier romanticism | No One Zero | `docs/music/collectives/no-one-zero.md` | External inspiration and proposed musical foundation |
+
+
+## Violet Vein / Tender Machinery and After Ten (2026-12-19)
+| Search alias | Target | Status |
+|---|---|---|
+| tender-machinery, Violet Vein sophomore album, Night Bloom Records, moonlit robe cover | [Tender Machinery](../music/collectives/violet-vein/tender-machinery.md) | Creator-approved album development and sequence; cover selected |
+| phantom-limb, phantom-pleasure, invisible-bruises, muscle-memory, blue-hours, benevolent-parasite, a-familiar-electricity, sleeping-beside-you, almost-human, dont-explain-me, unmeasured, nothing-between-us | [Songbook](../music/collectives/violet-vein/tender-machinery-suno.md) | Twelve development drafts; creator revisions distinguished |
+| preverb, reverse-reverb, reverse-breath, supernatural-inhalation, second-voice, extreme-autotune, wub-wub, talking-bass, call-and-response, Unmeasured feat. NO ONE ZERO | [Experiments](../music/collectives/violet-vein/tender-machinery-experiments.md) | Exact selected Unmeasured metadata/prompt; guitar-only fictional feature; remix drafts |
+| after-ten, oneiric-western, experimental-dark-western, haunted-country-dub, the-hours-that-dont-belong, no-10-sessions, hut-10 | [Group proposal](../music/collectives/after-ten.md) | Creator proposed group; name, album, formation, label not confirmed |
