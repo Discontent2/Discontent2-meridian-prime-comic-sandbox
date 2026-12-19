@@ -41,3 +41,7 @@ See [Bellandi family](../../worldbuilding/prime-ops/bellandi-family.md) and [Pat
 
 ## Album and vocal update (2026-12-16)
 [No One's Hero album master](no-one-zero/no-ones-hero.md) · [Bellandi Counterpoint](../bellandi-counterpoint.md) · [The Last Light on the Low Road](../songs/no-one-zero/the-last-light-on-the-low-road.md). Six songs developed; creator selected track 06 revision 06 generated recording despite prominent yodeling. Preserve as one-off, no remake of Side A. New baseline: warm baritone alternating higher notes, pronounced natural vibrato, bright Western twang, cavernous reverb, moderately raw analog. Reserve strong yodeling and AM-radio degradation for special tracks. Future separate frontier folklore album possible, not titled or begun. Label undecided.
+
+
+## Violet Vein collaboration proposal (2026-12-19)
+Creator credited NO ONE ZERO on [Unmeasured](violet-vein/tender-machinery-experiments.md), penultimate track of Violet Vein's [Tender Machinery](violet-vein/tender-machinery.md). Imagined guitar ONLY, no Zero vocals or actual separate human performance. Accidental dark western prompt produced appealing crossover. Creator suggested forming a group at No. 10 (Hut 10 inspiration). [After Ten / Oneiric Western](after-ten.md) is the unapproved working name/genre; sessions after closing, relationship and album are proposals, label undecided. Solo material remains independent. No main-canon promotion.
