@@ -40,3 +40,7 @@ Creator-approved sandbox artist: [Violet Vein](../collectives/violet-vein.md), e
 ## Album catalogue: Violet Vein
 
 [Private Anatomy](../collectives/violet-vein/private-anatomy.md), Violet Vein's ten-track debut studio album (creator-requested sandbox archive), expands Night Bloom Records into dark acid Nautwave, industrial Oneiric Goth, psychedelic electronica and minimal dark dub. Album cover uses blue-skinned stylized portrait and 1989 neon-grid acid-house graphics. Proposed club circulation includes The Cereus and Low Road Road House. No confirmed release date, catalogue number, venue appearance or audio master.
+
+
+## Second Violet Vein album (2026-12-19)
+[Tender Machinery](../collectives/violet-vein/tender-machinery.md): twelve tracks, creator-approved mixed sequence and moonlit graphic robe cover; extreme Auto-Tune and reverse-reverb inhalations, darkwave, acid, dark dub, trip-hop, psychedelic ambient. Unmeasured feat. NO ONE ZERO (imagined guitar only), Nothing Between Us Wub Wub remix separate. [After Ten](../collectives/after-ten.md) is a proposed group at No. 10, not a confirmed Night Bloom signing or shared ownership. Release dates and catalog numbers unassigned.
