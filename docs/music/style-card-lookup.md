@@ -33,6 +33,7 @@ Meridian Prime style card lookup
 
 | Style Card | Band / Project Identity | Primary Style | Repo Path | Related Albums / Projects | Related Songs / Examples |
 |---|---|---|---|---|---|
+| Elspeth Thrush folk foundation | Elspeth Thrush (pre-professional Patsy Lane / Dela Primevère; author-only) | Ethereal psychedelic folk / pastoral psychedelia / blue-collar melancholy | [Artist profile and approved foundation](collectives/elspeth-thrush.md) | Dela's Lost Tapes (author-only working project) | Rain Beyond the Yard (candidate concept; no prompt or recording yet) |
 | Pink Style | Mergenta | Haunted VHS horror-pop / hypnagogic cassette pop | `docs/music/bad-influence/style-cards/pink-style.md` | TBD Singles / Horror-Pop Tests | Another Weeknight, Black Lipstick, Eden Nurse |
 | Growlers Style | The Snifters | Surf-goth garage rock / beach-noir psych | `docs/music/bad-influence/style-cards/growlers-style.md` | TBD Surf-Goth Garage Material | Empty Routes |
 | Zombie Style | Time Bastard | Low Road horror-boogie / industrial groove metal | `docs/music/bad-influence/style-cards/zombie-style.md` | Live from the Low Road Road House; Route to Hell-Wreck Deluxe | The Ballad of Resurrection Rob and the Coward Horus, Meridian Prime Fever |

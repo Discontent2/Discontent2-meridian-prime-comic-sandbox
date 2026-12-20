@@ -203,7 +203,7 @@
 | `mcmurdo`, `hut-10`, `coffee-house` | No. 10 | `docs/worldbuilding/prime-ops/no-10.md` | Real-world inspiration, not in-world venue names |
 | `the-house-ten-built`, `tenet-nocsid-i`, `rob-holliday`, `horus-skelton` | No. 10 historical patron connection | `docs/worldbuilding/prime-ops/no-10.md` | Distinct from protected main-canon cabin; historical visits only |
 | `no-10-proprietor`, `giovanni-bellandi`, `gio-bellandi`, Giovanni Bellandi, Gio Bellandi | Giovanni “Gio” Bellandi | `docs/characters/humans/no-10-proprietor.md` | Self-made widower; creator-selected name replaces Salvatore candidate |
-| `patsy-lane`, `dela-primevere`, Dela Primevère | Dela Primevère / Patsy Lane | `docs/music/collectives/patsy-lane.md` | Mature alias approved; No. 10 years; unsigned |
+| `patsy-lane`, `dela-primevere`, Dela Primevère, Dela Primevere | Dela Primevère / Patsy Lane | `docs/music/collectives/patsy-lane.md` | Mature alias approved; No. 10 years; unsigned; earlier [Elspeth Thrush](../music/collectives/elspeth-thrush.md) is author-only; birth name permanently unknown |
 | `controlling-interest`, Controlling Interest | Dela Primevère album concept | `docs/music/collectives/dela-primevere/controlling-interest.md` | Approved concept, no songs |
 | `inheritance`, `lost-recordings`, `widower`, hospitality magnate | No. 10 proprietor | `docs/characters/humans/no-10-proprietor.md` | Author-only history; intentions unresolved |
 
@@ -225,3 +225,11 @@
 | phantom-limb, phantom-pleasure, invisible-bruises, muscle-memory, blue-hours, benevolent-parasite, a-familiar-electricity, sleeping-beside-you, almost-human, dont-explain-me, unmeasured, nothing-between-us | [Songbook](../music/collectives/violet-vein/tender-machinery-suno.md) | Twelve development drafts; creator revisions distinguished |
 | preverb, reverse-reverb, reverse-breath, supernatural-inhalation, second-voice, extreme-autotune, wub-wub, talking-bass, call-and-response, Unmeasured feat. NO ONE ZERO | [Experiments](../music/collectives/violet-vein/tender-machinery-experiments.md) | Exact selected Unmeasured metadata/prompt; guitar-only fictional feature; remix drafts |
 | after-ten, oneiric-western, experimental-dark-western, haunted-country-dub, the-hours-that-dont-belong, no-10-sessions, hut-10 | [Group proposal](../music/collectives/after-ten.md) | Creator proposed group; name, album, formation, label not confirmed |
+
+## Elspeth Thrush / Dela's Lost Tapes (2026-12-19)
+| Search alias | Target | Status |
+|---|---|---|
+| elspeth-thrush, Elspeth Thrush, Elspeth, pre-professional recording pseudonym, secondary-school folk persona | [Elspeth artist master](../music/collectives/elspeth-thrush.md) | Creator-approved sandbox; author-only link to Patsy Lane and Dela Primevère; birth name permanently unknown |
+| delas-lost-tapes, Dela's Lost Tapes, Delas Lost Tapes, private reel-to-reel tapes, lost-recordings | [Elspeth master / working project](../music/collectives/elspeth-thrush.md#delas-lost-tapes--author-only-working-project) | Author-only creative development; no recovered tapes, release, ownership or custody established |
+| psychedelic-folk, acid-folk, ethereal psychedelic folk, pastoral-psychedelia, blue-collar-melancholy, Chimacum Rain | [Elspeth approved musical foundation](../music/collectives/elspeth-thrush.md#approved-musical-foundation) | Creator-approved style direction; external listening reference only |
+| rain-beyond-the-yard, Rain Beyond the Yard | [Elspeth working project](../music/collectives/elspeth-thrush.md#delas-lost-tapes--author-only-working-project) | Proposed first song; title not yet approved; no lyrics or recording |

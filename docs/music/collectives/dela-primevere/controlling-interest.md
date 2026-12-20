@@ -2,6 +2,7 @@
 album: Controlling Interest
 artist: Dela Primevère
 former_alias: Patsy Lane
+pre_professional_alias: Elspeth Thrush (author-only)
 status: Creator-approved sandbox album in development; six tracks drafted; no release or signing established
 label_target: Starlight Fidelity Records
 updated: 2026-12-16
@@ -9,7 +10,7 @@ tags: [dela-primevere, patsy-lane, controlling-interest, bellandi-counterpoint, 
 ---
 # Controlling Interest
 
-[Artist master](../patsy-lane.md) · [No One's Hero](../no-one-zero/no-ones-hero.md) · [Bellandi Counterpoint (author-only)](../../bellandi-counterpoint.md).
+[Artist master](../patsy-lane.md) · [Elspeth Thrush — pre-professional persona / author-only Lost Tapes project](../elspeth-thrush.md) · [No One's Hero](../no-one-zero/no-ones-hero.md) · [Bellandi Counterpoint (author-only)](../../bellandi-counterpoint.md).
 Ten tracks, Side A The Attraction, Side B The Cost. Mature debut concept, not signed or released; Vincent remains owner. Platinum Ice Queen aesthetic; proposed champagne gold, scarlet, black, amber, ivory, refined typography and mid-century nightclub photography. No definitive cover or catalogue number.
 
 ## Track ledger

@@ -1,6 +1,7 @@
 ---
 artist: Patsy Lane
-identity: First professional alias; birth name undecided
+identity: First professional alias; birth name permanently unknown
+pre_professional_alias: Elspeth Thrush
 later_stage_name: Dela Primevère
 later_debut_concept: Controlling Interest
 species: Human
@@ -9,12 +10,14 @@ status: Creator-approved sandbox character development; author-only details
 label_target: Starlight Fidelity Records
 genres_early: [country lounge, blues, romantic ballads]
 genres_later: [noir jazz, vintage lounge, orchestral blues, exotica]
-tags: [patsy-lane, dela-primevere, no-10, femme-fatale, prime-ops, roadhouse, palladium, starlight-fidelity, lost-recordings]
+tags: [elspeth-thrush, delas-lost-tapes, patsy-lane, dela-primevere, no-10, femme-fatale, prime-ops, roadhouse, palladium, starlight-fidelity, lost-recordings]
 created: 2026-12-15
 ---
 # Patsy Lane / Dela Primevère
 
-Patsy Lane is the creator-selected **first professional identity**, not her birth name. Her creator-approved mature stage identity is **Dela Primevère**. Birth name remains undecided. Human woman, working age 37, born on Meridian Prime near Prime Ops. Outsider seeking entry into the Lodestar entertainment establishment. Genuine musical talent, sophisticated witty glamorous public persona, disciplined financial habits, exceptional social intelligence, fear of dependency, sometimes mistakes kindness for weakness. Champagne gold, scarlet and black suggested palette. Real-world creative references: Catherine Tramell (psychological ambiguity), Peggy Lee (restrained smoky delivery), Jessica Rabbit (theatrical glamour); not in-world people. Not a conventional villain or murderer.
+Pre-professional identity: [Elspeth Thrush](elspeth-thrush.md) — creator-approved author-only psychedelic folk persona just out of secondary school; see the 2026-12-19 update below.
+
+Patsy Lane is the creator-selected **first professional identity**, not her birth name. Her creator-approved mature stage identity is **Dela Primevère**. Birth name is intentionally permanently unknown; do not establish it even in author-only material. Human woman, working age 37, born on Meridian Prime near Prime Ops. Outsider seeking entry into the Lodestar entertainment establishment. Genuine musical talent, sophisticated witty glamorous public persona, disciplined financial habits, exceptional social intelligence, fear of dependency, sometimes mistakes kindness for weakness. Champagne gold, scarlet and black suggested palette. Real-world creative references: Catherine Tramell (psychological ambiguity), Peggy Lee (restrained smoky delivery), Jessica Rabbit (theatrical glamour); not in-world people. Not a conventional villain or murderer.
 
 ## Author-only chronology
 
@@ -38,7 +41,7 @@ Initial engagement in smaller cocktail lounge inside Palladium; Gloria recognize
 
 ## Musical direction
 
-Early Patsy Lane: country lounge, acoustic/pedal steel guitar, gentle orchestral strings, youthful warmth and sincere phrasing; Patsy Cline is an external creative reference. **Creator instruction: leave remaining lost tapes lost for now.** Sole developed exception: A Little Less Forever, a lost original-era duet with Miles Buhrstone. No other new songs, recovered recordings, reissues or titles to be invented at this stage. In-world recording rights remain with former lover's company, possible private copies are not recovered production assets.
+Early Patsy Lane: country lounge, acoustic/pedal steel guitar, gentle orchestral strings, youthful warmth and sincere phrasing; Patsy Cline is an external creative reference. **Historical creator instruction (2026-12-15): leave remaining lost tapes lost for now.** The 2026-12-19 Elspeth update below permits separate author-only creative development, not in-world tape recovery. Sole developed exception: A Little Less Forever, a lost original-era duet with Miles Buhrstone. No other new songs, recovered recordings, reissues or titles to be invented at this stage. In-world recording rights remain with former lover's company, possible private copies are not recovered production assets.
 
 Later identity: 1957–1969 vintage nightclub lounge, noir jazz, sophisticated orchestral blues, exotica. Smoky mature female low mezzo-soprano, controlled breath, precise diction, restrained vibrato, teasing conversational delivery, velvety lower register. Upright bass, finger snaps, brushed drums, muted trumpet, vibraphone, grand piano, subtle guitar, strings and woodwinds; warm analog ribbon microphone and chamber reverb. Contrast Ruby's raw garage soul. Lyrics use romance as a double meaning for ownership, leverage, independence. Creator subsequently approved Controlling Interest as the mature debut album concept; other titles superseded as debut candidates. No mature songs developed or released.
 
@@ -49,7 +52,7 @@ Late-1950s and 1960s seductive noir jazz, vintage nightclub lounge, sophisticate
 
 ## Open decisions
 
-Birth name, daughter/father/proprietor names, roadhouse founding chronology, offense specifics, precise contracts, chronological dates and eventual label acquisition all remain undecided. No further recording prompts for lost catalogue. All development sandbox only, non-canon until promoted.
+Birth name permanently unknown; daughter/father/proprietor names, roadhouse founding chronology, offense specifics, precise contracts, chronological dates and eventual label acquisition all remain undecided. No further recording prompts for lost catalogue. All development sandbox only, non-canon until promoted.
 
 [Starlight Fidelity](../labels/starlight-fidelity-records.md) · [Miles Buhrstone](miles-buhrstone.md) · [Palladium](../../worldbuilding/lodestar/the-palladium.md) · [Hale–Rourke continuity](../../worldbuilding/lodestar/hale-rourke-family-continuity.md).
 
@@ -97,3 +100,9 @@ Gio has three adult children from his first marriage, youngest Luca Bellandi (ar
 
 ## Album progress (2026-12-16)
 [Controlling Interest](dela-primevere/controlling-interest.md) six tracks developed, Side A complete, Side B begun. Creator favorite Such a Lovely Liar; positive response Alone by Appointment. [Bellandi Counterpoint](../bellandi-counterpoint.md) author-only private conversation with No One Zero. No romance, no rights or signing change, no additional lost Patsy recordings. Next A Room Above the City (proposed).
+
+## Pre-professional identity — Elspeth Thrush (2026-12-19)
+
+The creator selected **Elspeth Thrush** and approved her teenage psychedelic folk persona and musical direction. [Elspeth Thrush — dedicated artist profile, Dela's Lost Tapes working project and retrieval terms](elspeth-thrush.md). This is the same woman, just out of secondary school (working age 17–18), privately recording music before Patsy Lane, her first professional name. Birth name must remain permanently unknown, even in author-only material. Early sound: youthful naturally resonant low mezzo-soprano, fingerpicked acoustic guitar, self-layered harmonies, modal folk, occasional flute/dulcimer/organ and subtle analog tape effects; pastoral psychedelia intersecting with industrial/blue-collar melancholy. Proposed first test “Rain Beyond the Yard” is unwritten and not a fixed title.
+
+This supersedes the prior hold only for author-only creative exploration of the Elspeth era. No additional masters recovered, no new public identity disclosure or release, no songwriting/recording credit or rights transfer, no confirmed custody of the private tapes. A Little Less Forever retains its original Patsy Lane credit. Dela remains unsigned; Vincent owns Starlight Fidelity; the mature album and Bellandi Counterpoint are unchanged. Sandbox, non-canon until explicitly promoted.

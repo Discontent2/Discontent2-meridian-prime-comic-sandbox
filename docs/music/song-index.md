@@ -27,6 +27,7 @@ Suno song index
 
 | Song | Artist | Album / Project | Status | Style | Notes |
 |---|---|---|---|---|---|
+| Rain Beyond the Yard | Elspeth Thrush | Dela's Lost Tapes | Assistant-proposed candidate title/concept only; not written, recorded or approved as a fixed title | Ethereal psychedelic folk | [Elspeth profile](collectives/elspeth-thrush.md); first test concept, no recovered tape. |
 | Controlling Interest | Dela Primevère | Controlling Interest | Developed; excerpt archive | Noir jazz / lounge | [Track 1](collectives/dela-primevere/controlling-interest.md) |
 | Temperature Rising | Dela Primevère | Controlling Interest | Developed; excerpt archive | Noir jazz / lounge | [Track 2](collectives/dela-primevere/controlling-interest.md) |
 | Diamonds Don't Apologize | Dela Primevère | Controlling Interest | Developed; excerpt archive | Noir jazz / lounge | [Track 3](collectives/dela-primevere/controlling-interest.md) |
@@ -390,7 +391,7 @@ no direct imitation
 ```
 
 ## Bellandi song retrieval
-[Paired tracks and private meanings](bellandi-counterpoint.md); [Low Road revision history](songs/no-one-zero/the-last-light-on-the-low-road.md). Search: Dela Primevère, Dela Primevere, Patsy Lane, No One Zero, Luca Bellandi, yodeling, The Last Light on the Low Road, Weathered Voice, Lost Transmission, Forgotten Broadcast.
+[Paired tracks and private meanings](bellandi-counterpoint.md); [Low Road revision history](songs/no-one-zero/the-last-light-on-the-low-road.md). Search: Elspeth Thrush, Dela's Lost Tapes, Rain Beyond the Yard (candidate only), Dela Primevère, Dela Primevere, Patsy Lane, No One Zero, Luca Bellandi, yodeling, The Last Light on the Low Road, Weathered Voice, Lost Transmission, Forgotten Broadcast.
 
 
 ## Tender Machinery — Violet Vein (2026-12-19)
