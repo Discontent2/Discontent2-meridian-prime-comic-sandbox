@@ -232,4 +232,19 @@
 | elspeth-thrush, Elspeth Thrush, Elspeth, pre-professional recording pseudonym, secondary-school folk persona | [Elspeth artist master](../music/collectives/elspeth-thrush.md) | Creator-approved sandbox; author-only link to Patsy Lane and Dela Primevère; birth name permanently unknown |
 | delas-lost-tapes, Dela's Lost Tapes, Delas Lost Tapes, private reel-to-reel tapes, lost-recordings | [Elspeth master / working project](../music/collectives/elspeth-thrush.md#delas-lost-tapes--author-only-working-project) | Author-only creative development; no recovered tapes, release, ownership or custody established |
 | psychedelic-folk, acid-folk, ethereal psychedelic folk, pastoral-psychedelia, blue-collar-melancholy, Chimacum Rain | [Elspeth approved musical foundation](../music/collectives/elspeth-thrush.md#approved-musical-foundation) | Creator-approved style direction; external listening reference only |
-| rain-beyond-the-yard, Rain Beyond the Yard | [Elspeth working project](../music/collectives/elspeth-thrush.md#delas-lost-tapes--author-only-working-project) | Proposed first song; title not yet approved; no lyrics or recording |
+| rain-beyond-the-yard, Rain Beyond the Yard | [Track 01](../music/collectives/elspeth-thrush/susurruse-suno.md#01-rain-beyond-the-yard) | Revised opener, developed lyrics and prompts; audio unverified |
+
+## SUSURRUSE — Dela's Lost Tapes Tape I (2026-12-20)
+
+| Tag / search aliases | Entry | Notes |
+|---|---|---|
+| susurruse, SUSURRUSE, tape-i, tape-one, Dela's Lost Tapes, Elspeth Thrush, Vesper, Beyond the Yard | [Album master](../music/collectives/elspeth-thrush/susurruse.md) | Eight compositions, creator-approved sequence; prior visual titles are not final album titles |
+| suno, suno-voice-file, voice-description, psychedelic-folk, acid-folk, analog-electroacoustic, Parallelograms | [Songbook and voice file](../music/collectives/elspeth-thrush/susurruse-suno.md) | All eight style/exclusion prompts, lyrics and reusable voice description |
+| rain-beyond-the-yard, Rain Beyond the Yard | [Track 01](../music/collectives/elspeth-thrush/susurruse-suno.md#01-rain-beyond-the-yard) | SUSURRUSE, Tape I |
+| the-harbour-keeps-no-names, The Harbour Keeps No Names | [Track 02](../music/collectives/elspeth-thrush/susurruse-suno.md#02-the-harbour-keeps-no-names) | SUSURRUSE, Tape I |
+| leave-one-apple-on-the-tree, Leave One Apple on the Tree | [Track 03](../music/collectives/elspeth-thrush/susurruse-suno.md#03-leave-one-apple-on-the-tree) | SUSURRUSE, Tape I |
+| the-town-behind-the-glass, The Town Behind the Glass | [Track 04](../music/collectives/elspeth-thrush/susurruse-suno.md#04-the-town-behind-the-glass) | SUSURRUSE, Tape I |
+| the-bell-beneath-the-hill, The Bell Beneath the Hill | [Track 05](../music/collectives/elspeth-thrush/susurruse-suno.md#05-the-bell-beneath-the-hill) | SUSURRUSE, Tape I |
+| the-sky-has-no-walls, The Sky Has No Walls | [Track 06](../music/collectives/elspeth-thrush/susurruse-suno.md#06-the-sky-has-no-walls) | SUSURRUSE, Tape I |
+| the-moor-has-teeth, The Moor Has Teeth | [Track 07](../music/collectives/elspeth-thrush/susurruse-suno.md#07-the-moor-has-teeth) | SUSURRUSE, Tape I |
+| if-this-reaches-you, If This Reaches You | [Track 08](../music/collectives/elspeth-thrush/susurruse-suno.md#08-if-this-reaches-you) | SUSURRUSE, Tape I |

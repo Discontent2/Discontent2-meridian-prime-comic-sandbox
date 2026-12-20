@@ -27,7 +27,14 @@ Suno song index
 
 | Song | Artist | Album / Project | Status | Style | Notes |
 |---|---|---|---|---|---|
-| Rain Beyond the Yard | Elspeth Thrush | Dela's Lost Tapes | Assistant-proposed candidate title/concept only; not written, recorded or approved as a fixed title | Ethereal psychedelic folk | [Elspeth profile](collectives/elspeth-thrush.md); first test concept, no recovered tape. |
+| Rain Beyond the Yard | Elspeth Thrush | [SUSURRUSE — Tape I](collectives/elspeth-thrush/susurruse.md) | Developed; lyrics, style and exclusion prompts archived; master unverified | Ethereal psychedelic folk | [Track 01](collectives/elspeth-thrush/susurruse-suno.md#01-rain-beyond-the-yard) |
+| The Harbour Keeps No Names | Elspeth Thrush | [SUSURRUSE — Tape I](collectives/elspeth-thrush/susurruse.md) | Developed; lyrics, style and exclusion prompts archived; master unverified | Psychedelic jazz-folk | [Track 02](collectives/elspeth-thrush/susurruse-suno.md#02-the-harbour-keeps-no-names) |
+| Leave One Apple on the Tree | Elspeth Thrush | [SUSURRUSE — Tape I](collectives/elspeth-thrush/susurruse.md) | Developed; lyrics, style and exclusion prompts archived; master unverified | Pastoral folk | [Track 03](collectives/elspeth-thrush/susurruse-suno.md#03-leave-one-apple-on-the-tree) |
+| The Town Behind the Glass | Elspeth Thrush | [SUSURRUSE — Tape I](collectives/elspeth-thrush/susurruse.md) | Developed; lyrics, style and exclusion prompts archived; master unverified | Psychedelic folk-funk | [Track 04](collectives/elspeth-thrush/susurruse-suno.md#04-the-town-behind-the-glass) |
+| The Bell Beneath the Hill | Elspeth Thrush | [SUSURRUSE — Tape I](collectives/elspeth-thrush/susurruse.md) | Developed; lyrics, style and exclusion prompts archived; master unverified | Gothic electroacoustic acid folk | [Track 05](collectives/elspeth-thrush/susurruse-suno.md#05-the-bell-beneath-the-hill) |
+| The Sky Has No Walls | Elspeth Thrush | [SUSURRUSE — Tape I](collectives/elspeth-thrush/susurruse.md) | Developed; lyrics, style and exclusion prompts archived; master unverified | Baroque electroacoustic folk | [Track 06](collectives/elspeth-thrush/susurruse-suno.md#06-the-sky-has-no-walls) |
+| The Moor Has Teeth | Elspeth Thrush | [SUSURRUSE — Tape I](collectives/elspeth-thrush/susurruse.md) | Developed; lyrics, style and exclusion prompts archived; master unverified | Acid folk / drone rock | [Track 07](collectives/elspeth-thrush/susurruse-suno.md#07-the-moor-has-teeth) |
+| If This Reaches You | Elspeth Thrush | [SUSURRUSE — Tape I](collectives/elspeth-thrush/susurruse.md) | Developed; lyrics, style and exclusion prompts archived; master unverified | Psychedelic chamber folk | [Track 08](collectives/elspeth-thrush/susurruse-suno.md#08-if-this-reaches-you) |
 | Controlling Interest | Dela Primevère | Controlling Interest | Developed; excerpt archive | Noir jazz / lounge | [Track 1](collectives/dela-primevere/controlling-interest.md) |
 | Temperature Rising | Dela Primevère | Controlling Interest | Developed; excerpt archive | Noir jazz / lounge | [Track 2](collectives/dela-primevere/controlling-interest.md) |
 | Diamonds Don't Apologize | Dela Primevère | Controlling Interest | Developed; excerpt archive | Noir jazz / lounge | [Track 3](collectives/dela-primevere/controlling-interest.md) |
@@ -391,7 +398,7 @@ no direct imitation
 ```
 
 ## Bellandi song retrieval
-[Paired tracks and private meanings](bellandi-counterpoint.md); [Low Road revision history](songs/no-one-zero/the-last-light-on-the-low-road.md). Search: Elspeth Thrush, Dela's Lost Tapes, Rain Beyond the Yard (candidate only), Dela Primevère, Dela Primevere, Patsy Lane, No One Zero, Luca Bellandi, yodeling, The Last Light on the Low Road, Weathered Voice, Lost Transmission, Forgotten Broadcast.
+[Paired tracks and private meanings](bellandi-counterpoint.md); [Low Road revision history](songs/no-one-zero/the-last-light-on-the-low-road.md). Search: Elspeth Thrush, Dela's Lost Tapes, SUSURRUSE, Rain Beyond the Yard, Dela Primevère, Dela Primevere, Patsy Lane, No One Zero, Luca Bellandi, yodeling, The Last Light on the Low Road, Weathered Voice, Lost Transmission, Forgotten Broadcast.
 
 
 ## Tender Machinery — Violet Vein (2026-12-19)
