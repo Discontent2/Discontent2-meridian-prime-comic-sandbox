@@ -58,3 +58,10 @@ stone witness
 ## Relationship lookup (author-only, 2026-12-15)
 
 [Miles Buhrstone, Marcia Hale and Vincent Hale](../worldbuilding/lodestar/miles-marcia-vincent-continuity.md): approved post-separation romance, Vincent knows and is happy for them, Marcia remains his muse. See individual profiles and Hale–Rourke continuity.
+
+## Radio personalities (2026-12-20)
+| Character | Profile | Role | Status |
+|---|---|---|---|
+| Greg Dark | [Character](../characters/humans/greg-dark.md) | WWRK Midnight Service host, Lodestar | Creator-approved sandbox |
+| Veronica West | [Character](../characters/humans/veronica-west.md) | WWRK producer and call screener, Lodestar | Creator-approved sandbox |
+| Dick Graves | [From Graves to Dawn](../media/radio/from-graves-to-dawn.md) | Musician and future Low Road Radio paranormal host | Creator-approved future sandbox project |

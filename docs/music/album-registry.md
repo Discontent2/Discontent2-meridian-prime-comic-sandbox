@@ -228,3 +228,9 @@ docs/music/collectives/wet-signal-district/after-the-terminals-closed-roadmap.md
 |---|---|---|---|
 | Tender Machinery | Violet Vein | Creator-approved sandbox development, 12-track revised sequence, Night Bloom Records, approved cover; release date not fixed | [Album master](collectives/violet-vein/tender-machinery.md) · [Songbook](collectives/violet-vein/tender-machinery-suno.md) · [Experiments](collectives/violet-vein/tender-machinery-experiments.md) |
 | The Hours That Don't Belong | After Ten (proposed group) | Assistant-proposed title/10-track concept, no songs generated or approval; label undecided | [Group proposal](collectives/after-ten.md) |
+
+## WWRK companion releases (2026-12-20)
+| Album / Project | Artist | Status | Master |
+|---|---|---|---|
+| Evening in Orbit | WWRK / Lodestar Stereo Orchestra | Creator-approved concept; no recordings yet confirmed | [Companion master](collectives/wwrk/companion-releases.md) |
+| The Midnight Service | WWRK / Greg Dark / Veronica West | Creator-approved recovered broadcast concept; no recordings yet confirmed | [Companion master](collectives/wwrk/companion-releases.md) |

@@ -38,3 +38,6 @@ Meridian Prime media, KPRM-TV, KPRM Channel 13, KPRM-TV 13, KPRM-TV13 Halloween 
 ## Media / Canon Rule
 
 Media can exist *in the world* without its internal fiction being literal worldbuilding. Keep broadcast carriage, station naming, distribution, and local holiday calendars provisional pending continuity review. Follow the canonical promotion path before promoting any details from these sandbox treatments.
+
+## Radio broadcasting (2026-12-20)
+[Radio directory](radio/README.md) · [WWRK / World Works Radio](radio/wwrk.md) · [From Graves to Dawn / Dick Graves](radio/from-graves-to-dawn.md). Creator-approved sandbox direction. WWRK broadcasts from deep within the Lodestar; Greg Dark hosts The Midnight Service, Veronica West produces it. KPRM oldies and Low Road Radio remain distinct. [Companion releases](../music/collectives/wwrk/companion-releases.md) · [Suno production workflow](../music/production-notes/wwrk-vaporwave-suno-workflow.md).

@@ -236,3 +236,9 @@ Vincent Hale, Ruby Ransom and Miles Buhrstone. Search: Miles Buhrstone, Nowhere 
 |---|---|---|---|
 | Violet Vein | Oneiric Goth, Nautwave, darkwave, dark dub, psychedelic electronic | [Artist](collectives/violet-vein.md) · [Tender Machinery](collectives/violet-vein/tender-machinery.md) | Creator-approved sophomore album development; 12 tracks; Night Bloom Records; selected artwork, actual Unmeasured metadata; restricted real identity |
 | After Ten (working name only) | Oneiric Western / experimental dark western / haunted country dub | [Proposal](collectives/after-ten.md) | Creator proposed Violet Vein + NO ONE ZERO group at No. 10; name, genre, formation and label unresolved; not canon |
+
+## WWRK studio music (2026-12-20)
+| Identity | Style | Status | Record |
+|---|---|---|---|
+| The Lodestar Stereo Orchestra | Quiet Storm, smooth jazz, commercial lounge, vintage radio themes | Creator-approved sandbox ensemble; no confirmed recordings | [Profile](collectives/lodestar-stereo-orchestra.md) · [WWRK production workflow](production-notes/wwrk-vaporwave-suno-workflow.md) |
+| WWRK Stereo | Corporate radio, vaporwave broadcast collage | Creator-approved sandbox broadcaster/project | [Station](../media/radio/wwrk.md) · [Companion releases](collectives/wwrk/companion-releases.md) |

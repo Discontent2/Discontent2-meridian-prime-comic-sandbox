@@ -248,3 +248,15 @@
 | the-sky-has-no-walls, The Sky Has No Walls | [Track 06](../music/collectives/elspeth-thrush/susurruse-suno.md#06-the-sky-has-no-walls) | SUSURRUSE, Tape I |
 | the-moor-has-teeth, The Moor Has Teeth | [Track 07](../music/collectives/elspeth-thrush/susurruse-suno.md#07-the-moor-has-teeth) | SUSURRUSE, Tape I |
 | if-this-reaches-you, If This Reaches You | [Track 08](../music/collectives/elspeth-thrush/susurruse-suno.md#08-if-this-reaches-you) | SUSURRUSE, Tape I |
+
+## Radio / WWRK search tags (2026-12-20)
+| Tags / aliases | Record |
+|---|---|
+| WWRK, World Works Radio, WWRK Stereo, Lodestar Stereo Service, The Midnight Service | [Station](../media/radio/wwrk.md) |
+| Greg Dark, Nick West (external reference), radio presenter | [Greg Dark](../characters/humans/greg-dark.md) |
+| Veronica West, Veronica West Archive, call screener | [Veronica West](../characters/humans/veronica-west.md) |
+| Lodestar Stereo Orchestra, radio ensemble | [Orchestra](../music/collectives/lodestar-stereo-orchestra.md) |
+| Evening in Orbit, The Midnight Service, WWRK albums | [Companion releases](../music/collectives/wwrk/companion-releases.md) |
+| Low Road Radio, Dick Graves, From Graves to Dawn, paranormal radio | [Future program](../media/radio/from-graves-to-dawn.md) |
+| KPRM, radio stations, broadcasting | [Radio directory](../media/radio/README.md) |
+| Cat System Corp, Late Night Stereo, Midnight Stereo, Night Rhythms, Martin Hewitt, vaporwave, Quiet Storm, Suno, cassette, FM | [Production research](../music/production-notes/wwrk-vaporwave-suno-workflow.md) |

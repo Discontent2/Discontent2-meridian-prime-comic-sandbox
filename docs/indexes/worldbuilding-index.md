@@ -158,3 +158,6 @@ Falling Knife
 Witching Hour
 Free-rider paradox
 ```
+
+## Radio institutions (2026-12-20)
+[WWRK / World Works Radio](../media/radio/wwrk.md) — inherited corporate broadcasting service deep within the Lodestar; creator-approved sandbox direction. [Radio directory](../media/radio/README.md) links KPRM, Low Road Radio and the future Dick Graves program. Frequency, coverage and precise infrastructure not fixed.

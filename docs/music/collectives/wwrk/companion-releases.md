@@ -1,0 +1,9 @@
+# WWRK — Evening in Orbit / The Midnight Service
+**Status:** Creator-approved companion release concepts, 2026-12-20; sandbox only. No songs/audio masters generated for these releases in this conversation, no final tracklist, artwork, release dates or catalogue numbers.
+## Evening in Orbit
+Officially sanctioned retrospective of romantic instrumentals, smooth jazz, luxury lounge, Quiet Storm, station jingles and corporate nostalgia. Principal recording identity: [The Lodestar Stereo Orchestra](../lodestar-stereo-orchestra.md), with possible licensed/guest selections from established artists (not commitments). Visual direction: pastel peach/teal analog luxury orbital lounge advertisement, view of Meridian Prime, commercial airbrush/photographic aesthetic.
+## The Midnight Service
+Unedited fictional broadcast associated with [Veronica West's private archive](../../../characters/humans/veronica-west.md#author-only-the-veronica-west-archive). [Greg Dark](../../../characters/humans/greg-dark.md) presents music, calls and dedications; producer exchanges, telephone bandwidth, station breaks and increasingly intimate/unusual interruptions. Begin warm and credible; unease emerges gradually. Do not copy Night Rhythms' murder plot or resolve any protected mystery. Visual direction: blue/violet windowless analog studio, glowing red ON AIR light, cassette texture.
+## Next production step
+Generate a recognizable original station theme and test an artist-free direct vaporwave version against original source + Cover or manual varispeed/loop. Make an original radio broadcast rather than clone the external album. Prior Continental Stereo / The After Hours Collection / The Last Listener names and tracklists were brainstorming precursors superseded by WWRK and these titles; individual titles may be reconsidered later, not adopted.
+[Station master](../../../media/radio/wwrk.md) · [Production notes](../../production-notes/wwrk-vaporwave-suno-workflow.md)
