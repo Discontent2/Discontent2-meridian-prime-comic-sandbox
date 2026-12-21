@@ -234,3 +234,5 @@ docs/music/collectives/wet-signal-district/after-the-terminals-closed-roadmap.md
 |---|---|---|---|
 | Evening in Orbit | WWRK / Lodestar Stereo Orchestra | Creator-approved concept; no recordings yet confirmed | [Companion master](collectives/wwrk/companion-releases.md) |
 | The Midnight Service | WWRK / Greg Dark / Veronica West | Creator-approved recovered broadcast concept; no recordings yet confirmed | [Companion master](collectives/wwrk/companion-releases.md) |
+
+WWRK production research: [Late Night Stereo / Midnight Stereo sample-source study and revised Evening in Orbit architecture](production-notes/wwrk-late-night-stereo-sample-study.md). Dance-oriented original-source palette; 15 working slots, no approved tracklist or new masters.

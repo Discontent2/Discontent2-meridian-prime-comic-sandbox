@@ -19,3 +19,5 @@
 Search aliases: WWRK, World Works Radio, WWRK Stereo, Lodestar Stereo Service, World Works broadcasting, Greg Dark, Veronica West, Nick West (external reference), Martin Hewitt (external reference), Night Rhythms (1992 external reference), Cat System Corp, Late Night Stereo, Midnight Stereo, The Midnight Service, Evening in Orbit, Lodestar Stereo Orchestra, Veronica West Archive, KPRM, Low Road Radio, Dick Graves, From Graves to Dawn, Quiet Storm, vaporwave, radio collage.
 
 Continuity: station/character development does not establish protected mystery mechanics, actual coverage or frequency, precise deck, legal rights, or main canon promotion. In-universe publicity must not disclose author-only history or private recordings.
+
+- [Late Night Stereo / Midnight Stereo tracklist and sample study](../../music/production-notes/wwrk-late-night-stereo-sample-study.md): current music-production direction; Italo disco, Eurodisco, Japanese urban funk, city pop, Blueberry, source-to-vaporwave workflow.

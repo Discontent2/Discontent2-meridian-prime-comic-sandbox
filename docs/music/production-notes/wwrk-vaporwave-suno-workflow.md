@@ -1,4 +1,6 @@
 # WWRK vaporwave research and Suno production workflow
+
+**Revision notice:** See [tracklist and sample-source study](wwrk-late-night-stereo-sample-study.md) for the current dance-oriented musical direction, seven production families, five additional prompts and first-track proposal. This earlier workflow remains useful for radio assembly, voice design, technical processing and smooth-jazz accents; its genre emphasis and station-theme-first proposal are superseded.
 **Date:** 2026-12-20. **Status:** Creative research/production recommendations; untested for WWRK, non-canon. No measured original audio, verified sample identifications or exact master settings. Previous discussion did not establish a full screening/audition or controlled Suno tests. Model availability and features should be rechecked against current account/documentation; do not treat earlier model/version claims as verified.
 
 ## References

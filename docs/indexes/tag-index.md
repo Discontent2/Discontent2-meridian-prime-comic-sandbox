@@ -260,3 +260,10 @@
 | Low Road Radio, Dick Graves, From Graves to Dawn, paranormal radio | [Future program](../media/radio/from-graves-to-dawn.md) |
 | KPRM, radio stations, broadcasting | [Radio directory](../media/radio/README.md) |
 | Cat System Corp, Late Night Stereo, Midnight Stereo, Night Rhythms, Martin Hewitt, vaporwave, Quiet Storm, Suno, cassette, FM | [Production research](../music/production-notes/wwrk-vaporwave-suno-workflow.md) |
+
+## WWRK sample study and production families (2026-12-20)
+| Tags / aliases | Record |
+|---|---|
+| Late Night Stereo tracklist, Midnight Stereo samples, Cat System Corp, Blueberry, Toshiki Kadomatsu, sample map | [Tracklist and sample-source study](../music/production-notes/wwrk-late-night-stereo-sample-study.md) |
+| Italo disco, Eurodisco, Hi-NRG, city pop, Japanese urban funk, boogie, sophisti-pop, eccojams, WWRK varispeed | [Production families and Suno prompts](../music/production-notes/wwrk-late-night-stereo-sample-study.md#seven-production-families) |
+| Evening in Orbit tracklist, WWRK album architecture | [Revised 15-slot proposal](../music/production-notes/wwrk-late-night-stereo-sample-study.md#revised-evening-in-orbit-architecture-working-proposal) |

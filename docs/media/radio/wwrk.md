@@ -27,3 +27,6 @@ Working intro (original): "Good evening, beautiful strangers. This is Greg Dark,
 
 ## External references (research only)
 Cat System Corp. Late Night Stereo / Midnight Stereo (2014); Night Rhythms (1992), directed by Gregory Dark, starring Martin Hewitt as Nick West. Shared Nick West name and call-in narrative strongly suggest a connection, not independently confirmed sampling. Original names, dialogue, recordings and plots are not imported into canon or generation prompts. Greg Dark and Veronica West are original in-world identities with intentional name homages.
+
+## Revised musical production reference (2026-12-20)
+[Late Night Stereo / Midnight Stereo sample-source study](../../music/production-notes/wwrk-late-night-stereo-sample-study.md) supersedes smooth-jazz-heavy production emphasis for the companion albums: Italo/Eurodisco, city pop, urban funk, boogie, new wave and sophisti-pop, transformed through original-source varispeed and repetition. Station lore and programming concepts remain unchanged. Sample claims are research leads, not verified audio matches.

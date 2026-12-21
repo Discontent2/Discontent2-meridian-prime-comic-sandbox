@@ -240,5 +240,7 @@ Vincent Hale, Ruby Ransom and Miles Buhrstone. Search: Miles Buhrstone, Nowhere 
 ## WWRK studio music (2026-12-20)
 | Identity | Style | Status | Record |
 |---|---|---|---|
-| The Lodestar Stereo Orchestra | Quiet Storm, smooth jazz, commercial lounge, vintage radio themes | Creator-approved sandbox ensemble; no confirmed recordings | [Profile](collectives/lodestar-stereo-orchestra.md) · [WWRK production workflow](production-notes/wwrk-vaporwave-suno-workflow.md) |
+| The Lodestar Stereo Orchestra | Italo/Eurodisco, Japanese city pop/urban funk, boogie, sophisti-pop, lounge and vintage radio themes | Creator-approved sandbox ensemble; no confirmed recordings | [Profile](collectives/lodestar-stereo-orchestra.md) · [WWRK production workflow](production-notes/wwrk-vaporwave-suno-workflow.md) |
 | WWRK Stereo | Corporate radio, vaporwave broadcast collage | Creator-approved sandbox broadcaster/project | [Station](../media/radio/wwrk.md) · [Companion releases](collectives/wwrk/companion-releases.md) |
+
+[WWRK revised production families and tracklist study](production-notes/wwrk-late-night-stereo-sample-study.md) — current original-source and vaporwave direction for the Lodestar Stereo Orchestra.
