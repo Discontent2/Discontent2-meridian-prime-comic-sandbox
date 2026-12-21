@@ -285,3 +285,11 @@
 | Sherry, independent bartender, Greg refuge | [Sherry](../characters/humans/sherry.md) |
 | Caller No. 1, The Last Caller, Sign Off, two recordings, confession | [Scripts](../music/collectives/wwrk/midnight-service-script.md) |
 | Dela Primevère, Dela Primevere, WWRK catalogue, Make It Worth My While, Such a Lovely Liar, Alone by Appointment | [Music catalogue](../music/collectives/wwrk/dela-primevere-broadcast-catalogue.md) |
+
+## PDL / CMS and WWRK production (2026-12-21)
+| Tags | Record |
+|---|---|
+| Public Domain Limited, Public Domain Ltd, PDL, Cat System Corp analogue, sonic archivist, All Memories Reserved | [Artist](../music/collectives/public-domain-limited.md) |
+| Consumer Memory Systems, CMS, CMS-001, CMS-002, Personal Entertainment Technologies, Yesterday Available Today | [Imprint](../music/labels/consumer-memory-systems.md) |
+| WWRK remix catalogue, JUST BETWEEN US, Private Transmission, vaporwave remix, source library, Batch I, You Don't Know | [Remix catalogue](../music/collectives/wwrk/pdl-remix-catalogue.md) |
+| Project Palimpsest, WWISARD, WWISSaRD, sanctioned dramatization, fictionalized broadcast, Veronica West Archive | [Author-only framing](../media/radio/project-palimpsest.md) |

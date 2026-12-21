@@ -410,3 +410,6 @@ Night Bloom Records; creator-approved sandbox album development. [Master](collec
 
 - [Caller No. 1: Dahlia / The Last Caller / Sign Off](collectives/wwrk/midnight-service-script.md) — draft spoken scripts.
 - [Dela Primevère WWRK catalogue](collectives/wwrk/dela-primevere-broadcast-catalogue.md) — approved artist inclusion; three proposed reconstructions.
+
+## PDL / WWRK remix source catalogue (2026-12-21)
+[Source catalogue, Batch I queue, JUST BETWEEN US prompt and loop lyrics](collectives/wwrk/pdl-remix-catalogue.md). Original tracks retained; new names and remixes proposed, audio unverified. Search: Private Transmission, JUST BETWEEN US, Every Little Thing You Do, Lovely Point of View, Temperature Rising, Champagne Heat, Unauthorized, You Don't Know, Love Me When I'm Gone, Gone Gone Gone, False Intimacy, Temporary Chemistry.

@@ -324,3 +324,25 @@ Always within reach.
 Champagne Horizons is approved as final full musical selection; sign-off, reprise and final track sequence require assembly. 
 ## Cast voice continuity
 Greg intimate youthful baritone; Veronica smoky composed low mezzo; Dahlia mature velvety contralto, maternal; Crystal youthful soft expressive female; Sherry husky direct weathered female; Slate restrained precise cool male; Victor authoritative measured resonant male; commercial announcer bright polished corporate male. Distinct characters, natural spoken speed. Dela's established smoky low mezzo-soprano singing voice is not Dahlia's voice. [Dela's approved catalogue inclusion](dela-primevere-broadcast-catalogue.md), three proposed placements.
+
+## Final public disclaimer (approved direction, working script)
+[Project Palimpsest](../../../media/radio/project-palimpsest.md) adds this after the apparent interruption. Retain prior Sign Off as drama ending; exact final music/disclaimer assembly open; Champagne Horizons still final full music selection, jingle may follow.
+```
+[Magnetic Tape Hiss]
+[Bright Orchestral Station Signature]
+[Commercial Announcer: Mature Male Voice, Calm, Immaculate Diction]
+You have been listening to Confidentially Yours, a special dramatic presentation of The Midnight Service.
+The characters and incidents portrayed in tonight's program have been fictionalized for your entertainment.
+Any resemblance to actual persons or events is entirely coincidental.
+World Works wishes to thank the participating artists and production personnel who made this evening possible.
+We hope you've enjoyed this special presentation.
+Regular programming will now resume.
+WWRK Stereo.
+Always within reach.
+[Cheerful Corporate Jingle]
+[Repeat Identical Jingle]
+[Hard Loop Reset]
+[Repeat at Lower Pitch]
+[End of Recording]
+```
+Episode title remains working. Dramatic dialogue not proof of actual history; Greg and Veronica real personalities, exact acted/archival portions open. [PDL reconstruction catalogue](pdl-remix-catalogue.md).

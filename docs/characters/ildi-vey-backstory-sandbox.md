@@ -524,3 +524,6 @@ Creator approves A+D: Sable Sail discovers Ildi's music through an anonymous sub
 
 ## Restricted adjacent story reference (2026-12-21)
 [The Midnight Service narrative](../media/radio/midnight-service-narrative.md) — approved sandbox thematic connection to false-voluntary research contracts and disappearances; mixed-species missing persons. No direct Ildi cameo, no proof of shared facility, recruitment channel, perpetrator or identical experiment. Preserve restricted main-canon reveal discipline and unresolved responsibility chain.
+
+## Restricted musical aftermath (2026-12-21)
+Creator approved Ildi hearing her own repurposed music in WWRK's sanctioned dramatic production as an additional personal injury. [Project Palimpsest](../media/radio/project-palimpsest.md) (author-only) defines the framing and boundaries. No established direct targeting, producer knowledge, new experiment, public disclosure, fixed novel scene or main-canon change.

@@ -26,3 +26,6 @@ Veronica: "Apparently, answer line three."
 [The Midnight Service narrative](../../media/radio/midnight-service-narrative.md) uses the original archive to question an official account of Crystal's death. Proposed: routine compliance reports may unknowingly have contributed to misuse of caller information; Veronica recognizes a missing colleague's name and feels implicated. Not established as knowingly complicit. Final fate, archive custody and exact evidence unresolved.
 
 Approved resolution: her unedited archive contradicts official evidence; recognizes Dahlia's recurring phrase and helps Greg expose culpability. Archive survives; custody and her whereabouts remain unresolved. [Narrative](../../media/radio/midnight-service-narrative.md).
+
+## Palimpsest framing update (author-only)
+[Project Palimpsest](../../media/radio/project-palimpsest.md) distinguishes sanctioned drama from her private unedited archive. Veronica is a real producer; knowledge, exact participation, archive use and custody unresolved. PDL access to complete archive not established. Archive remains unreleased and outside official discography.

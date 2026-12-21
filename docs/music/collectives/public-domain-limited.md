@@ -1,0 +1,21 @@
+---
+artist: Public Domain Limited
+abbreviation: PDL
+imprint: Consumer Memory Systems
+location: The Lodestar
+status: Creator-approved sandbox artist identity; anonymous
+date: 2026-12-21
+tags: [public-domain-limited, pdl, consumer-memory-systems, cms, vaporwave, mallsoft, eccojams, wwrk, broadcast-collage]
+---
+# Public Domain Limited
+Creator approved Public Domain Limited as the original Meridian Prime vaporwave project, with Consumer Memory Systems as its production imprint. External creative reference: Cat System Corp.; no copying external recordings, lyrics or melodies.
+Anonymous sonic archivist / recording project based on the Lodestar. Reconstructs existing in-world music, discarded magnetic tapes, obsolete consumer media, station IDs, commercial recordings and broadcast dialogue. Uses inherited music rather than replacing source artists. Corporate name paradox: public domain implies shared culture; Limited suggests ownership. Theme: who owns a memory once recorded?
+Working personal origin (not fixed): World Works audiovisual technician producing music anonymously, possibly former archivist. Independent archivist or collective production identity remain alternative interpretations. No legal name, species, age, gender, exact employment, access permissions or knowledge of classified operations fixed. May be commissioned by WWRK without understanding purpose. Do not establish PDL as a confirmed corporate subsidiary or knowingly complicit.
+Approved imprint: [Consumer Memory Systems](../labels/consumer-memory-systems.md). WWRK is a commissioning broadcaster; Lodestar Stereo Orchestra fills source music gaps. Existing fictional artist catalogue is approved as musical source library; artist credits preserved; no final recording rights, releases or dates fixed.
+## Musical language
+Sample-based 2014-style vaporwave, mallsoft, eccojams, broadcast collage. Original source recordings slowed to 65–80% speed, corresponding pitch and formant reduction, hard two/four-bar loop resets, cut-off phrases, tape saturation, FM compression, occasional vocal retriggers. Preserve melody/instruments/voice, no new lyrics or modern beats by default. Speech natural speed. Keep remixes separate from originals. [Source catalogue and production queue](wwrk/pdl-remix-catalogue.md).
+## First two albums
+[WWRK companion releases](wwrk/companion-releases.md): Evening in Orbit (authorized nostalgia), The Midnight Service (sanctioned dramatization incorporating potentially authentic fragments; see author-only narrative). Veronica West Archive is not an official PDL album. Access to complete archive unknown.
+## Aesthetic (proposals)
+Obsolete corporate typography, manuals, warranty cards, vintage commercial photographs, analog tape, faded ivory/blue-grey; globe monogram PDL; conceptual logos in chat not stored as final assets. Preferred slogan “All memories reserved.” Other candidates Yesterday belongs to everyone, Nothing belongs to nobody, The past is public property, Previously available, For your personal recollection, Ownership is temporary.
+Search: Public Domain Limited, Public Domain Ltd, PDL, Consumer Memory Systems, CMS, Cat System Corp analogue, sonic archivist, WWRK, Evening in Orbit, Midnight Service, All Memories Reserved.

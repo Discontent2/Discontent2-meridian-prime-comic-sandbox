@@ -48,3 +48,6 @@ WWRK, Cat System Corp, Late Night Stereo, Midnight Stereo, Night Rhythms, Martin
 
 ## Experiment update (2026-12-21)
 [Summer Reception and Champagne Horizons](../collectives/wwrk/evening-in-orbit-track-drafts.md): user feedback on universal varispeed prompt was “almost there”; direct fragmented lyrics with explicit hard loop resets, incomplete verses and retriggers are the next experiment. [Spoken broadcast script](../collectives/wwrk/midnight-service-script.md): separate male host, female producer, female telephone caller and mature commercial voice tags; natural spoken speed against slowed music.
+
+## PDL source-library update (2026-12-21)
+[Public Domain Limited](../collectives/public-domain-limited.md) is the reconstruction artist; Consumer Memory Systems imprint. Existing Meridian Prime discography approved as primary source library, original orchestra gap-fills. [Batch I and first JUST BETWEEN US experiment](../collectives/wwrk/pdl-remix-catalogue.md). Preserve source artist and lyrics, 65–80% speed with corresponding pitch, hard resets and truncated verses; manual editing fallback if Suno cannot preserve audio.

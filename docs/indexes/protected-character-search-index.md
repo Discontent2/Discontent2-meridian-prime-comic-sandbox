@@ -70,3 +70,6 @@ owner approval required
 ### Notes
 
 This file is a search beacon, not a lore reveal. The asterisk is a warning lantern: findable does not mean open.
+
+### Approved adjacent story beacon (2026-12-21)
+[Project Palimpsest](../media/radio/project-palimpsest.md) — author-only WWRK story connection, owner-approved thematic development only. Existing reveal restrictions, protected identity and unresolved main-story mechanisms remain in force. Findability is not permission to reveal.

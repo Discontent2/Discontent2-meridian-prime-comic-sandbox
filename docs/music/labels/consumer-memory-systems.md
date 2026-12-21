@@ -1,0 +1,16 @@
+# Consumer Memory Systems (CMS)
+Creator-approved sandbox production imprint for [Public Domain Limited](../collectives/public-domain-limited.md), 2026-12-21. An audiovisual/archival identity styled after obsolete consumer electronics manufacturers. Working relationship: independent contractual imprint commissioned by WWRK; no established World Works ownership, legal structure, staff, address, corporate history or separate roster. Not synonymous with WWRK or WWISSaRD. 
+Suggested branding: “Personal Entertainment Technologies”; “Yesterday, available today”; faded blue-grey, cream, vintage electronic manuals and geometric corporate mark. Logos provisional, not finalized assets.
+## Discography proposals (catalogue numbers unconfirmed)
+| Number | Album | Concept/status |
+|---|---|---|
+| CMS-001 | Evening in Orbit | Approved WWRK companion concept; authorized corporate nostalgia |
+| CMS-002 | The Midnight Service | Approved WWRK companion concept; experimental radio drama |
+| CMS-003 | Personal Entertainment Technologies | Proposed consumer electronics and advertising |
+| CMS-004 | Residential Paradise | Proposed Lodestar residential marketing |
+| CMS-005 | Passenger Information | Proposed Traverse/orbital transport announcements |
+| CMS-006 | Yesterday, Available Today | Proposed reconstructed popular music |
+| CMS-007 | Please Remain on the Line | Proposed telephone and hold music |
+| CMS-008 | End of Recorded Material | Proposed deteriorating archives |
+Other future album candidates: A Better Tomorrow (World Works promotional films), Executive Leisure (Palladium/luxury entertainment). No future album or catalogue number locked. No final masters or releases established. Veronica West Archive remains outside official discography.
+[WWRK companion master](../collectives/wwrk/companion-releases.md) · [PDL source catalogue](../collectives/wwrk/pdl-remix-catalogue.md).

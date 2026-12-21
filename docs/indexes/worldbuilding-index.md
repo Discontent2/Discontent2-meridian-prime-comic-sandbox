@@ -164,3 +164,6 @@ Free-rider paradox
 
 ## Recovered broadcast narrative (2026-12-21; author-only)
 [The Midnight Service / Confidentially Yours (working title)](../media/radio/midnight-service-narrative.md) — WWRK, Palladium, private archives, institutional cover-up and disappearances; protected story-adjacent, sandbox only.
+
+## WWRK production (2026-12-21)
+[Public Domain Limited](../music/collectives/public-domain-limited.md) / [Consumer Memory Systems](../music/labels/consumer-memory-systems.md). [Project Palimpsest](../media/radio/project-palimpsest.md) author-only narrative framework, sandbox, protected reveal discipline.

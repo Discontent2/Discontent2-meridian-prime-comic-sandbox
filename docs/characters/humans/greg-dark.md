@@ -19,3 +19,6 @@ Visual reference (external only): Martin Hewitt in Night Rhythms (1992), not a l
 [The Midnight Service recovered broadcast](../../media/radio/midnight-service-narrative.md) establishes approved sandbox premise: Crystal's death implicates Greg; the misuse of listeners' private records threatens his reputation. Earlier no-fixed-tragedy note is superseded only for this working story premise. Dahlia is the approved culprit; Greg's public reputation is never fully restored, whereabouts and chronology remain open. Do not make him knowingly complicit or assume knowledge of Veronica's private archive.
 
 [Sherry](sherry.md) provides refuge; [Victor Rourke](victor-rourke.md) is an ambiguous ally. The final unauthorized broadcast is interrupted. See [narrative](../../media/radio/midnight-service-narrative.md).
+
+## Palimpsest framing update (author-only)
+[Project Palimpsest](../../media/radio/project-palimpsest.md): Greg is a real WWRK host, possibly performing a dramatized version of himself with archival/reconstructed portions. His knowledge of classified purpose and actual events vs drama aftermath unresolved. Prior murder plot preserved as approved narrative spine, not proof of real guilt or fate.

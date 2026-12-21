@@ -23,3 +23,6 @@ Continuity: station/character development does not establish protected mystery m
 - [Late Night Stereo / Midnight Stereo tracklist and sample study](../../music/production-notes/wwrk-late-night-stereo-sample-study.md): current music-production direction; Italo disco, Eurodisco, Japanese urban funk, city pop, Blueberry, source-to-vaporwave workflow.
 
 - [The Midnight Service narrative master](midnight-service-narrative.md) — author-only story development, disappearances and recovered broadcast. [Script drafts](../../music/collectives/wwrk/midnight-service-script.md).
+
+- [Project Palimpsest](project-palimpsest.md) — author-only current Midnight Service framing; sanctioned dramatization vs private archive.
+- [Public Domain Limited](../../music/collectives/public-domain-limited.md) · [Consumer Memory Systems](../../music/labels/consumer-memory-systems.md) · [WWRK source catalogue](../../music/collectives/wwrk/pdl-remix-catalogue.md).

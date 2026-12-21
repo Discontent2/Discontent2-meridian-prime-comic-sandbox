@@ -244,3 +244,10 @@ Vincent Hale, Ruby Ransom and Miles Buhrstone. Search: Miles Buhrstone, Nowhere 
 | WWRK Stereo | Corporate radio, vaporwave broadcast collage | Creator-approved sandbox broadcaster/project | [Station](../media/radio/wwrk.md) · [Companion releases](collectives/wwrk/companion-releases.md) |
 
 [WWRK revised production families and tracklist study](production-notes/wwrk-late-night-stereo-sample-study.md) — current original-source and vaporwave direction for the Lodestar Stereo Orchestra.
+
+## PDL / CMS (2026-12-21)
+| Identity | Style/function | Status |
+|---|---|---|
+| [Public Domain Limited](collectives/public-domain-limited.md) (PDL) | Anonymous vaporwave, mallsoft, eccojams, broadcast collage | Creator-approved sandbox artist; true identity unknown |
+| [Consumer Memory Systems](labels/consumer-memory-systems.md) (CMS) | Production imprint | Creator-approved; legal/ownership relationship open |
+[WWRK source catalogue](collectives/wwrk/pdl-remix-catalogue.md) — existing-discography remixes, proposed names and queue.

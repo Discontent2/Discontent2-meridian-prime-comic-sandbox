@@ -232,11 +232,13 @@ docs/music/collectives/wet-signal-district/after-the-terminals-closed-roadmap.md
 ## WWRK companion releases (2026-12-20)
 | Album / Project | Artist | Status | Master |
 |---|---|---|---|
-| Evening in Orbit | WWRK / Lodestar Stereo Orchestra | Creator-approved concept; no recordings yet confirmed | [Companion master](collectives/wwrk/companion-releases.md) |
-| The Midnight Service | WWRK / Greg Dark / Veronica West | Creator-approved recovered broadcast concept; no recordings yet confirmed | [Companion master](collectives/wwrk/companion-releases.md) |
+| Evening in Orbit | Public Domain Limited / WWRK / CMS; source artists | Creator-approved concept; no recordings yet confirmed | [Companion master](collectives/wwrk/companion-releases.md) |
+| The Midnight Service | Public Domain Limited / WWRK / CMS; Greg Dark / Veronica West | Creator-approved sanctioned dramatic broadcast concept; no recordings yet confirmed | [Companion master](collectives/wwrk/companion-releases.md) |
 
 WWRK production research: [Late Night Stereo / Midnight Stereo sample-source study and revised Evening in Orbit architecture](production-notes/wwrk-late-night-stereo-sample-study.md). Dance-oriented original-source palette; 15 working slots, no approved tracklist or new masters.
 
 WWRK update (2026-12-21): [Evening in Orbit first two track drafts](collectives/wwrk/evening-in-orbit-track-drafts.md); [The Midnight Service script and working 20-slot sequence](collectives/wwrk/midnight-service-script.md); [author-only story master](../media/radio/midnight-service-narrative.md). No confirmed new masters, final sequence or episode title.
 
 Midnight Service approved narrative spine and final transmission: [script and sequence](collectives/wwrk/midnight-service-script.md); [Dela Primevère music inclusion](collectives/wwrk/dela-primevere-broadcast-catalogue.md) approved, placements proposed. No final masters or release established.
+
+[Consumer Memory Systems discography proposals](labels/consumer-memory-systems.md) — CMS-001 Evening in Orbit and CMS-002 The Midnight Service are working numbers; future titles and numbers proposed. [PDL catalogue](collectives/wwrk/pdl-remix-catalogue.md). Veronica West Archive not an official album. [Author-only framing](../media/radio/project-palimpsest.md).
