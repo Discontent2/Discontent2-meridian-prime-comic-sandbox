@@ -150,3 +150,7 @@ Sable Sail and [Violet Vein](collectives/violet-vein.md) are the documented sand
 ## Dela Primevère prospective artist update (2026-12-15)
 
 [Artist profile](collectives/patsy-lane.md) · [Controlling Interest](collectives/dela-primevere/controlling-interest.md). Creator-approved mature alias and debut concept, not a signed artist or release. Vincent Hale remains owner; no roster change. Miles's Nowhere Special is creatively complete (ten tracks), including original-era Patsy Lane lost duet.
+
+
+## Night Bloom / CMS catalogue update (2026-12-21)
+[Flowers in Orbit](collectives/sable-sail/flowers-in-orbit.md) — Sable Sail's 10-track lost Italo disco concept, creator-requested songbook archive; Night Bloom recovery proposed. [SABLEWAVE](collectives/sable-sail/sablewave-roadmap.md) — future PDL reconstruction of Sable's own source music, CMS imprint proposed, no assigned catalog number or confirmed release.

@@ -19,3 +19,7 @@ Sample-based 2014-style vaporwave, mallsoft, eccojams, broadcast collage. Origin
 ## Aesthetic (proposals)
 Obsolete corporate typography, manuals, warranty cards, vintage commercial photographs, analog tape, faded ivory/blue-grey; globe monogram PDL; conceptual logos in chat not stored as final assets. Preferred slogan “All memories reserved.” Other candidates Yesterday belongs to everyone, Nothing belongs to nobody, The past is public property, Previously available, For your personal recollection, Ownership is temporary.
 Search: Public Domain Limited, Public Domain Ltd, PDL, Consumer Memory Systems, CMS, Cat System Corp analogue, sonic archivist, WWRK, Evening in Orbit, Midnight Service, All Memories Reserved.
+
+
+## SABLEWAVE (2026-12-21)
+Creator-directed future reconstruction of Sable Sail's [Flowers in Orbit](sable-sail/flowers-in-orbit.md), ten developed original Eurodisco / Italo disco tracks. [SABLEWAVE roadmap](sable-sail/sablewave-roadmap.md) includes sample candidates, 60–75% varispeed targets, proposed names and per-track treatment. SANDRAWAVE by Cat System Corp. primary external conceptual reference. Affectionate independent tribute and CMS release are proposals; no corporate commission, actual remixes or release established. Preserve Sable's source credits and masters.

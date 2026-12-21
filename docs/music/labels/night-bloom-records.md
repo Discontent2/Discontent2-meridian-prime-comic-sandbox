@@ -44,3 +44,7 @@ Creator-approved sandbox artist: [Violet Vein](../collectives/violet-vein.md), e
 
 ## Second Violet Vein album (2026-12-19)
 [Tender Machinery](../collectives/violet-vein/tender-machinery.md): twelve tracks, creator-approved mixed sequence and moonlit graphic robe cover; extreme Auto-Tune and reverse-reverb inhalations, darkwave, acid, dark dub, trip-hop, psychedelic ambient. Unmeasured feat. NO ONE ZERO (imagined guitar only), Nothing Between Us Wub Wub remix separate. [After Ten](../collectives/after-ten.md) is a proposed group at No. 10, not a confirmed Night Bloom signing or shared ownership. Release dates and catalog numbers unassigned.
+
+
+## Sable Sail lost album (2026-12-21)
+[Flowers in Orbit](../collectives/sable-sail/flowers-in-orbit.md), 10 original youthful Eurodisco / Italo disco songs; [Side A](../collectives/sable-sail/flowers-in-orbit-side-a-suno.md) · [Side B](../collectives/sable-sail/flowers-in-orbit-side-b-suno.md). Possible Night Bloom archival recovery of pre-Cereus recordings, unconfirmed. [SABLEWAVE](../collectives/sable-sail/sablewave-roadmap.md) future PDL reconstruction is a separate project, not a Night Bloom original release. No final masters, dates, label ownership or catalogue numbers.

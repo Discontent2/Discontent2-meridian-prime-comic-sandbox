@@ -14,3 +14,7 @@ Suggested branding: “Personal Entertainment Technologies”; “Yesterday, ava
 | CMS-008 | End of Recorded Material | Proposed deteriorating archives |
 Other future album candidates: A Better Tomorrow (World Works promotional films), Executive Leisure (Palladium/luxury entertainment). No future album or catalogue number locked. No final masters or releases established. Veronica West Archive remains outside official discography.
 [WWRK companion master](../collectives/wwrk/companion-releases.md) · [PDL source catalogue](../collectives/wwrk/pdl-remix-catalogue.md).
+
+
+## Future reconstruction proposal (2026-12-21)
+[SABLEWAVE](../collectives/sable-sail/sablewave-roadmap.md) — PDL artist-specific tribute reconstructed from [Flowers in Orbit](../collectives/sable-sail/flowers-in-orbit.md), Sable Sail's original 10-song youthful Eurodisco album. Creator-directed future project; proposed CMS imprint; no catalogue number, release, masters or commission fixed. SANDRAWAVE is external conceptual reference.

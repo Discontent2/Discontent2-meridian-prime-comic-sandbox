@@ -251,3 +251,7 @@ Vincent Hale, Ruby Ransom and Miles Buhrstone. Search: Miles Buhrstone, Nowhere 
 | [Public Domain Limited](collectives/public-domain-limited.md) (PDL) | Anonymous vaporwave, mallsoft, eccojams, broadcast collage | Creator-approved sandbox artist; true identity unknown |
 | [Consumer Memory Systems](labels/consumer-memory-systems.md) (CMS) | Production imprint | Creator-approved; legal/ownership relationship open |
 [WWRK source catalogue](collectives/wwrk/pdl-remix-catalogue.md) — existing-discography remixes, proposed names and queue.
+
+
+## Sable Sail / PDL update (2026-12-21)
+Sable Sail — [Flowers in Orbit](collectives/sable-sail/flowers-in-orbit.md), youthful romantic Italo disco / Eurodisco, 10 completed song drafts, Night Bloom Records proposed recovered edition. [SABLEWAVE](collectives/sable-sail/sablewave-roadmap.md) is a future Public Domain Limited reconstruction project under proposed CMS imprint; separate from Sable's discography. Sandra, Sabrina Salerno, Sandrawave, young Sable, Sable Venn, lost album.

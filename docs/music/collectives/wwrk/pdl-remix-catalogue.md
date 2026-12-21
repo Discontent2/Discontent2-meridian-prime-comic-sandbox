@@ -64,3 +64,7 @@ Private transmission...
 ```
 No new audio generated/confirmed; Suno may not execute precise sample edits, manual varispeed/loop fallback. Preserve original recordings, credits, rights and restricted artist identities.
 [PDL artist](../public-domain-limited.md) · [CMS imprint](../../labels/consumer-memory-systems.md) · [WWRK workflow](../../production-notes/wwrk-vaporwave-suno-workflow.md).
+
+
+## Dedicated future source album: SABLEWAVE (2026-12-21)
+[Sable Sail — Flowers in Orbit](../sable-sail/flowers-in-orbit.md) is a ten-track original youthful Italo disco / Eurodisco source library developed specifically for the future [SABLEWAVE](../sable-sail/sablewave-roadmap.md) project; primary model SANDRAWAVE. See roadmap for per-song candidate fragments, speed, pitch and reconstruction treatments. Separate from WWRK commissioned projects; no selected source recordings, final remixes or release dates verified. Preserve source artist credits.

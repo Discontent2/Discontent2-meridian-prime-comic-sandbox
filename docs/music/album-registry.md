@@ -242,3 +242,10 @@ WWRK update (2026-12-21): [Evening in Orbit first two track drafts](collectives/
 Midnight Service approved narrative spine and final transmission: [script and sequence](collectives/wwrk/midnight-service-script.md); [Dela Primevère music inclusion](collectives/wwrk/dela-primevere-broadcast-catalogue.md) approved, placements proposed. No final masters or release established.
 
 [Consumer Memory Systems discography proposals](labels/consumer-memory-systems.md) — CMS-001 Evening in Orbit and CMS-002 The Midnight Service are working numbers; future titles and numbers proposed. [PDL catalogue](collectives/wwrk/pdl-remix-catalogue.md). Veronica West Archive not an official album. [Author-only framing](../media/radio/project-palimpsest.md).
+
+
+## Sable Sail lost album and SABLEWAVE (2026-12-21)
+| Album | Artist | Status | Master / retrieval |
+|---|---|---|---|
+| Flowers in Orbit | Sable Sail | Creator-requested sandbox archive, 10 developed tracks; youthful Eurodisco / Italo disco; audio and dates unverified | [Album master](collectives/sable-sail/flowers-in-orbit.md) · [Side A](collectives/sable-sail/flowers-in-orbit-side-a-suno.md) · [Side B](collectives/sable-sail/flowers-in-orbit-side-b-suno.md) |
+| SABLEWAVE | Public Domain Limited (proposed) | Creator-directed future reconstruction project; no remixes or release established | [Roadmap](collectives/sable-sail/sablewave-roadmap.md); proposed Consumer Memory Systems imprint; SANDRAWAVE conceptual model |

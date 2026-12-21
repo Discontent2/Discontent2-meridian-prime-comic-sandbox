@@ -413,3 +413,19 @@ Night Bloom Records; creator-approved sandbox album development. [Master](collec
 
 ## PDL / WWRK remix source catalogue (2026-12-21)
 [Source catalogue, Batch I queue, JUST BETWEEN US prompt and loop lyrics](collectives/wwrk/pdl-remix-catalogue.md). Original tracks retained; new names and remixes proposed, audio unverified. Search: Private Transmission, JUST BETWEEN US, Every Little Thing You Do, Lovely Point of View, Temperature Rising, Champagne Heat, Unauthorized, You Don't Know, Love Me When I'm Gone, Gone Gone Gone, False Intimacy, Temporary Chemistry.
+
+
+## Flowers in Orbit — Sable Sail (2026-12-21)
+[Album master](collectives/sable-sail/flowers-in-orbit.md) · [SABLEWAVE source roadmap](collectives/sable-sail/sablewave-roadmap.md). All ten lyrics and prompts archived, target settings untested, no verified audio masters.
+| No. | Song | BPM | Songbook | Lane |
+|---|---|---:|---|---|
+| 01 | Flowers in Orbit | 118 | [Lyrics / Suno](collectives/sable-sail/flowers-in-orbit-side-a-suno.md#01--flowers-in-orbit) | Romantic Eurodisco / title motif |
+| 02 | Call Me After Midnight | 122 | [Lyrics / Suno](collectives/sable-sail/flowers-in-orbit-side-a-suno.md#02--call-me-after-midnight) | Sensual telephone Eurodisco |
+| 03 | Electric Rendezvous | 124 | [Lyrics / Suno](collectives/sable-sail/flowers-in-orbit-side-a-suno.md#03--electric-rendezvous) | Electronic dance-pop / sequenced bass |
+| 04 | Artificial Summer | 120 | [Lyrics / Suno](collectives/sable-sail/flowers-in-orbit-side-a-suno.md#04--artificial-summer) | Tropical summer Eurodisco |
+| 05 | Your Eyes in the Dark | 108 | [Lyrics / Suno](collectives/sable-sail/flowers-in-orbit-side-a-suno.md#05--your-eyes-in-the-dark) | Melancholic disco ballad |
+| 06 | Hot in Paradise | 126 | [Lyrics / Suno](collectives/sable-sail/flowers-in-orbit-side-b-suno.md#06--hot-in-paradise) | Nocturnal sensual Eurodisco |
+| 07 | Somewhere Below Us | 116 | [Lyrics / Suno](collectives/sable-sail/flowers-in-orbit-side-b-suno.md#07--somewhere-below-us) | Romantic space disco |
+| 08 | Dance With My Shadow | 120 | [Lyrics / Suno](collectives/sable-sail/flowers-in-orbit-side-b-suno.md#08--dance-with-my-shadow) | Dark Italo / minimal synth |
+| 09 | Tomorrow Never Calls | 114 | [Lyrics / Suno](collectives/sable-sail/flowers-in-orbit-side-b-suno.md#09--tomorrow-never-calls) | Melancholic Eurodisco |
+| 10 | When the Last Star Fades | 106 | [Lyrics / Suno](collectives/sable-sail/flowers-in-orbit-side-b-suno.md#10--when-the-last-star-fades) | Celestial closing slushwave source |
