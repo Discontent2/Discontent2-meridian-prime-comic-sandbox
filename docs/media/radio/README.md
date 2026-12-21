@@ -21,3 +21,5 @@ Search aliases: WWRK, World Works Radio, WWRK Stereo, Lodestar Stereo Service, W
 Continuity: station/character development does not establish protected mystery mechanics, actual coverage or frequency, precise deck, legal rights, or main canon promotion. In-universe publicity must not disclose author-only history or private recordings.
 
 - [Late Night Stereo / Midnight Stereo tracklist and sample study](../../music/production-notes/wwrk-late-night-stereo-sample-study.md): current music-production direction; Italo disco, Eurodisco, Japanese urban funk, city pop, Blueberry, source-to-vaporwave workflow.
+
+- [The Midnight Service narrative master](midnight-service-narrative.md) — author-only story development, disappearances and recovered broadcast. [Script drafts](../../music/collectives/wwrk/midnight-service-script.md).

@@ -45,3 +45,6 @@ Cassette/FM rather than vinyl: HP 50–80 Hz, LP 7–11 kHz, slow wow 0.1–0.6 
 Early-1990s analog neo-noir and vintage commercial corporate photography; no external artist/actor/director names in generation prompts. Windowless radio booth, amber VU meters, tape decks, red ON AIR, blue/violet practical light, tungsten warmth, genuine grain, no holograms. Palette midnight #18243d, violet #614b78, on-air #8e3b45, tungsten #bd9c65, phosphor #718f92. No approved covers yet.
 ## Search aliases
 WWRK, Cat System Corp, Late Night Stereo, Midnight Stereo, Night Rhythms, Martin Hewitt, Nick West, Gregory Dark, Quiet Storm, vaporwave, plunderphonics, eccojams, radio collage, Suno remix, varispeed, cassette, FM broadcast, Greg Dark, Veronica West, Lodestar Stereo Orchestra.
+
+## Experiment update (2026-12-21)
+[Summer Reception and Champagne Horizons](../collectives/wwrk/evening-in-orbit-track-drafts.md): user feedback on universal varispeed prompt was “almost there”; direct fragmented lyrics with explicit hard loop resets, incomplete verses and retriggers are the next experiment. [Spoken broadcast script](../collectives/wwrk/midnight-service-script.md): separate male host, female producer, female telephone caller and mature commercial voice tags; natural spoken speed against slowed music.

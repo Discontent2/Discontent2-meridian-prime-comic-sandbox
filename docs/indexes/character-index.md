@@ -65,3 +65,9 @@ stone witness
 | Greg Dark | [Character](../characters/humans/greg-dark.md) | WWRK Midnight Service host, Lodestar | Creator-approved sandbox |
 | Veronica West | [Character](../characters/humans/veronica-west.md) | WWRK producer and call screener, Lodestar | Creator-approved sandbox |
 | Dick Graves | [From Graves to Dawn](../media/radio/from-graves-to-dawn.md) | Musician and future Low Road Radio paranormal host | Creator-approved future sandbox project |
+
+## Midnight Service narrative (2026-12-21; author-only)
+| Character | Profile | Role | Status |
+|---|---|---|---|
+| Crystal | [Profile](../characters/antisapiens/crystal.md) | Antisapien Palladium entertainer | Creator-approved identity, details proposed |
+| Elise | [Narrative master](../media/radio/midnight-service-narrative.md) | Missing colleague | Working name and role, not fixed |

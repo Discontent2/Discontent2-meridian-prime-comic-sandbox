@@ -21,3 +21,6 @@ Greg: "Veronica tells me we have another lonely heart on line three."
 Veronica: "Line two, Greg."
 Greg: "What would I do without you?"
 Veronica: "Apparently, answer line three."
+
+## Author-only narrative development (2026-12-21)
+[The Midnight Service narrative](../../media/radio/midnight-service-narrative.md) uses the original archive to question an official account of Crystal's death. Proposed: routine compliance reports may unknowingly have contributed to misuse of caller information; Veronica recognizes a missing colleague's name and feels implicated. Not established as knowingly complicit. Final fate, archive custody and exact evidence unresolved.

@@ -161,3 +161,6 @@ Free-rider paradox
 
 ## Radio institutions (2026-12-20)
 [WWRK / World Works Radio](../media/radio/wwrk.md) — inherited corporate broadcasting service deep within the Lodestar; creator-approved sandbox direction. [Radio directory](../media/radio/README.md) links KPRM, Low Road Radio and the future Dick Graves program. Frequency, coverage and precise infrastructure not fixed.
+
+## Recovered broadcast narrative (2026-12-21; author-only)
+[The Midnight Service / Confidentially Yours (working title)](../media/radio/midnight-service-narrative.md) — WWRK, Palladium, private archives, institutional cover-up and disappearances; protected story-adjacent, sandbox only.

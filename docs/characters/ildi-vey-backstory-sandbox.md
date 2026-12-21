@@ -521,3 +521,6 @@ Creator selected Option B ("I like Option B"): Ildi Vey has a secret recording i
 ## Creator decision: Violet Vein confidence and Book One beat (2026-12-11)
 
 Creator approves A+D: Sable Sail discovers Ildi's music through an anonymous submission and later becomes a trusted friend who knows and protects Ildi's secret artist identity. Sable's knowledge of Ildi's medical history is not established. A favored understated MITE II scene is approved: Tenet listens to Violet Vein without recognizing Ildi as the artist; Ildi recognizes the recording and remains silent. Exact chapter, song, timing and eventual disclosure remain open. Under My Skin is favored as the signature song, not confirmed release history. See [Violet Vein artist master](../music/collectives/violet-vein.md). Keep author-only identity and established reveal discipline. No main-canon changes.
+
+## Restricted adjacent story reference (2026-12-21)
+[The Midnight Service narrative](../media/radio/midnight-service-narrative.md) — approved sandbox thematic connection to false-voluntary research contracts and disappearances; mixed-species missing persons. No direct Ildi cameo, no proof of shared facility, recruitment channel, perpetrator or identical experiment. Preserve restricted main-canon reveal discipline and unresolved responsibility chain.

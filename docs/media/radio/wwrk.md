@@ -30,3 +30,6 @@ Cat System Corp. Late Night Stereo / Midnight Stereo (2014); Night Rhythms (1992
 
 ## Revised musical production reference (2026-12-20)
 [Late Night Stereo / Midnight Stereo sample-source study](../../music/production-notes/wwrk-late-night-stereo-sample-study.md) supersedes smooth-jazz-heavy production emphasis for the companion albums: Italo/Eurodisco, city pop, urban funk, boogie, new wave and sophisti-pop, transformed through original-source varispeed and repetition. Station lore and programming concepts remain unchanged. Sample claims are research leads, not verified audio matches.
+
+## Author-only recovered broadcast narrative (2026-12-21)
+[Midnight Service narrative master](midnight-service-narrative.md) — creator-approved neo-noir development, Crystal, missing entertainers and private-archive investigation; unresolved ending and culprit details. [Script drafts](../../music/collectives/wwrk/midnight-service-script.md). Public-facing station history remains distinct.

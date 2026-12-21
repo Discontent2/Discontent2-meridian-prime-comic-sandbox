@@ -267,3 +267,12 @@
 | Late Night Stereo tracklist, Midnight Stereo samples, Cat System Corp, Blueberry, Toshiki Kadomatsu, sample map | [Tracklist and sample-source study](../music/production-notes/wwrk-late-night-stereo-sample-study.md) |
 | Italo disco, Eurodisco, Hi-NRG, city pop, Japanese urban funk, boogie, sophisti-pop, eccojams, WWRK varispeed | [Production families and Suno prompts](../music/production-notes/wwrk-late-night-stereo-sample-study.md#seven-production-families) |
 | Evening in Orbit tracklist, WWRK album architecture | [Revised 15-slot proposal](../music/production-notes/wwrk-late-night-stereo-sample-study.md#revised-evening-in-orbit-architecture-working-proposal) |
+
+## Midnight Service development (2026-12-21; author-only)
+| Tags | Record |
+|---|---|
+| Midnight Service, Confidentially Yours, Someone Is Listening, Beautiful Strangers, recovered broadcast, neo-noir radio, Greg Dark, Veronica West, private archive | [Narrative master](../media/radio/midnight-service-narrative.md) |
+| Crystal, Elise, missing entertainers, Palladium disappearances | [Crystal](../characters/antisapiens/crystal.md) · [Narrative](../media/radio/midnight-service-narrative.md) |
+| Ildi Vey, Ildi Vay, WWISSaRD, World Works, false-voluntary research contracts, protected story connection | [Author-only narrative](../media/radio/midnight-service-narrative.md#author-only-disappearances-and-ildi-vey) |
+| The Lines Are Open, Crystal on Line Three, commercial announcer, distinct voices, broadcast scripts | [Script drafts](../music/collectives/wwrk/midnight-service-script.md) |
+| Summer Reception, Champagne Horizons, Evening in Orbit, cut-off verses, sample loops, Suno varispeed | [Track drafts](../music/collectives/wwrk/evening-in-orbit-track-drafts.md) |
