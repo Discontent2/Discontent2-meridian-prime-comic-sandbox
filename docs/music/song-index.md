@@ -407,3 +407,6 @@ Night Bloom Records; creator-approved sandbox album development. [Master](collec
 ## WWRK working tracks (2026-12-21)
 - [Summer Reception / Champagne Horizons](collectives/wwrk/evening-in-orbit-track-drafts.md) — Evening in Orbit; Suno drafts, no confirmed final recordings.
 - [The Lines Are Open / Crystal on Line Three / World Works advertisement](collectives/wwrk/midnight-service-script.md) — Midnight Service spoken scripts; working track architecture, no confirmed audio.
+
+- [Caller No. 1: Dahlia / The Last Caller / Sign Off](collectives/wwrk/midnight-service-script.md) — draft spoken scripts.
+- [Dela Primevère WWRK catalogue](collectives/wwrk/dela-primevere-broadcast-catalogue.md) — approved artist inclusion; three proposed reconstructions.

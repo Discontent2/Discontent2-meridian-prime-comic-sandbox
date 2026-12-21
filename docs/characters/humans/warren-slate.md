@@ -1,0 +1,4 @@
+# Warren Slate
+Creator-approved sandbox character, 2026-12-21. Author-only spoilers; not main canon.
+Human, working age 48. Senior World Works security investigator assigned to Crystal's murder. Polite, methodical, intimidating, restrained. Public role: investigate the death. Private objective: contain the institutional scandal; knows of questionable placements but extent of knowledge of research purpose remains unresolved. Protects the official account implicating Greg. Unaware of Veronica's private archive in working story. Not the murderer, not the ultimate research authority. Continues protecting the institution in approved aftermath. No connection to protected main-story culprits established.
+Voice: precise, emotionally cool male delivery, rarely raises voice. [Narrative](../../media/radio/midnight-service-narrative.md).

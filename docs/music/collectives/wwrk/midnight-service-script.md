@@ -5,7 +5,7 @@ Date: 2026-12-21. Drafts, not recorded or final. Author-only story spoilers. [Na
 |---|---|---|
 | 01 | The Lines Are Open | Greg and Veronica intro |
 | 02 | Private Desires | Sophisti-pop |
-| 03 | Caller No. 1 | Romantic confession |
+| 03 | Caller No. 1: Dahlia | Charming early call, verbal clue |
 | 04 | Velvet Touch | Sensual Eurodisco |
 | 05 | The Palladium | Luxury advertisement |
 | 06 | Beautiful Strangers | Italo disco |
@@ -176,4 +176,151 @@ Working together for a better tomorrow.
 [Commercial Announcer, Cheerful] Always within reach.
 [Station theme slowed almost beyond recognition]
 ## Status
-All script wording and sequence remain working drafts. Next: identify killer and motive, establish evidence and resolution without revealing Ildi's protected backstory, then build distinct voice scripts and remaining commercial/call-in dialogue.
+Narrative spine, culprit, evidence and aftermath approved; exact script wording and sequence remain drafts. Continue individual caller, commercial and investigation segments. No audio verified.
+
+## 03 — Caller No. 1: Dahlia (latest draft)
+Style:
+Authentic 1992 romantic late-night FM telephone call-in show over hypnotic slowed 1980s sophisti-pop vaporwave. Warm FM electric piano, melodic electric bass, lush analog strings, soft drum machine, muted funk guitar, repetitive four-bar instrumental loop. Music played at 72% original speed with naturally lowered pitch. Two distinct spoken voices at natural conversational speed. Male host: intimate youthful baritone, slight gravel, charming, playful, seductive radio delivery, warm close microphone. Female caller: sophisticated mature woman, velvety contralto, elegant diction, affectionate and worldly, subtle dry humor, narrow-band telephone filtering. Natural pauses, quiet laughter, realistic conversational chemistry. Degraded cassette fidelity, magnetic tape hiss, gentle wow and flutter, nostalgic FM compression. Abrupt instrumental loop resets. No singing, dramatic narration, sinister atmosphere or cinematic scoring.
+```
+[Slowed Sophisti-Pop Instrumental]
+[Four-Bar Instrumental Loop]
+[Hard Loop Reset]
+[Telephone Connection Click]
+[Male Spoken Voice: Greg, Warm Intimate Baritone]
+Good evening, beautiful stranger.
+Who's keeping me company tonight?
+[Female Telephone Voice: Dahlia, Mature Velvety Contralto]
+Someone considerably older than your usual callers, darling.
+[Male Spoken Voice: Greg, Playful]
+Dahlia?
+Still breaking hearts at the Palladium?
+[Female Telephone Voice: Dahlia]
+At my age, I supervise the people breaking hearts.
+[Male Soft Laughter]
+[Male Spoken Voice: Greg]
+Somebody has to maintain professional standards.
+[Female Telephone Voice: Dahlia]
+Precisely.
+[Repeat Identical Four-Bar Instrumental]
+[Male Spoken Voice: Greg]
+Tell me something.
+Do you ever miss being on the stage?
+[Female Telephone Voice: Dahlia]
+Sometimes.
+Mostly I miss being young enough to make terrible decisions.
+[Male Spoken Voice: Greg]
+Well, I still make plenty of those.
+[Female Telephone Voice: Dahlia]
+I've heard.
+[Mutual Quiet Laughter]
+[Two-Bar Instrumental Loop]
+[Male Spoken Voice: Greg]
+What can I play for you tonight?
+[Female Telephone Voice: Dahlia]
+Something old.
+Something from before everybody wanted something from me.
+[Brief Pause]
+[Male Spoken Voice: Greg]
+Having one of those evenings?
+[Female Telephone Voice: Dahlia]
+Nothing I can't manage.
+Everything finds its proper place, darling.
+[Male Spoken Voice: Greg]
+Well, let's find a little place for you.
+Stay beautiful, Dahlia.
+[Female Telephone Voice: Dahlia]
+Goodnight, sweetheart.
+[Telephone Disconnects]
+[Male Spoken Voice: Greg]
+This one's for everyone who remembers when things were a little simpler.
+[Music Swells]
+[Four-Bar Instrumental Loop]
+[Hard Loop Reset]
+[Repeat Identical Four-Bar Instrumental]
+[Isolated Instrumental Phrase]
+[Repeat]
+[Repeat]
+[Tape Flutter]
+[Abrupt Sample Cut]
+```
+## Additional dialogue drafts
+### Victor's telephone call
+Victor: You and I have a mutual problem, Mr. Dark.
+Greg: I seem to have acquired several.
+Victor: This particular problem has been doing business in my establishment.
+Greg: And you didn't know?
+Victor: I didn't say that.
+Greg: Then what are you saying?
+Victor: I'm saying I would very much like to hear that recording.
+### 18 — The Last Caller (Dahlia confession fragment)
+Dahlia: Have you ever done something you couldn't forgive yourself for?
+Greg: Is that why you called tonight?
+Dahlia: I thought I was helping them.
+Greg: Helping whom?
+Dahlia: The girls. They needed money. Somewhere to live. Something better than this.
+Greg: Where's Elise, Dahlia?
+[Silence]
+Dahlia: I don't know.
+Greg: And Crystal?
+Dahlia: She should have left it alone.
+[Long Silence]
+Dahlia: Greg... are we on the air?
+### 19 — Sign Off (latest approved-direction draft, supersedes earlier fragment)
+```
+[Distant Slowed Romantic Instrumental]
+[Electrical Hum]
+[Male Spoken Voice: Greg, Exhausted, Subdued Baritone]
+Veronica?
+[Female Spoken Voice: Veronica, Quiet and Composed]
+I'm here.
+[Male Spoken Voice: Greg]
+How much of that went out?
+[Female Spoken Voice: Veronica]
+Enough.
+[Long Silence]
+[Male Spoken Voice: Greg]
+Do you think they'll believe us?
+[Female Spoken Voice: Veronica]
+Somebody will.
+[Telephone Disconnects]
+[Low Analog Synthesizer Loop]
+[Male Spoken Voice: Greg, Intimate Close-Microphone Delivery]
+For those of you who are still listening...
+Her name was Crystal.
+She was twenty-eight years old.
+She loved music.
+She had friends.
+She had plans.
+And she deserved better than this.
+[Brief Silence]
+There are others.
+Elise.
+And people whose names we haven't learned yet.
+If you know something...
+Please don't forget them.
+[Electrical Interference]
+[Female Spoken Voice: Veronica, Urgent Whisper]
+Greg...
+[Male Spoken Voice: Greg]
+Wherever you are tonight...
+Thank you for listening.
+[Transmission Abruptly Severed]
+[Five Seconds of Tape Hiss]
+[Bright Corporate Station Jingle]
+[Commercial Announcer: Mature Male Voice, Cheerful, Polished, Reassuring]
+You are listening to WWRK Stereo.
+Regular programming will resume shortly.
+We appreciate your patience.
+A World Works Corporation service.
+Always within reach.
+[Four-Note Corporate Signature]
+[Hard Loop Reset]
+[Repeat Identical Four-Note Corporate Signature]
+[Repeat at Lower Pitch]
+[Repeat]
+[Magnetic Tape Degradation]
+[End of Recording]
+```
+Champagne Horizons is approved as final full musical selection; sign-off, reprise and final track sequence require assembly. 
+## Cast voice continuity
+Greg intimate youthful baritone; Veronica smoky composed low mezzo; Dahlia mature velvety contralto, maternal; Crystal youthful soft expressive female; Sherry husky direct weathered female; Slate restrained precise cool male; Victor authoritative measured resonant male; commercial announcer bright polished corporate male. Distinct characters, natural spoken speed. Dela's established smoky low mezzo-soprano singing voice is not Dahlia's voice. [Dela's approved catalogue inclusion](dela-primevere-broadcast-catalogue.md), three proposed placements.

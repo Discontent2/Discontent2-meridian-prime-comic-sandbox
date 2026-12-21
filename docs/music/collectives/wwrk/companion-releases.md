@@ -10,3 +10,5 @@ Current proposed first recording: Japanese urban funk inspired by the production
 
 ## Development update (2026-12-21)
 [Evening in Orbit: Summer Reception and Champagne Horizons](evening-in-orbit-track-drafts.md) — first two working titles and Suno drafts; user requested explicit loop points and truncated lyrics. [The Midnight Service narrative](../../../media/radio/midnight-service-narrative.md) and [20-slot script/track architecture](midnight-service-script.md) — approved broad neo-noir direction; specific sequence, titles, final recordings and resolution not locked. Author-only spoilers; not promotional copy.
+
+Approved Midnight Service narrative resolution: [culprit, evidence and aftermath](../../../media/radio/midnight-service-narrative.md). [Dela Primevère catalogue inclusion](dela-primevere-broadcast-catalogue.md) approved, three track placements proposed. Champagne Horizons is the final full music recording before final station reprise; no master confirmed.

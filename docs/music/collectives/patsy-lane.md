@@ -110,3 +110,6 @@ This supersedes the prior hold only for author-only creative exploration of the 
 ## SUSURRUSE — Dela's Lost Tapes, Tape I (2026-12-20)
 
 Creator-selected title and eight-track developed sequence: [album master](elspeth-thrush/susurruse.md) · [full songbook and Suno voice file](elspeth-thrush/susurruse-suno.md) · [cover development](elspeth-thrush/susurruse-cover.md). The creator praised the album; compositions are complete as creative development, not verified audio masters or in-world recovery. No changes to the first professional identity, mature albums, Bellandi rights, or identity/recovery boundaries.
+
+## WWRK catalogue inclusion (2026-12-21)
+Creator approved Dela's music for WWRK. [Broadcast catalogue and three proposed tracks](wwrk/dela-primevere-broadcast-catalogue.md). Dela is separate from Dahlia, not Crystal's murderer; no suspect/complicity storyline fixed by music-only decision. Unsigned status, biography, aliases, Bellandi rights and lost-tape boundaries unchanged. No release, broadcast date or license established.

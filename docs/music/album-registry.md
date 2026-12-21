@@ -238,3 +238,5 @@ docs/music/collectives/wet-signal-district/after-the-terminals-closed-roadmap.md
 WWRK production research: [Late Night Stereo / Midnight Stereo sample-source study and revised Evening in Orbit architecture](production-notes/wwrk-late-night-stereo-sample-study.md). Dance-oriented original-source palette; 15 working slots, no approved tracklist or new masters.
 
 WWRK update (2026-12-21): [Evening in Orbit first two track drafts](collectives/wwrk/evening-in-orbit-track-drafts.md); [The Midnight Service script and working 20-slot sequence](collectives/wwrk/midnight-service-script.md); [author-only story master](../media/radio/midnight-service-narrative.md). No confirmed new masters, final sequence or episode title.
+
+Midnight Service approved narrative spine and final transmission: [script and sequence](collectives/wwrk/midnight-service-script.md); [Dela Primevère music inclusion](collectives/wwrk/dela-primevere-broadcast-catalogue.md) approved, placements proposed. No final masters or release established.

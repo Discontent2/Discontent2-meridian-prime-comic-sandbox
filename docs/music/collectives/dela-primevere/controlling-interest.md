@@ -195,3 +195,5 @@ Exclude: Modern pop vocals, youthful soprano, aggressive belting, excessive meli
 
 ## Continuation
 Next Dela 07 A Room Above the City (proposed Lodestar nocturne). Dela's daughter is not leverage. No newly recovered Patsy masters. A Little Less Forever on Miles's Nowhere Special is sole established early-alias exception. No. 10, Giovanni, the watch and the forgery are private subtext, not literal narrative. All sandbox only.
+
+[WWRK catalogue inclusion](../wwrk/dela-primevere-broadcast-catalogue.md) approved; Make It Worth My While, Such a Lovely Liar and Alone by Appointment proposed for vaporwave reconstruction. No album release, signing, license or specific track placement fixed.

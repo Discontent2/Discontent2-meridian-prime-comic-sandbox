@@ -21,3 +21,6 @@ Victor loves his wife [Gloria](gloria-rourke.md) deeply, admires her judgment an
 The Hale and Rourke Sunday dinners evolved into [Wolves Mouth](../../worldbuilding/lodestar/wolves-mouth.md). Full family dinners ceased after Marcia's separation; Victor sometimes suggests reviving them. He offered Oliver financing, which Oliver declined. Victor respects the prohibition on business at the table.
 
 See [family continuity](../../worldbuilding/lodestar/hale-rourke-family-continuity.md). Exact age, appearance and criminal network remain open.
+
+## Midnight Service (author-only sandbox)
+Approved ambiguous alliance with Greg Dark during Crystal's murder investigation; provides information about Palladium activities. Exact prior knowledge and responsibility unresolved; not principal antagonist. [Narrative](../../media/radio/midnight-service-narrative.md).

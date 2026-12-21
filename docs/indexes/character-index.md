@@ -71,3 +71,7 @@ stone witness
 |---|---|---|---|
 | Crystal | [Profile](../characters/antisapiens/crystal.md) | Antisapien Palladium entertainer | Creator-approved identity, details proposed |
 | Elise | [Narrative master](../media/radio/midnight-service-narrative.md) | Missing colleague | Working name and role, not fixed |
+
+| Dahlia | [Profile](../characters/humans/dahlia.md) | Palladium coordinator | Creator-approved, author-only |
+| Warren Slate | [Profile](../characters/humans/warren-slate.md) | World Works security investigator | Creator-approved, author-only |
+| Sherry | [Profile](../characters/humans/sherry.md) | Independent bartender, Greg's confidante | Creator-approved |

@@ -24,3 +24,5 @@ Veronica: "Apparently, answer line three."
 
 ## Author-only narrative development (2026-12-21)
 [The Midnight Service narrative](../../media/radio/midnight-service-narrative.md) uses the original archive to question an official account of Crystal's death. Proposed: routine compliance reports may unknowingly have contributed to misuse of caller information; Veronica recognizes a missing colleague's name and feels implicated. Not established as knowingly complicit. Final fate, archive custody and exact evidence unresolved.
+
+Approved resolution: her unedited archive contradicts official evidence; recognizes Dahlia's recurring phrase and helps Greg expose culpability. Archive survives; custody and her whereabouts remain unresolved. [Narrative](../../media/radio/midnight-service-narrative.md).

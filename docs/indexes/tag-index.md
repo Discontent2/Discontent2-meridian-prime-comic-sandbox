@@ -276,3 +276,12 @@
 | Ildi Vey, Ildi Vay, WWISSaRD, World Works, false-voluntary research contracts, protected story connection | [Author-only narrative](../media/radio/midnight-service-narrative.md#author-only-disappearances-and-ildi-vey) |
 | The Lines Are Open, Crystal on Line Three, commercial announcer, distinct voices, broadcast scripts | [Script drafts](../music/collectives/wwrk/midnight-service-script.md) |
 | Summer Reception, Champagne Horizons, Evening in Orbit, cut-off verses, sample loops, Suno varispeed | [Track drafts](../music/collectives/wwrk/evening-in-orbit-track-drafts.md) |
+
+## Midnight Service resolution and musical catalogue (2026-12-21)
+| Tags | Record |
+|---|---|
+| Dahlia, Everything finds its proper place darling, Crystal murder, Palladium intermediary | [Dahlia](../characters/humans/dahlia.md) · [Narrative](../media/radio/midnight-service-narrative.md) |
+| Warren Slate, Detective Slate, World Works security | [Slate](../characters/humans/warren-slate.md) |
+| Sherry, independent bartender, Greg refuge | [Sherry](../characters/humans/sherry.md) |
+| Caller No. 1, The Last Caller, Sign Off, two recordings, confession | [Scripts](../music/collectives/wwrk/midnight-service-script.md) |
+| Dela Primevère, Dela Primevere, WWRK catalogue, Make It Worth My While, Such a Lovely Liar, Alone by Appointment | [Music catalogue](../music/collectives/wwrk/dela-primevere-broadcast-catalogue.md) |
