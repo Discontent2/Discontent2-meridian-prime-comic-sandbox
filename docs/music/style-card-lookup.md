@@ -247,3 +247,6 @@ Annotations from the Low Road
 
 ## False Concord — style lookup (2026-12-22)
 Artist: False Concord. Album: [The Shape of Consent](collectives/false-concord/the-shape-of-consent.md). [Artist profile / style](collectives/false-concord.md). [01–04](collectives/false-concord/the-shape-of-consent-side-a-suno.md) · [05–08](collectives/false-concord/the-shape-of-consent-side-b-suno.md). Search: John Maus, lo-fi synth-pop, hypnagogic dance-pop, 1980s new wave, controlled painful pitched yelling, deep male baritone, bright classical synth counterpoint, Lodestar, LOAD STAR, heavy electric guitar, angelic dreamy synth-pop, CMS-041. Track-specific prompts supersede general style; original songs, not covers.
+
+## Rowan Blush — pre-album style reference (2026-12-22)
+[Artist master and musical research direction](collectives/rowan-blush.md); [character](../characters/humans/rowan-prime.md). Search: Rowan Blush, Rowan Prime, Ariel Pink, Haunted Graffiti, hypnagogic psychedelic pop, lo-fi bedroom pop, vintage soft rock, sunshine pop, glam, bubblegum, mouth percussion, melodic bass, multitracked harmonies, theatrical nasal vocals, falsetto, PDL features. No finalized Suno style card or tracks; use artist notes for next session.

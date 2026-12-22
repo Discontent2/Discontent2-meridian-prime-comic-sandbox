@@ -75,3 +75,11 @@ stone witness
 | Dahlia | [Profile](../characters/humans/dahlia.md) | Palladium coordinator | Creator-approved, author-only |
 | Warren Slate | [Profile](../characters/humans/warren-slate.md) | World Works security investigator | Creator-approved, author-only |
 | Sherry | [Profile](../characters/humans/sherry.md) | Independent bartender, Greg's confidante | Creator-approved |
+
+## Prime family / Rowan Blush (2026-12-22)
+| Character | Profile | Role | Status |
+|---|---|---|---|
+| Rowan Prime / Rowan Blush | [Character](../characters/humans/rowan-prime.md) · [Artist](../music/collectives/rowan-blush.md) | Lodestar human CMS heir, gifted eccentric musician, friend of False Concord and PDL | Creator-approved sandbox |
+| Alistair Prime | [Character](../characters/humans/alistair-prime.md) | Prime patriarch, CMS executive chairman (working role) | Creator-approved sandbox |
+| Vivienne Prime | [Character](../characters/humans/vivienne-prime.md) | Former television personality, music collector, Rowan's mother | Creator-approved sandbox |
+[Family continuity](../worldbuilding/lodestar/prime-family-continuity.md). PDL's real identity remains undisclosed.

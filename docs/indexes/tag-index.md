@@ -293,3 +293,12 @@
 | Consumer Memory Systems, CMS, CMS-001, CMS-002, Personal Entertainment Technologies, Yesterday Available Today | [Imprint](../music/labels/consumer-memory-systems.md) |
 | WWRK remix catalogue, JUST BETWEEN US, Private Transmission, vaporwave remix, source library, Batch I, You Don't Know | [Remix catalogue](../music/collectives/wwrk/pdl-remix-catalogue.md) |
 | Project Palimpsest, WWISARD, WWISSaRD, sanctioned dramatization, fictionalized broadcast, Veronica West Archive | [Author-only framing](../media/radio/project-palimpsest.md) |
+
+## Rowan Blush / Prime family / CMS (2026-12-22)
+| Tags | Record |
+|---|---|
+| Rowan Prime, Rowan Blush, Blush, Lodestar brat, CMS heir, False Concord conspiracy theories, reluctant believer | [Character](../characters/humans/rowan-prime.md) |
+| Ariel Pink, Haunted Graffiti, hypnagogic psychedelic pop, bedroom pop, mouth percussion, melodic bass, PDL features, Rowan Blush featuring Public Domain Limited | [Artist](../music/collectives/rowan-blush.md) |
+| Prime family, Alistair Prime, Vivienne Prime, Lodestar media dynasty, inherited broadcasting wealth, CMS ownership, Consumer Memory Systems | [Family continuity](../worldbuilding/lodestar/prime-family-continuity.md) · [CMS](../music/labels/consumer-memory-systems.md) |
+| PDL childhood friend, Rowan knows PDL identity, anonymous archivist, occasional features | [PDL](../music/collectives/public-domain-limited.md) |
+| False Concord creative friendship, The Shape of Consent, CMS-041, Rowan-assisted recovery | [False Concord](../music/collectives/false-concord.md) · [Album](../music/collectives/false-concord/the-shape-of-consent.md) |

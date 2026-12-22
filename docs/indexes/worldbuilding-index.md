@@ -167,3 +167,6 @@ Free-rider paradox
 
 ## WWRK production (2026-12-21)
 [Public Domain Limited](../music/collectives/public-domain-limited.md) / [Consumer Memory Systems](../music/labels/consumer-memory-systems.md). [Project Palimpsest](../media/radio/project-palimpsest.md) author-only narrative framework, sandbox, protected reveal discipline.
+
+## Prime family media dynasty (2026-12-22)
+[Prime family continuity](../worldbuilding/lodestar/prime-family-continuity.md) — creator-approved sandbox ownership of [Consumer Memory Systems](../music/labels/consumer-memory-systems.md), inherited Lodestar media/broadcasting fortune; Rowan Blush / Rowan Prime, Alistair Prime, Vivienne Prime, childhood circle of PDL and friendship with False Concord. Corporate specifics and classified knowledge unresolved.

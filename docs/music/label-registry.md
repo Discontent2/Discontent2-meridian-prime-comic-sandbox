@@ -161,3 +161,6 @@ Sable Sail and [Violet Vein](collectives/violet-vein.md) are the documented sand
 
 ## False Concord archival catalogue (2026-12-22)
 [The Shape of Consent](collectives/false-concord/the-shape-of-consent.md) — False Concord; CMS-041 printed on creator-selected cover, provisional Consumer Memory Systems archival edition. Original label, release, and actual masters unknown; not a Public Domain Limited reconstruction.
+
+## Consumer Memory Systems ownership (2026-12-22; current)
+[CMS](labels/consumer-memory-systems.md) is owned by [the Prime family](../worldbuilding/lodestar/prime-family-continuity.md), an inherited Lodestar media/broadcasting dynasty. Alistair Prime, Vivienne Prime and Rowan Prime / Rowan Blush. Prior unresolved ownership superseded. WWRK commission relationship retained; no World Works ownership or culpability established. PDL existing imprint; Rowan has no established signing or catalogue assignment.

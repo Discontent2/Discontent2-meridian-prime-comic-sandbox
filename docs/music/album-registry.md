@@ -260,3 +260,6 @@ Midnight Service approved narrative spine and final transmission: [script and se
 | Album | Artist | Imprint / number | Status | Archive |
 |---|---|---|---|---|
 | The Shape of Consent | False Concord | Consumer Memory Systems / CMS-041 (provisional archival edition) | Eight tracks, current lyrics and style prompts, selected hypnagogic romanticism cover saved in Library; audio masters/release unverified | [Album master](collectives/false-concord/the-shape-of-consent.md) · [01–04](collectives/false-concord/the-shape-of-consent-side-a-suno.md) · [05–08](collectives/false-concord/the-shape-of-consent-side-b-suno.md) |
+
+## Rowan Blush — pre-album checkpoint (2026-12-22)
+[Rowan Blush artist master](collectives/rowan-blush.md) — debut intended to capture his decadent playful early career, prior to full awakening to World Works corruption. No title, tracklist, catalogue number, release or audio assigned; PDL features approved in principle only. This is not a completed or titled album.
