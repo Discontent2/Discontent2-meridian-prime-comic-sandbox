@@ -429,3 +429,19 @@ Night Bloom Records; creator-approved sandbox album development. [Master](collec
 | 08 | Dance With My Shadow | 120 | [Lyrics / Suno](collectives/sable-sail/flowers-in-orbit-side-b-suno.md#08--dance-with-my-shadow) | Dark Italo / minimal synth |
 | 09 | Tomorrow Never Calls | 114 | [Lyrics / Suno](collectives/sable-sail/flowers-in-orbit-side-b-suno.md#09--tomorrow-never-calls) | Melancholic Eurodisco |
 | 10 | When the Last Star Fades | 106 | [Lyrics / Suno](collectives/sable-sail/flowers-in-orbit-side-b-suno.md#10--when-the-last-star-fades) | Celestial closing slushwave source |
+
+
+## SABLEWAVE — Public Domain Limited (2026-12-21)
+[Current album master](collectives/sable-sail/sablewave-album.md). All ten reconstruction prompts complete; source artist Sable Sail, source album Flowers in Orbit, proposed CMS-038. Latest revised arrangements take precedence. Track 09 search alias Tomorrow Never Comes.
+| No. | Title (search alias) | Exact display title | Source | Target BPM | Prompt archive |
+|---|---|---|---|---:|---|
+| 01 | Orbital Bloom | ＯＲＢＩＴＡＬ　ＢＬＯＯＭ　軌道の花 | Flowers in Orbit | 82.6 | [Suno](collectives/sable-sail/sablewave-suno-01-05.md) |
+| 02 | Midnight Connection | ＭＩＤＮＩＧＨＴ　ＣＯＮＮＥＣＴＩＯＮ | Call Me After Midnight | 87.84 | [Suno](collectives/sable-sail/sablewave-suno-01-05.md) |
+| 03 | Electric Chemistry | ＥＬＥＣＴＲＩＣ　ＣＨＥＭＩＳＴＲＹ | Electric Rendezvous | 93 | [Suno](collectives/sable-sail/sablewave-suno-01-05.md) |
+| 04 | Eternal Summer | ＥＴＥＲＮＡＬ　ＳＵＭＭＥＲ　楽園 | Artificial Summer | 81.6 | [Suno](collectives/sable-sail/sablewave-suno-01-05.md) |
+| 05 | Your Eyes | ＹＯＵＲ　ＥＹＥＳ　永遠 | Your Eyes in the Dark | 66.96 | [Suno](collectives/sable-sail/sablewave-suno-01-05.md) |
+| 06 | Paradise After Dark | ＰＡＲＡＤＩＳＥ　ＡＦＴＥＲ　ＤＡＲＫ | Hot in Paradise | 91.98 | [Suno](collectives/sable-sail/sablewave-suno-06-10.md) |
+| 07 | Beyond the Glass | ＢＥＹＯＮＤ　ＴＨＥ　ＧＬＡＳＳ　青い世界 | Somewhere Below Us | 77.72 | [Suno](collectives/sable-sail/sablewave-suno-06-10.md) |
+| 08 | Silhouette | ＳＩＬＨＯＵＥＴＴＥ　もう一人の私 | Dance With My Shadow | 84 | [Suno](collectives/sable-sail/sablewave-suno-06-10.md) |
+| 09 | Tomorrow Never Came | ＴＯＭＯＲＲＯＷ　ＮＥＶＥＲ　ＣＡＭＥ | Tomorrow Never Calls | 74.1 | [Suno](collectives/sable-sail/sablewave-suno-06-10.md) |
+| 10 | Eternity | ＥＴＥＲＮＩＴＹ　最後の星 | When the Last Star Fades | 63.6 | [Suno](collectives/sable-sail/sablewave-suno-06-10.md) |

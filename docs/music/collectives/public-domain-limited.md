@@ -23,3 +23,7 @@ Search: Public Domain Limited, Public Domain Ltd, PDL, Consumer Memory Systems, 
 
 ## SABLEWAVE (2026-12-21)
 Creator-directed future reconstruction of Sable Sail's [Flowers in Orbit](sable-sail/flowers-in-orbit.md), ten developed original Eurodisco / Italo disco tracks. [SABLEWAVE roadmap](sable-sail/sablewave-roadmap.md) includes sample candidates, 60–75% varispeed targets, proposed names and per-track treatment. SANDRAWAVE by Cat System Corp. primary external conceptual reference. Affectionate independent tribute and CMS release are proposals; no corporate commission, actual remixes or release established. Preserve Sable's source credits and masters.
+
+
+## SABLEWAVE — completed reconstruction songbook (2026-12-21)
+[Current album master](sable-sail/sablewave-album.md) · [Tracks 01–05](sable-sail/sablewave-suno-01-05.md) · [Tracks 06–10](sable-sail/sablewave-suno-06-10.md). All ten prompts complete, reduced-vocal revisions for 04–07 and 09, creator-approved cover, proposed CMS-038. Baseline 65/85/90 (Weirdness/Style/Audio Influence), High Variety; source-preserving slushwave and eccojams. No verified audio masters, dates or commissions. Prior roadmap preserved as historical planning only.

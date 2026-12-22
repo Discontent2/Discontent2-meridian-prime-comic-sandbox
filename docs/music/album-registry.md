@@ -249,3 +249,9 @@ Midnight Service approved narrative spine and final transmission: [script and se
 |---|---|---|---|
 | Flowers in Orbit | Sable Sail | Creator-requested sandbox archive, 10 developed tracks; youthful Eurodisco / Italo disco; audio and dates unverified | [Album master](collectives/sable-sail/flowers-in-orbit.md) · [Side A](collectives/sable-sail/flowers-in-orbit-side-a-suno.md) · [Side B](collectives/sable-sail/flowers-in-orbit-side-b-suno.md) |
 | SABLEWAVE | Public Domain Limited (proposed) | Creator-directed future reconstruction project; no remixes or release established | [Roadmap](collectives/sable-sail/sablewave-roadmap.md); proposed Consumer Memory Systems imprint; SANDRAWAVE conceptual model |
+
+
+## SABLEWAVE completed working songbook (2026-12-21; supersedes future-project entry)
+| Album | Artist | Imprint / proposed cat. no. | Status | Current archive |
+|---|---|---|---|---|
+| SABLEWAVE | Public Domain Limited (source: Sable Sail) | Consumer Memory Systems / CMS-038 provisional | 10 reconstruction prompts complete; revised sparse-vocal versions; creator-approved cover; release and audio masters unverified | [Album master](collectives/sable-sail/sablewave-album.md) · [01–05](collectives/sable-sail/sablewave-suno-01-05.md) · [06–10](collectives/sable-sail/sablewave-suno-06-10.md) |

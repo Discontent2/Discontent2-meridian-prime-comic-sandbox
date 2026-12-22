@@ -68,3 +68,7 @@ No new audio generated/confirmed; Suno may not execute precise sample edits, man
 
 ## Dedicated future source album: SABLEWAVE (2026-12-21)
 [Sable Sail — Flowers in Orbit](../sable-sail/flowers-in-orbit.md) is a ten-track original youthful Italo disco / Eurodisco source library developed specifically for the future [SABLEWAVE](../sable-sail/sablewave-roadmap.md) project; primary model SANDRAWAVE. See roadmap for per-song candidate fragments, speed, pitch and reconstruction treatments. Separate from WWRK commissioned projects; no selected source recordings, final remixes or release dates verified. Preserve source artist credits.
+
+
+## SABLEWAVE creative completion (2026-12-21)
+[Current album master](../sable-sail/sablewave-album.md) · [01–05](../sable-sail/sablewave-suno-01-05.md) · [06–10](../sable-sail/sablewave-suno-06-10.md). Ten original-source reconstructions of Flowers in Orbit, proposed CMS-038; no confirmed WWRK commission. Latest prompt songbook supersedes future roadmap, not a verified audio release.

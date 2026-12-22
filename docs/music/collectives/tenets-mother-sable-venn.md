@@ -264,3 +264,7 @@ Author-only sandbox development: Sable Sail discovers Violet Vein through an ano
 
 ## Creator-requested lost album archive (2026-12-21)
 [Flowers in Orbit](sable-sail/flowers-in-orbit.md) — ten developed original tracks, youthful 1985–1989-style romantic Eurodisco / Italo disco; Sandra and Sabrina Salerno primary external influences. [Side A](sable-sail/flowers-in-orbit-side-a-suno.md) · [Side B](sable-sail/flowers-in-orbit-side-b-suno.md) · [SABLEWAVE](sable-sail/sablewave-roadmap.md) future PDL/CMS reconstruction roadmap (primary model SANDRAWAVE). Standing creator rule: bracket gender and vocal signature before every verse; youthful breathy female alto, warm husky lower and bright upper register, delicate vibrato. Original 01 tags retained; applies from 02 onward. Proposed pre-Cereus lost record and Night Bloom recovery; no confirmed dates, exact age, audio masters, canon promotion or label ownership. Search: Flowers in Orbit, Sablewave, Sandrawave, Sable Sail lost Italo disco album.
+
+
+## SABLEWAVE creative completion (2026-12-21)
+[Current album master](sable-sail/sablewave-album.md) · [Tracks 01–05](sable-sail/sablewave-suno-01-05.md) · [Tracks 06–10](sable-sail/sablewave-suno-06-10.md). Public Domain Limited reconstructs Sable Sail's Flowers in Orbit; all ten prompts complete, sparse-vocal revisions archived, creator-approved cover, proposed CMS-038. No new Sable original recording, biography or main-canon change.

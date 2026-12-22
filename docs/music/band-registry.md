@@ -255,3 +255,7 @@ Vincent Hale, Ruby Ransom and Miles Buhrstone. Search: Miles Buhrstone, Nowhere 
 
 ## Sable Sail / PDL update (2026-12-21)
 Sable Sail — [Flowers in Orbit](collectives/sable-sail/flowers-in-orbit.md), youthful romantic Italo disco / Eurodisco, 10 completed song drafts, Night Bloom Records proposed recovered edition. [SABLEWAVE](collectives/sable-sail/sablewave-roadmap.md) is a future Public Domain Limited reconstruction project under proposed CMS imprint; separate from Sable's discography. Sandra, Sabrina Salerno, Sandrawave, young Sable, Sable Venn, lost album.
+
+
+## Public Domain Limited / Sable Sail creative update (2026-12-21)
+[SABLEWAVE](collectives/sable-sail/sablewave-album.md) — completed 10-track reconstruction prompt archive, source Flowers in Orbit, proposed CMS-038; separate PDL album, approved cover and latest reduced-vocal slushwave revisions. No verified release or audio master.

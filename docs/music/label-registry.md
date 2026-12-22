@@ -154,3 +154,7 @@ Sable Sail and [Violet Vein](collectives/violet-vein.md) are the documented sand
 
 ## Night Bloom / CMS catalogue update (2026-12-21)
 [Flowers in Orbit](collectives/sable-sail/flowers-in-orbit.md) — Sable Sail's 10-track lost Italo disco concept, creator-requested songbook archive; Night Bloom recovery proposed. [SABLEWAVE](collectives/sable-sail/sablewave-roadmap.md) — future PDL reconstruction of Sable's own source music, CMS imprint proposed, no assigned catalog number or confirmed release.
+
+
+## Consumer Memory Systems SABLEWAVE update (2026-12-21)
+[SABLEWAVE](collectives/sable-sail/sablewave-album.md) — Public Domain Limited, reconstructed recordings of Sable Sail; ten completed prompts and approved cover. CMS-038 printed on approved artwork, provisional catalogue number (no conflict in inspected music registry); release and masters unverified. Not a new Night Bloom release.

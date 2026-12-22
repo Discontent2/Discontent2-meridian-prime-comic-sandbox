@@ -18,3 +18,10 @@ Other future album candidates: A Better Tomorrow (World Works promotional films)
 
 ## Future reconstruction proposal (2026-12-21)
 [SABLEWAVE](../collectives/sable-sail/sablewave-roadmap.md) — PDL artist-specific tribute reconstructed from [Flowers in Orbit](../collectives/sable-sail/flowers-in-orbit.md), Sable Sail's original 10-song youthful Eurodisco album. Creator-directed future project; proposed CMS imprint; no catalogue number, release, masters or commission fixed. SANDRAWAVE is external conceptual reference.
+
+
+## SABLEWAVE — completed creative prompt archive (2026-12-21)
+| Working number | Album | Status |
+|---|---|---|
+| CMS-038 (provisional) | [SABLEWAVE](../collectives/sable-sail/sablewave-album.md) | Public Domain Limited; 10 reconstruction prompts complete; creator-approved cover; no verified release or audio masters |
+Number appears on approved artwork and is a proposed working assignment, not a final catalogue commitment; no conflict found in inspected label/music registries. Source Flowers in Orbit by Sable Sail. The previous future-reconstruction note is superseded by this master. Cover is saved separately in user Library under SABLEWAVE - Public Domain Limited - approved album cover.png.

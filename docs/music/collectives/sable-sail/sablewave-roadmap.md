@@ -72,3 +72,7 @@ Treatment: Monumental romantic slushwave, title motif returns through tape decay
 ## Sound and visual identity
 Source Flowers in Orbit: genuine period glamorous female portrait, soft-focus blue/pink romantic photography. Reconstruction: degraded VHS/cassette, faded resort brochure, empty Lodestar leisure space, nostalgic pink/violet consumer imagery; no final cover asset. PDL credits and CMS imprint proposed. 
 Search: SABLEWAVE, Sablewave, Sable Wave, Sandrawave, SANDRAWAVE, Cat System Corp, PDL, Public Domain Limited, CMS, Consumer Memory Systems, Flowers in Orbit, Sable Sail, Sandra, Sabrina, slushwave, eccojams, lost Italo disco.
+
+
+## Superseded by completed reconstruction songbook (2026-12-21)
+[Current SABLEWAVE album master](sablewave-album.md) · [Tracks 01–05](sablewave-suno-01-05.md) · [Tracks 06–10](sablewave-suno-06-10.md). All ten reconstruction prompts developed. Track 01 now Orbital Bloom. Reduced-vocal revisions for 04–07 and 09; latest versions in songbooks. Creator-approved cover saved separately in Library, proposed CMS-038. Earlier planning text above is retained as history; current master governs. No verified releases or audio masters.

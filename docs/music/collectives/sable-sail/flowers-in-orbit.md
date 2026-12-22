@@ -44,3 +44,7 @@ All settings untested, Medium Variety; exact arrangements and audio not verified
 Side A moves from youthful romance to longing; Side B moves from nightclub pleasure toward identity and remembrance. Track 02's phone call and track 09's silent telephone can be paired in reconstruction. Tracks 04 and 06 are artificial resort daylight and nightlife. Track 07 contrasts orbital artificial sunshine with imagined natural sunlight; no literal biographical inference. Track 08's shadow is an imagined double, not a confirmed anomaly. Track 10 closes the circle with the title track's motifs and the spoken line "Think of me as I am tonight." 
 Potential archival bonus material (not yet developed): 12-inch singles, instrumental B-sides, alternate vocal versions, unreleased demos. 
 Search aliases: Flowers in Orbit, Sable Sail lost album, Sable Venn, young Sable, Tenet's mother, Italo disco, Eurodisco, Sandra, Sabrina Salerno, SANDRAWAVE, Sablewave, SABLEWAVE, PDL, Public Domain Limited, Night Bloom, Consumer Memory Systems, The Cereus, Artificial Summer, Hot in Paradise, When the Last Star Fades.
+
+
+## Completed reconstruction project (2026-12-21)
+See [SABLEWAVE current album master](sablewave-album.md), [tracks 01–05](sablewave-suno-01-05.md) and [tracks 06–10](sablewave-suno-06-10.md). All ten prompts complete, latest sparse-vocal/slushwave revisions saved. Public Domain Limited / Consumer Memory Systems, proposed CMS-038. Source album remains separate.
