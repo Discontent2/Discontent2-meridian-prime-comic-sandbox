@@ -445,3 +445,17 @@ Night Bloom Records; creator-approved sandbox album development. [Master](collec
 | 08 | Silhouette | ＳＩＬＨＯＵＥＴＴＥ　もう一人の私 | Dance With My Shadow | 84 | [Suno](collectives/sable-sail/sablewave-suno-06-10.md) |
 | 09 | Tomorrow Never Came | ＴＯＭＯＲＲＯＷ　ＮＥＶＥＲ　ＣＡＭＥ | Tomorrow Never Calls | 74.1 | [Suno](collectives/sable-sail/sablewave-suno-06-10.md) |
 | 10 | Eternity | ＥＴＥＲＮＩＴＹ　最後の星 | When the Last Star Fades | 63.6 | [Suno](collectives/sable-sail/sablewave-suno-06-10.md) |
+
+## False Concord — The Shape of Consent (2026-12-22)
+[Album master](collectives/false-concord/the-shape-of-consent.md). Eight tracks, original lyrics and latest Suno styles. CMS-041 provisional.
+| No. | Track | BPM target | Latest prompt |
+|---|---|---:|---|
+| 01 | The World Is Coming Undone | 134 | [Suno](collectives/false-concord/the-shape-of-consent-side-a-suno.md#01-the-world-is-coming-undone) |
+| 02 | The Body Must Continue | 142 | [Suno](collectives/false-concord/the-shape-of-consent-side-a-suno.md#02-the-body-must-continue) |
+| 03 | There Will Be Morning | 138 | [Suno](collectives/false-concord/the-shape-of-consent-side-a-suno.md#03-there-will-be-morning) |
+| 04 | The Dead Wear Crowns | 144 | [Suno](collectives/false-concord/the-shape-of-consent-side-a-suno.md#04-the-dead-wear-crowns) |
+| 05 | Absolute Faith | 136 | [Suno](collectives/false-concord/the-shape-of-consent-side-b-suno.md#05-absolute-faith) |
+| 06 | Untitled (Dela) | 140 | [Suno](collectives/false-concord/the-shape-of-consent-side-b-suno.md#06-untitled-dela) |
+| 07 | Lodestar | 138 | [Suno](collectives/false-concord/the-shape-of-consent-side-b-suno.md#07-lodestar) |
+| 08 | I Am Not What They Say | 126 | [Suno](collectives/false-concord/the-shape-of-consent-side-b-suno.md#08-i-am-not-what-they-say) |
+Search aliases: The Fixed Light, LOAD STAR, Palaces Beneath the Stone, Dela Primevere, Dela Primevère, False Concord lost album, John Maus.

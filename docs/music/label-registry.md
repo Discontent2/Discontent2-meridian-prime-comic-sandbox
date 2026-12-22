@@ -158,3 +158,6 @@ Sable Sail and [Violet Vein](collectives/violet-vein.md) are the documented sand
 
 ## Consumer Memory Systems SABLEWAVE update (2026-12-21)
 [SABLEWAVE](collectives/sable-sail/sablewave-album.md) — Public Domain Limited, reconstructed recordings of Sable Sail; ten completed prompts and approved cover. CMS-038 printed on approved artwork, provisional catalogue number (no conflict in inspected music registry); release and masters unverified. Not a new Night Bloom release.
+
+## False Concord archival catalogue (2026-12-22)
+[The Shape of Consent](collectives/false-concord/the-shape-of-consent.md) — False Concord; CMS-041 printed on creator-selected cover, provisional Consumer Memory Systems archival edition. Original label, release, and actual masters unknown; not a Public Domain Limited reconstruction.

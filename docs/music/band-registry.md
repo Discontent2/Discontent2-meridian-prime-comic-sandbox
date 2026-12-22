@@ -259,3 +259,6 @@ Sable Sail — [Flowers in Orbit](collectives/sable-sail/flowers-in-orbit.md), y
 
 ## Public Domain Limited / Sable Sail creative update (2026-12-21)
 [SABLEWAVE](collectives/sable-sail/sablewave-album.md) — completed 10-track reconstruction prompt archive, source Flowers in Orbit, proposed CMS-038; separate PDL album, approved cover and latest reduced-vocal slushwave revisions. No verified release or audio master.
+
+## False Concord (2026-12-22)
+[False Concord](collectives/false-concord.md) — euphoric lo-fi synth-pop / hypnagogic new wave, John Maus external creative reference, deep male baritone and controlled painful yelling. [The Shape of Consent](collectives/false-concord/the-shape-of-consent.md) — eight-track lost album creative archive, CMS-041 provisional. Artist biography, actual masters and release unverified.

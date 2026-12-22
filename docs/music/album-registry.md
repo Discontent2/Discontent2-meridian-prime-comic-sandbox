@@ -255,3 +255,8 @@ Midnight Service approved narrative spine and final transmission: [script and se
 | Album | Artist | Imprint / proposed cat. no. | Status | Current archive |
 |---|---|---|---|---|
 | SABLEWAVE | Public Domain Limited (source: Sable Sail) | Consumer Memory Systems / CMS-038 provisional | 10 reconstruction prompts complete; revised sparse-vocal versions; creator-approved cover; release and audio masters unverified | [Album master](collectives/sable-sail/sablewave-album.md) · [01–05](collectives/sable-sail/sablewave-suno-01-05.md) · [06–10](collectives/sable-sail/sablewave-suno-06-10.md) |
+
+## False Concord lost album (2026-12-22)
+| Album | Artist | Imprint / number | Status | Archive |
+|---|---|---|---|---|
+| The Shape of Consent | False Concord | Consumer Memory Systems / CMS-041 (provisional archival edition) | Eight tracks, current lyrics and style prompts, selected hypnagogic romanticism cover saved in Library; audio masters/release unverified | [Album master](collectives/false-concord/the-shape-of-consent.md) · [01–04](collectives/false-concord/the-shape-of-consent-side-a-suno.md) · [05–08](collectives/false-concord/the-shape-of-consent-side-b-suno.md) |

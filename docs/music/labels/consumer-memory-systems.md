@@ -25,3 +25,9 @@ Other future album candidates: A Better Tomorrow (World Works promotional films)
 |---|---|---|
 | CMS-038 (provisional) | [SABLEWAVE](../collectives/sable-sail/sablewave-album.md) | Public Domain Limited; 10 reconstruction prompts complete; creator-approved cover; no verified release or audio masters |
 Number appears on approved artwork and is a proposed working assignment, not a final catalogue commitment; no conflict found in inspected label/music registries. Source Flowers in Orbit by Sable Sail. The previous future-reconstruction note is superseded by this master. Cover is saved separately in user Library under SABLEWAVE - Public Domain Limited - approved album cover.png.
+
+## False Concord archival proposal (2026-12-22)
+| Working number | Album | Artist | Status |
+|---|---|---|---|
+| CMS-041 (provisional) | [The Shape of Consent](../collectives/false-concord/the-shape-of-consent.md) | False Concord | Eight original song drafts complete; selected cover archived in Library; release and masters unverified |
+CMS-041 appears on selected cover, assistant-proposed and not independently locked as final label assignment. Original label unknown; no PDL authorship or WWRK commission established. No conflict found in inspected music and label registries.
