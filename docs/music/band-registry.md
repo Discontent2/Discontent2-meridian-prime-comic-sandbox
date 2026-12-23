@@ -265,3 +265,6 @@ Sable Sail — [Flowers in Orbit](collectives/sable-sail/flowers-in-orbit.md), y
 
 ## Rowan Blush (2026-12-22)
 [Rowan Blush / Rowan Prime](collectives/rowan-blush.md) — original hypnagogic psychedelic pop, vintage soft rock, bubblegum, eclectic bedroom recording; Ariel Pink external reference. Creator-approved sandbox artist, Lodestar upper-echelon heir to family-owned CMS, genuine friend of False Concord, childhood friend of Public Domain Limited (occasional features). [Character](../characters/humans/rowan-prime.md). Pre-album development; no recordings or label signing established.
+
+## Rowan Blush's Haunted Satellite (current, 2026-12-23)
+Supersedes pre-album checkpoint above. [Artist](collectives/rowan-blush.md) · [Mistaken Reception](collectives/rowan-blush/mistaken-reception.md) · [Style](collectives/rowan-blush/style-card.md) · [Cover](collectives/rowan-blush/cover-art.md). 18 developed tracks, 10 proposed for album, 8 reserve. No verified masters.

@@ -30,3 +30,6 @@ Creator-directed future reconstruction of Sable Sail's [Flowers in Orbit](sable-
 
 ## Rowan Blush relationship (2026-12-22; creator-approved)
 [Rowan Prime / Rowan Blush](rowan-blush.md) and PDL grew up in the same privileged Lodestar social circle. Rowan knows PDL's true identity and respects the anonymity; PDL occasionally features on Rowan Blush songs. Shared archive exploration and artistic rivalry are proposed textures. No specific collaborations or recordings assigned yet. Rowan's family owns [CMS](../labels/consumer-memory-systems.md); PDL's actual identity, age, gender, species, employment and awareness of classified work remain unknown. Earlier technician/archivist origin remains optional only if consistent with this approved background. No implied complicity or subsidiary status. [Prime family continuity](../../worldbuilding/lodestar/prime-family-continuity.md).
+
+## Rowan collaboration update (2026-12-23)
+[ Mistaken Reception](rowan-blush/mistaken-reception.md) by Rowan Blush's Haunted Satellite: Honey (submerged psychedelic soul production/tape loops) and Playing Pretend (electronic boogie, processed vocoder replies). Proposed album tracks 3 and 2 respectively. No PDL identity revealed; no verified audio.

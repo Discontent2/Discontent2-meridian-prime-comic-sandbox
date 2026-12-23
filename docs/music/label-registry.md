@@ -164,3 +164,5 @@ Sable Sail and [Violet Vein](collectives/violet-vein.md) are the documented sand
 
 ## Consumer Memory Systems ownership (2026-12-22; current)
 [CMS](labels/consumer-memory-systems.md) is owned by [the Prime family](../worldbuilding/lodestar/prime-family-continuity.md), an inherited Lodestar media/broadcasting dynasty. Alistair Prime, Vivienne Prime and Rowan Prime / Rowan Blush. Prior unresolved ownership superseded. WWRK commission relationship retained; no World Works ownership or culpability established. PDL existing imprint; Rowan has no established signing or catalogue assignment.
+
+Current Rowan update (2026-12-23): [Mistaken Reception](collectives/rowan-blush/mistaken-reception.md) by Rowan Blush's Haunted Satellite, approved sleeve CMS-047. Catalogue identifier as artwork, formal assignment/signing not verified.

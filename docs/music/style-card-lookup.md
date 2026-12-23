@@ -250,3 +250,6 @@ Artist: False Concord. Album: [The Shape of Consent](collectives/false-concord/t
 
 ## Rowan Blush — pre-album style reference (2026-12-22)
 [Artist master and musical research direction](collectives/rowan-blush.md); [character](../characters/humans/rowan-prime.md). Search: Rowan Blush, Rowan Prime, Ariel Pink, Haunted Graffiti, hypnagogic psychedelic pop, lo-fi bedroom pop, vintage soft rock, sunshine pop, glam, bubblegum, mouth percussion, melodic bass, multitracked harmonies, theatrical nasal vocals, falsetto, PDL features. No finalized Suno style card or tracks; use artist notes for next session.
+
+## Rowan Blush's Haunted Satellite — current style (2026-12-23)
+[Style card](collectives/rowan-blush/style-card.md) · [Mistaken Reception](collectives/rowan-blush/mistaken-reception.md) · [Selected songs](collectives/rowan-blush/mistaken-reception-suno.md) · [Reserve songs](collectives/rowan-blush/reserve-suno.md). Search chillwave, glo-fi, hauntology, dream-beat, nasal monotone, excessive reverb, vowel-shaped OOOHHH bass, forgotten cassette; supersedes earlier vocal recipe.

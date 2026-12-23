@@ -459,3 +459,25 @@ Night Bloom Records; creator-approved sandbox album development. [Master](collec
 | 07 | Lodestar | 138 | [Suno](collectives/false-concord/the-shape-of-consent-side-b-suno.md#07-lodestar) |
 | 08 | I Am Not What They Say | 126 | [Suno](collectives/false-concord/the-shape-of-consent-side-b-suno.md#08-i-am-not-what-they-say) |
 Search aliases: The Fixed Light, LOAD STAR, Palaces Beneath the Stone, Dela Primevere, Dela Primevère, False Concord lost album, John Maus.
+
+## Rowan Blush's Haunted Satellite — Mistaken Reception / reserve (2026-12-23)
+| Song | Album status | Reference | Archive |
+|---|---|---|---|
+| Dead of Night | Proposed album 1 | Fright Night (Nevermore) | [Songbook](collectives/rowan-blush/mistaken-reception-suno.md) |
+| Playing Pretend (feat. Public Domain Limited) | Proposed album 2 | Acting (2017; 2015 Dâm-Funk version secondary) | [Songbook](collectives/rowan-blush/mistaken-reception-suno.md) |
+| Honey (feat. Public Domain Limited) | Proposed album 3 | Baby (Donnie & Joe Emerson 1979; Ariel Pink / Dâm-Funk 2012) | [Songbook](collectives/rowan-blush/mistaken-reception-suno.md) |
+| Artificial Sunset | Proposed album 4 | Gray Sunset | [Songbook](collectives/rowan-blush/mistaken-reception-suno.md) |
+| Heaven in Hysterics (feat. Elspeth Thrush) | Proposed album 5 | Tears on Fire (Ariel Pink / Weyes Blood, Myths 002) | [Songbook](collectives/rowan-blush/mistaken-reception-suno.md) |
+| Early Birds of Craton | Proposed album 6 | Early Birds of Babylon | [Songbook](collectives/rowan-blush/mistaken-reception-suno.md) |
+| Never Enough | Proposed album 7 | Not Enough Violence | [Songbook](collectives/rowan-blush/mistaken-reception-suno.md) |
+| Continuity Patrol | Proposed album 8 | Death Patrol | [Songbook](collectives/rowan-blush/mistaken-reception-suno.md) |
+| The Fine Print (feat. False Concord) | Proposed album 9 | The Law (John Maus 2003 recording; released 2012) | [Songbook](collectives/rowan-blush/mistaken-reception-suno.md) |
+| Revenge of the Pusher Man | Proposed album 10 | Revenge of the Iceman | [Songbook](collectives/rowan-blush/mistaken-reception-suno.md) |
+| Penthouse Fever | Reserve / rework | Hot Body Rub | [Songbook](collectives/rowan-blush/reserve-suno.md) |
+| In Your Orbit | Reserve / rework | Round and Round | [Songbook](collectives/rowan-blush/reserve-suno.md) |
+| Waiting for Ruby | Reserve / rework | For Kate I Wait | [Songbook](collectives/rowan-blush/reserve-suno.md) |
+| Viviana | Reserve / rework | Alisa | [Songbook](collectives/rowan-blush/reserve-suno.md) |
+| Dreaming Awake | Reserve / rework | Dreaming (With You Every Night) | [Songbook](collectives/rowan-blush/reserve-suno.md) |
+| Pocket Emperor | Reserve / rework | Short Man's Syndrome (Sit n' Spin) | [Songbook](collectives/rowan-blush/reserve-suno.md) |
+| Someone Else Is Here | Reserve / rework | Four Shadows | [Songbook](collectives/rowan-blush/reserve-suno.md) |
+| Unauthorized Reception | Reserve / rework | Anonymous Projections Track 06 (possibly Life Before Today / Pink Slip; numbering varies) | [Songbook](collectives/rowan-blush/reserve-suno.md) |

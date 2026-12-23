@@ -51,3 +51,6 @@ The sole previously established recovered original-era recording remains **A Lit
 ## Search terms
 
 Elspeth Thrush; Elspeth; Dela's Lost Tapes; Delas Lost Tapes; Dela Primevère; Dela Primevere; Patsy Lane; pre-professional recording pseudonym; secondary-school folk persona; ethereal psychedelic folk; acid folk; pastoral psychedelia; blue-collar melancholy; private reel-to-reel tapes; Chimacum Rain; Rain Beyond the Yard; SUSURRUSE; Tape I; Tape One; If This Reaches You.
+
+## Rowan collaboration development (2026-12-23)
+Heaven in Hysterics (feat. Elspeth Thrush), original psychedelic folk/baroque pop/progressive rock duet (medieval revision discarded), proposed track 5 of [Mistaken Reception](rowan-blush/mistaken-reception.md) by Rowan Blush's Haunted Satellite. Deep contralto contrasts Rowan's nasal monotone and growls. Exact chronology and whether/how this early persona's contribution became public remain unresolved; preserve author-only identity linkage, not a new confirmed professional identity.
