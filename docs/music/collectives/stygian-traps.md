@@ -2,12 +2,12 @@
 artist: Stygian Traps
 former_working_name: After Ten
 members: [NO ONE ZERO, Violet Vein]
-status: Creator-established sandbox band name and song; no main-canon promotion
-genres: [Oneiric Western, experimental dark western, Oneiric Goth, haunted country dub]
+status: Creator-established sandbox band name and songs; no main-canon promotion
+genres: [Oneiric Western, experimental dark western, Oneiric Goth, haunted country dub, dark acidwave]
 formation_location_proposal: No. 10, Prime Ops
 label: Undecided
 updated: 2026-12-27
-tags: [stygian-traps, stygian-traps-band, after-ten, no-one-zero, luca-bellandi, violet-vein, oneiric-western, oneiric-goth, dark-western, haunted-country-dub, no-10, unmeasured, tender-machinery, suno]
+tags: [stygian-traps, stygian-traps-band, after-ten, no-one-zero, luca-bellandi, violet-vein, oneiric-western, oneiric-goth, dark-western, haunted-country-dub, no-10, unmeasured, tender-machinery, fissure, dark-acidwave, suno]
 ---
 # Stygian Traps (band)
 
@@ -26,19 +26,20 @@ Oneiric Western: a fusion of experimental dark western, Oneiric Goth and haunted
 - Arrangement: hypnotic instrumental passages, sparse primitive percussion, dialogue between human and synthetic voices, guitar and synth call-and-response, dissonant stereo drift, deteriorating cassette textures.
 - After Ten establishes a 72 BPM D minor reference, not a mandatory tempo or key for every song.
 
-The current exact production reference is the creator-supplied [After Ten song file](../songs/stygian-traps/after-ten.md). Earlier group ideas and alternate directions remain in the historical proposal.
+Creator-supplied production references: [After Ten](../songs/stygian-traps/after-ten.md) and [Fissure](../songs/stygian-traps/fissure.md). Fissure expands the sound into dark acidwave at 108 BPM in F-sharp minor, with distorted twang, resonant acid synthesis and continuous syncopated percussion. Its female vocal cues and male-baritone style direction differ; both source fields are preserved, with no resolved vocalist attribution. Earlier group ideas and alternate directions remain in the historical proposal.
 
 ## Song ledger
 | Song | Tempo / key | Status |
 |---|---|---|
 | [After Ten](../songs/stygian-traps/after-ten.md) | 72 BPM / D minor | Creator-supplied complete lyrics, arrangement and style text; recording and release not verified |
+| [Fissure](../songs/stygian-traps/fissure.md) | 108 BPM / F-sharp minor | Creator-supplied complete lyrics, arrangement and style text; second archived track, recording and release not verified |
 
-Unmeasured is a precursor on Violet Vein's solo album, not reassigned to the band. No other tracks, album title, sequence, artwork, label, personnel, or release dates are established by this save. The earlier proposed album The Hours That Don't Belong remains unapproved historical brainstorming, not the current album title.
+Unmeasured is a precursor on Violet Vein's solo album, not reassigned to the band. No album title, final sequence, artwork, label, additional personnel, or release dates are established by this save. The earlier proposed album The Hours That Don't Belong remains unapproved historical brainstorming, not the current album title.
 
 ## Geographic disambiguation
 The band is distinct from the [Stygian Traps geological province](https://github.com/Discontent2/meridian-prime/blob/main/docs/locations/stygian-traps.md), an ancient dormant flood-basalt region of the Meridional Arch. The shared name is explicit; an in-world naming origin, visit, or geological/cosmological connection is not yet established. Do not alter location canon or infer a link to protected mysteries.
 
 ## Search and retrieval
-Stygian Traps; Stygian Traps band; Stygian Traps music; Stygian Traps - After Ten; After Ten; NO ONE ZERO; No One Zero; Luca Bellandi; Violet Vein; Oneiric Western; Oneiric Goth; haunted country dub; No. 10 sessions; Unmeasured; Tender Machinery; experimental dark western.
+Stygian Traps; Stygian Traps band; Stygian Traps music; Stygian Traps - After Ten; After Ten; Stygian Traps - Fissure; Fissure; dark acidwave; NO ONE ZERO; No One Zero; Luca Bellandi; Violet Vein; Oneiric Western; Oneiric Goth; haunted country dub; No. 10 sessions; Unmeasured; Tender Machinery; experimental dark western.
 
 See [band registry](../band-registry.md), [song index](../song-index.md), and [historical After Ten group proposal](after-ten.md).
