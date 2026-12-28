@@ -275,4 +275,18 @@ Midnight Service approved narrative spine and final transmission: [script and se
 Search: Cimmerian album, Stygian Traps, After Ten, Fissure, Black Basalt, The Road to Never, Dead Reckoning, Detour, Echo Location, Entrainment, Oneiric Western, dark acidwave. Distinct from the Cimmerian Traps geological province.
 
 ## Failure — Writ of Replevin (in rem), 2026-12-28
-[Album master](collectives/writ-of-replevin/failure.md) · [Band](collectives/writ-of-replevin.md) · [Style card](collectives/writ-of-replevin/style-card.md). Creator-approved ten-track development plan: Impulsive, Sweet Rot, Pocket Emperor, Wear Indicator, Scapegoat, Stillwater, Lucid Interval, No Forwarding Address, Adverse Reaction, Failure. [Impulsive revision 2](songs/writ-of-replevin/impulsive.md) · [Pocket Emperor source](songs/writ-of-replevin/pocket-emperor.md). Eight original concepts pending; next Sweet Rot. No verified audio, label, release or final cover.
+[Complete album master](collectives/writ-of-replevin/failure.md) · [Band](collectives/writ-of-replevin.md) · [Voice style](collectives/writ-of-replevin/style-card.md) · [Perceptual Residue](collectives/writ-of-replevin/perceptual-residue.md) · [Cover art](collectives/writ-of-replevin/cover-art.md). Creator-approved eleven-track sequence (supersedes ten-track plan); complete lyrics and styles, selected cover PNG saved to personal Library and indexed in repository. No official release, label, verified audio or measured durations.
+
+1. [Impulsive](songs/writ-of-replevin/impulsive.md)
+2. [Sweet Rot](songs/writ-of-replevin/sweet-rot.md)
+3. [Pocket Emperor](songs/writ-of-replevin/pocket-emperor.md)
+4. [Wear Indicator](songs/writ-of-replevin/wear-indicator.md)
+5. [Fissure](songs/writ-of-replevin/fissure.md)
+6. [Scapegoat](songs/writ-of-replevin/scapegoat.md)
+7. [Stillwater](songs/writ-of-replevin/stillwater.md)
+8. [Lucid Interval](songs/writ-of-replevin/lucid-interval.md)
+9. [No Forwarding Address](songs/writ-of-replevin/no-forwarding-address.md)
+10. [Adverse Reaction](songs/writ-of-replevin/adverse-reaction.md)
+11. [Failure](songs/writ-of-replevin/failure.md)
+
+Fissure was formerly lost demo, now track 05 with rough fidelity intact. Pocket Emperor remains track 03, inherited Rowan Blush reserve. Description: Oneiric Grunge, psychedelic doom and haunted blues. Dissonant nasal self-harmonies, enormous fuzz riffs and damaged memories bleed into a fever dream of borrowed rooms, bitter humor and personal ruin.

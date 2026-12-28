@@ -497,9 +497,18 @@ Search aliases: The Fixed Light, LOAD STAR, Palaces Beneath the Stone, Dela Prim
 Search: Stygian Traps, Cimmerian, After Ten, Fissure, Black Basalt, The Road to Never, Dead Reckoning, Detour, Echo Location, Entrainment, NO ONE ZERO, Violet Vein, experimental dark western, Oneiric Goth, dark acidwave, reverse reverb.
 
 ## Writ of Replevin (in rem) — Failure (2026-12-28)
-| Song | Status | Reference / record |
+[Album](collectives/writ-of-replevin/failure.md) · [Band](collectives/writ-of-replevin.md) · [Style](collectives/writ-of-replevin/style-card.md)
+| # | Song | Record status |
 |---|---|---|
-| Impulsive | Initial draft positively received; revised repeated AGAIN arrangement archived | [Full lyrics, style, exclusions, settings](songs/writ-of-replevin/impulsive.md) |
-| Pocket Emperor | Existing Rowan Blush reserve, planned Replevin inclusion; original provenance retained | [Full creator-supplied lyrics and style](songs/writ-of-replevin/pocket-emperor.md) · [Original reserve](collectives/rowan-blush/reserve-suno.md#06-pocket-emperor) |
-| Sweet Rot; Wear Indicator; Scapegoat; Stillwater; Lucid Interval; No Forwarding Address; Adverse Reaction; Failure | Concepts only | [Album roadmap](collectives/writ-of-replevin/failure.md) |
-Search Replevin, W.O.R., Lane Staye, Failure, Impulsive, Pocket Emperor, Oneiric Grunge, repeated AGAIN, Bill of Lading Method.
+| 01 | [Impulsive](songs/writ-of-replevin/impulsive.md) | Repeated AGAIN revision, complete |
+| 02 | [Sweet Rot](songs/writ-of-replevin/sweet-rot.md) | Full lyrics and Suno style archived |
+| 03 | [Pocket Emperor](songs/writ-of-replevin/pocket-emperor.md) | Rowan Blush reserve, creator-approved album placement; source preserved |
+| 04 | [Wear Indicator](songs/writ-of-replevin/wear-indicator.md) | Full lyrics and Suno style archived |
+| 05 | [Fissure](songs/writ-of-replevin/fissure.md) | Stygian Traps satirical demo cover, creator-approved album placement |
+| 06 | [Scapegoat](songs/writ-of-replevin/scapegoat.md) | Full lyrics and Suno style archived |
+| 07 | [Stillwater](songs/writ-of-replevin/stillwater.md) | Latest nasal lyric cue revision, complete |
+| 08 | [Lucid Interval](songs/writ-of-replevin/lucid-interval.md) | Latest nasal lyric cue revision, complete |
+| 09 | [No Forwarding Address](songs/writ-of-replevin/no-forwarding-address.md) | Full lyrics and Suno style archived |
+| 10 | [Adverse Reaction](songs/writ-of-replevin/adverse-reaction.md) | Full lyrics and Suno style archived |
+| 11 | [Failure](songs/writ-of-replevin/failure.md) | Full lyrics and Suno style archived |
+Search: Replevin, W.O.R., Lane Staye, Failure, Impulsive, Sweet Rot, Pocket Emperor, Wear Indicator, Fissure, Scapegoat, Stillwater, Lucid Interval, No Forwarding Address, Adverse Reaction, Oneiric Grunge, Perceptual Residue, Bill of Lading Method. Audio not independently verified.

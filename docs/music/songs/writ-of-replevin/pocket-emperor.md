@@ -1,10 +1,10 @@
 ---
 title: Pocket Emperor
 original_project: Rowan Blush's Haunted Satellite
-planned_artist: Writ of Replevin (in rem)
-planned_album: Failure
-planned_track: 3
-status: Creator-supplied full original experiment; planned Replevin inclusion; no new take or official release established
+album_artist: Writ of Replevin (in rem)
+album: Failure
+track: 3
+status: Creator-supplied full original experiment; creator-approved Replevin album inclusion; no new take or official release established
 updated: 2026-12-28
 tags: [pocket-emperor, rowan-blush, haunted-satellite, mistaken-reception, failure, replevin, oneiric-grunge]
 ---
@@ -270,3 +270,5 @@ Psychedelic doom metal with vintage 1970s heavy metal and occult-rock weight, th
 ```
 
 Original source retained even if over current lyrics character limit; do not silently truncate. Declared cargo: arrogance; concealed cargo: insecurity. No new audio verified.
+
+Final album update: creator approved the completed eleven-track sequence on 2026-12-28; Pocket Emperor remains track 03, retaining the original source prompt and provenance. No separate Replevin master verified. [Final album](../../collectives/writ-of-replevin/failure.md).

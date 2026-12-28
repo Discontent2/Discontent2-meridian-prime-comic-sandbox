@@ -256,3 +256,6 @@ Artist: False Concord. Album: [The Shape of Consent](collectives/false-concord/t
 
 ## Writ of Replevin (in rem) — Oneiric Grunge (2026-12-28)
 [Style card and Bill of Lading Method](collectives/writ-of-replevin/style-card.md) · [Band](collectives/writ-of-replevin.md) · [Failure](collectives/writ-of-replevin/failure.md) · [Impulsive benchmark](songs/writ-of-replevin/impulsive.md). Biological dual male voices from Lane Staye, dissonant self-harmony, heavy flanger, vintage fuzz, psychedelic doom, dark chillwave, ridiculous dreamlike reverb, sparse ordinary vocabulary and fragmented sessions with emotional nucleus. Search Replevin, W.O.R., Alice in Chains, Mad Season, Oneiric Grunge, bifurcated phonation.
+
+## Replevin completed album vocal update (2026-12-28)
+[Current refined voice, range-specific and condensed prompts, nasal emphasis](collectives/writ-of-replevin/style-card.md) · [Perceptual Residue](collectives/writ-of-replevin/perceptual-residue.md) · [Failure](collectives/writ-of-replevin/failure.md). The Witness is warm melancholic nasal baritone, not exclusively monotone. Reduce intensity, never nasal resonance, in slower passages. Search: Lane Staye signature voice, dual phonation, nasal baritone, open fourths, minor thirds, perceptual residue, Bill of Lading, Fissure demo glam.

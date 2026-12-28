@@ -224,3 +224,6 @@ A faster, more rhythmically continuous Oneiric Western / dark acidwave direction
 The lyric arrangement specifies female contralto and synthetic female vocals, whereas the creator-supplied style explicitly specifies male baritone timbre from the reference. Both are intentionally retained unchanged in this archive. The apparent difference in vocal direction is unresolved; do not infer a selected vocalist or rewrite either field without creator guidance.
 
 Search: Stygian Traps - Fissure; Fissure; dark acidwave; Oneiric Western; 108 BPM; F-sharp minor; pressure / pleasure; please remain unstable.
+
+## Cross-catalogue note (2026-12-28)
+[Writ of Replevin (in rem)](../../collectives/writ-of-replevin.md) created a satirical cover of this song: [Fissure (Replevin demo)](../writ-of-replevin/fissure.md), creator-approved track 05 on [Failure](../../collectives/writ-of-replevin/failure.md). Retains demo character and hint of glam. Original Stygian Traps lyrics and style above remain unchanged; no official feud, response or credits confirmed.

@@ -1,45 +1,41 @@
 ---
 artist: Writ of Replevin (in rem)
 album: Failure
-status: Creator-approved ten-track development plan; Impulsive drafted; Pocket Emperor inherited reserve candidate
+status: Creator-approved complete eleven-track album sequence and selected cover; sandbox creative archive
 updated: 2026-12-28
-tags: [failure, replevin, writ-of-replevin, lane-staye, oneiric-grunge, alice-in-chains, mad-season, pocket-emperor, impulsive]
+tags: [failure, replevin, writ-of-replevin, lane-staye, oneiric-grunge, alice-in-chains, mad-season, pocket-emperor, impulsive, fissure, perceptual-residue, marlbro]
 ---
 # Failure
-[Band](../writ-of-replevin.md) · [Lane Staye](../../../characters/humans/lane-staye.md) · [Style card](style-card.md)
+[Band](../writ-of-replevin.md) · [Lane Staye](../../../characters/humans/lane-staye.md) · [Style card](style-card.md) · [Perceptual Residue](perceptual-residue.md) · [Cover art](cover-art.md)
 
-Creator chose Failure rather than Personal Property. Not a chronological narrative or redemption story. Psychological and emotional arc: Impunity (1–4), Diminished Capacity (5–8), Failure (9–10). These are implicit movements, not printed divisions. Mechanical, institutional and personal failure; failure to recover what was lost. Lane's ability is not proof substance use is necessary for art. Music and emotional nucleus rather than sung explanations.
+## Album description
+Oneiric Grunge, psychedelic doom and haunted blues. Dissonant nasal self-harmonies, enormous fuzz riffs and damaged memories bleed into a fever dream of borrowed rooms, bitter humor and personal ruin.
 
-## Creator-approved development sequence
-| # | Title | External musical DNA | Declared cargo | Concealed cargo | Target / status |
-|---|---|---|---|---|---|
-| 01 | Impulsive | Them Bones | Restlessness | Fear of normality | 2:50, 144 BPM C-sharp minor; [revised draft](../../songs/writ-of-replevin/impulsive.md) |
-| 02 | Sweet Rot | Sweet Leaf (Black Sabbath cover reference) | Pleasure | Seductiveness of decay | 4:15; next to develop |
-| 03 | Pocket Emperor | Existing Rowan Blush reserve | Arrogance | Insecurity | [Source and full creator-supplied version](../../songs/writ-of-replevin/pocket-emperor.md); planned inclusion, no new take established |
-| 04 | Wear Indicator | Grind | Mechanical deterioration | Denial of personal damage | 4:30; concept |
-| 05 | Scapegoat | Bleed the Freak | Blame | Culpability | 4:45; concept |
-| 06 | Stillwater | Mad Season - River of Deceit | Peace | Discomfort with stability | 4:30; concept |
-| 07 | Lucid Interval | Mad Season - Wake Up | Clarity | Fear of self-awareness | 6:00; concept |
-| 08 | No Forwarding Address | Don't Follow | Absence | Emotional abandonment | 4:15; concept |
-| 09 | Adverse Reaction | Love, Hate, Love | Attraction | Dependence on harmful experiences | 6:00; concept |
-| 10 | Failure | Get Born Again | Defeat | Inability to relinquish damaged identity | 5:30; concept |
+## Final creator-approved sequence
+| # | Song record | Target duration | BPM | Key | Musical DNA | Concept / notes |
+|---|---|---|---|---|---|---|
+| 01 | [Impulsive](../../songs/writ-of-replevin/impulsive.md) | 2:50 | 144 | C-sharp minor | Them Bones | Restlessness / fear of normality; repeated AGAIN cries |
+| 02 | [Sweet Rot](../../songs/writ-of-replevin/sweet-rot.md) | 4:15 | 94 | C-sharp minor | Sweet Leaf | Pleasure / seduction of decay |
+| 03 | [Pocket Emperor](../../songs/writ-of-replevin/pocket-emperor.md) | Unknown | Historical 160–180 / 80–90 | Unspecified | Rowan Blush reserve | Contempt / insecurity; inherited experiment |
+| 04 | [Wear Indicator](../../songs/writ-of-replevin/wear-indicator.md) | 4:30 | 106 | D minor | Grind | Mechanical wear / denial of personal damage |
+| 05 | [Fissure](../../songs/writ-of-replevin/fissure.md) | 4:05 | 108 | F-sharp minor | Stygian Traps original Fissure | Satirical cover / envy of freedom; rough demo, subtle glam |
+| 06 | [Scapegoat](../../songs/writ-of-replevin/scapegoat.md) | 4:45 | 98 | E minor | Bleed the Freak | Blame / culpability |
+| 07 | [Stillwater](../../songs/writ-of-replevin/stillwater.md) | 4:30 | 76 | E minor | River of Deceit | Peace / discomfort with stability; nasal revision |
+| 08 | [Lucid Interval](../../songs/writ-of-replevin/lucid-interval.md) | 6:00 | 68 | F-sharp minor | Wake Up | Clarity / unreliable revelation; nasal revision |
+| 09 | [No Forwarding Address](../../songs/writ-of-replevin/no-forwarding-address.md) | 4:15 | 88 | A minor | Don't Follow | Absence / emotional abandonment |
+| 10 | [Adverse Reaction](../../songs/writ-of-replevin/adverse-reaction.md) | 6:00 | 78 | C-sharp minor | Love, Hate, Love | Attraction / comfort in suffering |
+| 11 | [Failure](../../songs/writ-of-replevin/failure.md) | 5:30 | 82 | F-sharp minor | Get Born Again | Defeat / inability to relinquish damaged identity; cyclic finale |
 
-Musical references supplied by creator, not literal covers or lyrical adaptations for the new tracks. Durations are proposed, not measured. Impulsive initial draft drew strong positive response; creator subsequently asked to repeat each standalone AGAIN after a short heavy instrumental passage. Latest lyrics in song master; unchanged original style and settings. No audio attached or verified. Eight remaining original songs not generated; no final master, release date, label or final artwork.
+All eleven songs have archived lyrics, arrangement and style. Nine originals for Replevin, one inherited Rowan Blush experiment (Pocket Emperor), one satirical in-universe cover (Fissure). The original ten-track development plan is superseded by the creator's explicit decision to place Fissure between Wear Indicator and Scapegoat after developing the demo. It was initially held as a lost demo; now it is an album track retaining demo fidelity, not a separate bonus track. Original Stygian Traps song remains unchanged. Preserve both cross-artist provenance records. The ten other tracks retain their relative order. Target total excluding Pocket Emperor is 46:40; Pocket Emperor duration unknown. No verified audio lengths, masters, official release, catalogue number or label. Creator gave positive listening/development feedback in conversation; audio files not supplied for independent verification.
 
-## Arrangement roadmap
-1. Impulsive: immediate 7/8 fuzz, 4/4 chorus, half-time doom, repeated screamed AGAIN separated by two heavy bars.
-2. Sweet Rot: warm, poisonous, seductive psychedelic Sabbath-derived blues groove, wandering bass, wah and vintage fuzz, voices melt together; slower than Impulsive.
-3. Pocket Emperor: preserve existing grotesque call-response and original provenance; one person produces both registers in Replevin's interpretation.
-4. Wear Indicator: grinding chromatic riffs, flanger, mechanical feel, tightly synchronized voices.
-5. Scapegoat: anthemic resentment, melodic catharsis, uncertainty about narrator's blame.
-6. Stillwater: clean guitar, melodic bass, restrained percussion, natural voice predominantly.
-7. Lucid Interval: prolonged bass-driven psychedelic blues; fragile secondary voice emerges.
-8. No Forwarding Address: acoustic country-blues, harmonica, natural voice mostly alone.
-9. Adverse Reaction: obsessive slow riff, tortured melodic singing, harmony and dissonance.
-10. Failure: ominous drones, tape deterioration, final natural voice disappears while second reverberates (proposed arrangement).
+## Album architecture
+Creator chose Failure rather than Personal Property. Psychological rather than chronological narrative. Implicit Impunity (01–05), Diminished Capacity (06–09), Failure (10–11); no printed divisions. Stygian Traps satire provides a moment of bitter outward humor before Scapegoat turns blame inward. Stillwater and Lucid Interval are slower bass-driven recordings with strengthened nasal cues in every segment; No Forwarding Address reintroduces heavier instrumentation with harmonica and acoustic guitar. Perceptual residue gradually increases from Stillwater through the title track. Failure ends with augmented voice quoting the opening Impulsive refrain; natural voice recedes as an artistic arrangement, not literal loss or death. No redemption resolution.
 
-## Artwork direction
-Proposed abandoned Traverser vehicle in an impound yard through dirty glass, severely underexposed, damaged analog photograph, restrained institutional lettering: WRIT OF REPLEVIN (in rem) / FAILURE. Alternate ordinary roadside objects, photocopied papers, industrial ruins. No band portraits, no final artwork approved.
+## Cover
+Selected second generated image: The Night of the Box, red Marlbro neon behind cheap damaged blinds, floral wallpaper visibly bleeding onto the bed and into leaf-like brown snakes twisted at its foot, open cardboard box, aged photo with digital artifacts and subtle halos. Exact PNG saved separately in personal Library; see [cover record](cover-art.md). This supersedes the early impound-yard proposal for front cover; old idea remains optional alternate/insert concept only. Back cover still a proposal (room objects, ashtray, key, spoon, broken porcelain horse, picture hook).
 
-## Resume here
-Create track 02 Sweet Rot using [Bill of Lading Method and sound](style-card.md), after listening feedback on latest Impulsive revision if supplied. Do not rewrite accepted Impulsive or original Pocket Emperor unless requested. Track-specific sound variation; keep concepts deep, vocabulary plain, fragments emotionally related but not a story.
+## Production continuity
+[Style card](style-card.md) retains earlier development and current refined voice, master and condensed Suno voice prompts. The Witness is not inherently monotone; natural and augmented voices are both strongly nasal. Reduce vocal intensity, never nasal resonance, on slower songs. Preserve exact original style fields (even if a few characters over 1000) and latest full lyrics/cues; no silent truncation. [Impulsive](../../songs/writ-of-replevin/impulsive.md) revision 2, [Stillwater](../../songs/writ-of-replevin/stillwater.md) and [Lucid Interval](../../songs/writ-of-replevin/lucid-interval.md) nasal revisions authoritative. [Limited-use vocabulary](../../production-notes/lyric-vocabulary-limited-use.md) includes preference-verb like; no retroactive changes.
+
+## Checkpoint
+Album songwriting complete, final sequence creator-approved, final cover generated and selected. Repository creative archive only, no main-canon promotion or official release. Pending only if creator requests further development: alternate covers/insert, in-world credits, label, release, audio/master archive.
