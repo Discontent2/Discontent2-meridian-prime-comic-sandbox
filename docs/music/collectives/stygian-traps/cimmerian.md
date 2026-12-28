@@ -1,0 +1,36 @@
+---
+album: Cimmerian
+artist: Stygian Traps
+members: [NO ONE ZERO, Violet Vein]
+status: Creator-confirmed sandbox album title and track membership; no main-canon promotion
+genres: [Oneiric Western, experimental dark western, Oneiric Goth, haunted country dub, dark acidwave]
+label: Undecided
+archived_track_count: 2
+updated: 2026-12-27
+tags: [cimmerian, cimmerian-album, stygian-traps, after-ten, fissure, no-one-zero, violet-vein, oneiric-western, dark-acidwave, suno]
+---
+# Cimmerian — Stygian Traps
+
+[Band master](../stygian-traps.md) · [Album registry](../../album-registry.md) · [Song index](../../song-index.md)
+
+## Creator-confirmed album
+On 2026-12-27 the creator confirmed that After Ten and Fissure are tracks on the album **Cimmerian** by Stygian Traps. This is the established album title and membership, not a confirmed release. The current table follows archival order only; no final track numbers, total track count or sequence are locked.
+
+## Track ledger
+| Archive order | Song | BPM | Key | Style |
+|---|---|---:|---|---|
+| 01 | [After Ten](../../songs/stygian-traps/after-ten.md) | 72 | D minor | Oneiric Western / haunted country dub |
+| 02 | [Fissure](../../songs/stygian-traps/fissure.md) | 108 | F-sharp minor | Oneiric Western / dark acidwave |
+
+Both song files contain the creator-supplied lyrics, arrangement cues and exact style prompts. Fissure retains its unresolved difference between female vocal arrangement cues and male-baritone style direction.
+
+## Musical direction (description of archived material)
+Nocturnal Western guitar and pedal steel meet analog sub-bass, synthetic voices, reverse vocal inhalations, warped tape and psychedelic instrumental exchanges. After Ten develops a slower duet arrangement; Fissure adds distorted twang, acid synthesis and uninterrupted syncopated percussion. This describes the two existing tracks, not a mandatory blueprint for all future tracks.
+
+## Geographic disambiguation
+Cimmerian is the album title; the [Cimmerian Traps](https://github.com/Discontent2/meridian-prime/blob/main/docs/locations/cimmerian-traps.md) are a distinct active volcanic province in main canon. The album's naming rationale, literal geographic connection or in-world events remain unconfirmed. No location canon is changed.
+
+## Open fields
+Final sequence, further tracks, artwork, label, catalogue number, release date, recordings and durations remain open. Unmeasured remains the Violet Vein solo-album precursor rather than an assigned Cimmerian track. The Hours That Don't Belong remains an older unapproved album proposal.
+
+Search: Cimmerian, Cimmerian album, Stygian Traps, Stygian Traps - Cimmerian, After Ten, Fissure, NO ONE ZERO, Violet Vein, Oneiric Western, dark acidwave, haunted country dub.

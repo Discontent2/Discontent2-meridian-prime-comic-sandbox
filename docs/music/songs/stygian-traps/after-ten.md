@@ -5,15 +5,15 @@ members: [NO ONE ZERO, Violet Vein]
 status: Creator-supplied lyrics and style; sandbox development
 tempo_bpm: 72
 key: D minor
-album: Undecided
+album: Cimmerian
 archived: 2026-12-27
-tags: [stygian-traps, after-ten, no-one-zero, violet-vein, oneiric-western, oneiric-goth, haunted-country-dub, reverse-reverb, suno]
+tags: [stygian-traps, cimmerian, after-ten, no-one-zero, violet-vein, oneiric-western, oneiric-goth, haunted-country-dub, reverse-reverb, suno]
 ---
 # Stygian Traps - After Ten
 
-[Band master](../../collectives/stygian-traps.md) · [Historical group proposal](../../collectives/after-ten.md)
+[Band master](../../collectives/stygian-traps.md) · [Cimmerian album master](../../collectives/stygian-traps/cimmerian.md) · [Historical group proposal](../../collectives/after-ten.md)
 
-Creator supplied the following lyrics, arrangement cues and style text on 2026-12-27. Preserved verbatim, including the trailing comma in the style field. No recording, duration, Suno link, settings, final album placement or release is verified here.
+Creator supplied the following lyrics, arrangement cues and style text on 2026-12-27. Preserved verbatim, including the trailing comma in the style field. The creator confirmed album membership in Cimmerian on 2026-12-27. No recording, duration, Suno link, settings, final track position or release is verified here.
 
 ## Lyrics
 

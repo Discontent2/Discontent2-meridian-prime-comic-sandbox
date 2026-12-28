@@ -5,15 +5,15 @@ members: [NO ONE ZERO, Violet Vein]
 status: Creator-supplied lyrics and style; sandbox development
 tempo_bpm: 108
 key: F-sharp minor
-album: Undecided
+album: Cimmerian
 archived: 2026-12-27
-tags: [stygian-traps, fissure, no-one-zero, violet-vein, oneiric-western, dark-acidwave, acid-synth, volcanic, reverse-reverb, suno]
+tags: [stygian-traps, cimmerian, fissure, no-one-zero, violet-vein, oneiric-western, dark-acidwave, acid-synth, volcanic, reverse-reverb, suno]
 ---
 # Stygian Traps - Fissure
 
-[Band master](../../collectives/stygian-traps.md) · [After Ten](after-ten.md)
+[Band master](../../collectives/stygian-traps.md) · [Cimmerian album master](../../collectives/stygian-traps/cimmerian.md) · [After Ten](after-ten.md)
 
-Creator supplied the following lyrics, arrangement cues and style text on 2026-12-27 as the next track after After Ten. Both fields are preserved as supplied. This is the second archived band track; final album sequence, release, audio, duration and Suno generation settings remain unverified.
+Creator supplied the following lyrics, arrangement cues and style text on 2026-12-27 as the next track after After Ten. Both fields are preserved as supplied. This is the second archived band track. The creator confirmed album membership in Cimmerian on 2026-12-27; final album sequence, release, audio, duration and Suno generation settings remain unverified.
 
 ## Lyrics
 

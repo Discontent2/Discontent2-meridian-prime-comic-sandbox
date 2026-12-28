@@ -266,3 +266,10 @@ Midnight Service approved narrative spine and final transmission: [script and se
 
 ## Mistaken Reception (2026-12-23)
 [Album master](collectives/rowan-blush/mistaken-reception.md) — Rowan Blush's Haunted Satellite; approved title and cover, CMS-047 sleeve identifier, proposed 10 tracks pending listening review; 8 additional reserve tracks. Former Haunted Satellite / Hostile Reception separate album concepts superseded. [Selected songbook](collectives/rowan-blush/mistaken-reception-suno.md) · [Reserve songbook](collectives/rowan-blush/reserve-suno.md) · [Cover](collectives/rowan-blush/cover-art.md).
+
+## Cimmerian — Stygian Traps (2026-12-27)
+| Album | Artist | Status | Master / retrieval |
+|---|---|---|---|
+| Cimmerian | Stygian Traps (NO ONE ZERO + Violet Vein) | Creator-confirmed album title and membership of two archived tracks; final sequence, audio, artwork, label and release unverified | [Album master](collectives/stygian-traps/cimmerian.md) · [After Ten](songs/stygian-traps/after-ten.md) · [Fissure](songs/stygian-traps/fissure.md) |
+
+Search: Cimmerian album, Stygian Traps, After Ten, Fissure, Oneiric Western, dark acidwave. Distinct from the Cimmerian Traps geological province.
