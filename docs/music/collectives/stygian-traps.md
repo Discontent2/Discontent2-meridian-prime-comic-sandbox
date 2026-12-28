@@ -47,3 +47,6 @@ The band is distinct from the [Stygian Traps geological province](https://github
 Stygian Traps; Stygian Traps band; Stygian Traps music; Stygian Traps - After Ten; After Ten; Stygian Traps - Fissure; Fissure; Cimmerian; Cimmerian album; dark acidwave; NO ONE ZERO; No One Zero; Luca Bellandi; Violet Vein; Oneiric Western; Oneiric Goth; haunted country dub; No. 10 sessions; Unmeasured; Tender Machinery; experimental dark western.
 
 See [band registry](../band-registry.md), [song index](../song-index.md), and [historical After Ten group proposal](after-ten.md).
+
+## Standing creative direction (2026-12-27)
+Creator requests fewer musical cuts for vocal observations: normally sustain drums, bass and instrumental groove under dialogue, reserving cuts for deliberate dramatic events. For new lyrics, apply the [limited-use vocabulary list](../production-notes/lyric-vocabulary-limited-use.md): something and interesting are restricted in frequency, not banned. Do not rewrite archived material.

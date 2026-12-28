@@ -271,3 +271,6 @@ Supersedes pre-album checkpoint above. [Artist](collectives/rowan-blush.md) · [
 
 ## Stygian Traps retrieval (2026-12-27)
 [Stygian Traps band master](collectives/stygian-traps.md) · [Cimmerian album master](collectives/stygian-traps/cimmerian.md) · [After Ten lyrics and Suno style](songs/stygian-traps/after-ten.md) · [Fissure lyrics and Suno style](songs/stygian-traps/fissure.md). Search: Stygian Traps band, Cimmerian, After Ten, Fissure, dark acidwave, NO ONE ZERO, Violet Vein, Oneiric Western, haunted country dub. Distinct from the geological Stygian Traps.
+
+## Songwriting production preference (2026-12-27)
+[Lyric vocabulary — limited-use list](production-notes/lyric-vocabulary-limited-use.md) — creator-directed forward-looking vocabulary guidance; not a prohibition or retroactive edit.
