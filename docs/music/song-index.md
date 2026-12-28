@@ -487,5 +487,6 @@ Search aliases: The Fixed Light, LOAD STAR, Palaces Beneath the Stone, Dela Prim
 |---|---|---|---|---|---|
 | After Ten | [Stygian Traps](collectives/stygian-traps.md) | [Cimmerian](collectives/stygian-traps/cimmerian.md) | Creator-supplied lyrics and style; audio unverified | Oneiric Western / haunted country dub; 72 BPM, D minor | [Full song and Suno prompt](songs/stygian-traps/after-ten.md) |
 | Fissure | [Stygian Traps](collectives/stygian-traps.md) | [Cimmerian](collectives/stygian-traps/cimmerian.md) | Creator-supplied lyrics and style; audio unverified | Oneiric Western / dark acidwave; 108 BPM, F-sharp minor | [Full song and Suno prompt](songs/stygian-traps/fissure.md) |
+| Black Basalt | [Stygian Traps](collectives/stygian-traps.md) | [Cimmerian](collectives/stygian-traps/cimmerian.md) | Creator-supplied style; lyrics pending; audio unverified | Oneiric Western / haunted outlaw country / experimental dark dub; 82 BPM, C-sharp minor | [Song record and Suno prompt](songs/stygian-traps/black-basalt.md) |
 
-Search: Stygian Traps, Cimmerian, After Ten, Fissure, NO ONE ZERO, Violet Vein, experimental dark western, Oneiric Goth, dark acidwave, reverse reverb.
+Search: Stygian Traps, Cimmerian, After Ten, Fissure, Black Basalt, NO ONE ZERO, Violet Vein, experimental dark western, Oneiric Goth, dark acidwave, reverse reverb.

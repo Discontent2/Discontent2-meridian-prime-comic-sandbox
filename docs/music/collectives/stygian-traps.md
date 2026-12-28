@@ -7,8 +7,8 @@ genres: [Oneiric Western, experimental dark western, Oneiric Goth, haunted count
 formation_location_proposal: No. 10, Prime Ops
 label: Undecided
 albums: [Cimmerian]
-updated: 2026-12-27
-tags: [stygian-traps, stygian-traps-band, after-ten, no-one-zero, luca-bellandi, violet-vein, oneiric-western, oneiric-goth, dark-western, haunted-country-dub, no-10, unmeasured, tender-machinery, fissure, cimmerian, dark-acidwave, suno]
+updated: 2026-12-28
+tags: [stygian-traps, stygian-traps-band, after-ten, no-one-zero, luca-bellandi, violet-vein, oneiric-western, oneiric-goth, dark-western, haunted-country-dub, no-10, unmeasured, tender-machinery, fissure, black-basalt, cimmerian, dark-acidwave, suno]
 ---
 # Stygian Traps (band)
 
@@ -30,21 +30,22 @@ Oneiric Western: a fusion of experimental dark western, Oneiric Goth and haunted
 Creator-supplied production references: [After Ten](../songs/stygian-traps/after-ten.md) and [Fissure](../songs/stygian-traps/fissure.md). Fissure expands the sound into dark acidwave at 108 BPM in F-sharp minor, with distorted twang, resonant acid synthesis and continuous syncopated percussion. Its female vocal cues and male-baritone style direction differ; both source fields are preserved, with no resolved vocalist attribution. Earlier group ideas and alternate directions remain in the historical proposal.
 
 ## Cimmerian
-The creator confirmed on 2026-12-27 that After Ten and Fissure belong to **[Cimmerian](stygian-traps/cimmerian.md)**. Both tracks are confirmed album members; the final sequence is not established.
+The creator confirmed on 2026-12-27 that After Ten and Fissure belong to **[Cimmerian](stygian-traps/cimmerian.md)**. Both tracks are confirmed album members. Black Basalt was supplied on 2026-12-28 and filed under Cimmerian in the ongoing album context; lyrics pending. The final sequence is not established.
 
 ## Song ledger
 | Song | Tempo / key | Status |
 |---|---|---|
 | [After Ten](../songs/stygian-traps/after-ten.md) | 72 BPM / D minor | Creator-supplied complete lyrics, arrangement and style text; recording and release not verified |
 | [Fissure](../songs/stygian-traps/fissure.md) | 108 BPM / F-sharp minor | Creator-supplied complete lyrics, arrangement and style text; second archived track, recording and release not verified |
+| [Black Basalt](../songs/stygian-traps/black-basalt.md) | 82 BPM / C-sharp minor | Creator-supplied style; lyrics pending; recording and release unverified |
 
-Unmeasured is a precursor on Violet Vein's solo album, not reassigned to the band. Cimmerian is the creator-confirmed album title for both archived tracks. Final sequence, artwork, label, additional personnel, and release dates remain open. The earlier proposed album The Hours That Don't Belong remains unapproved historical brainstorming, not the current album title.
+Unmeasured is a precursor on Violet Vein's solo album, not reassigned to the band. Cimmerian is the creator-confirmed album title for the original two archived tracks. Final sequence, artwork, label, additional personnel, and release dates remain open. The earlier proposed album The Hours That Don't Belong remains unapproved historical brainstorming, not the current album title.
 
 ## Geographic disambiguation
 The band is distinct from the [Stygian Traps geological province](https://github.com/Discontent2/meridian-prime/blob/main/docs/locations/stygian-traps.md), an ancient dormant flood-basalt region of the Meridional Arch. The shared name is explicit; an in-world naming origin, visit, or geological/cosmological connection is not yet established. Do not alter location canon or infer a link to protected mysteries.
 
 ## Search and retrieval
-Stygian Traps; Stygian Traps band; Stygian Traps music; Stygian Traps - After Ten; After Ten; Stygian Traps - Fissure; Fissure; Cimmerian; Cimmerian album; dark acidwave; NO ONE ZERO; No One Zero; Luca Bellandi; Violet Vein; Oneiric Western; Oneiric Goth; haunted country dub; No. 10 sessions; Unmeasured; Tender Machinery; experimental dark western.
+Stygian Traps; Stygian Traps band; Stygian Traps music; Stygian Traps - After Ten; After Ten; Stygian Traps - Fissure; Fissure; Stygian Traps - Black Basalt; Black Basalt; Cimmerian; Cimmerian album; dark acidwave; NO ONE ZERO; No One Zero; Luca Bellandi; Violet Vein; Oneiric Western; Oneiric Goth; haunted country dub; No. 10 sessions; Unmeasured; Tender Machinery; experimental dark western.
 
 See [band registry](../band-registry.md), [song index](../song-index.md), and [historical After Ten group proposal](after-ten.md).
 
