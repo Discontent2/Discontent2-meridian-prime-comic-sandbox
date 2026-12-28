@@ -274,3 +274,6 @@ Supersedes pre-album checkpoint above. [Artist](collectives/rowan-blush.md) · [
 
 ## Songwriting production preference (2026-12-27)
 [Lyric vocabulary — limited-use list](production-notes/lyric-vocabulary-limited-use.md) — creator-directed forward-looking vocabulary guidance; not a prohibition or retroactive edit.
+
+## Writ of Replevin (in rem) — 2026-12-28
+[Band master](collectives/writ-of-replevin.md) · [Lane Staye](../characters/humans/lane-staye.md) · [Failure](collectives/writ-of-replevin/failure.md) · [Style and Bill of Lading Method](collectives/writ-of-replevin/style-card.md). Oneiric Grunge / psychedelic doom / vintage heavy metal; former contract Traverser, known masked frontman with biological dual phonation, three anonymous musicians. Search: Replevin, W.O.R., WOR, Lane Staye, Failure, bifurcated phonation, Bill of Lading Method, Impulsive, Pocket Emperor, Low Road. Creator-approved sandbox development, no canon promotion or confirmed label.

@@ -253,3 +253,6 @@ Artist: False Concord. Album: [The Shape of Consent](collectives/false-concord/t
 
 ## Rowan Blush's Haunted Satellite — current style (2026-12-23)
 [Style card](collectives/rowan-blush/style-card.md) · [Mistaken Reception](collectives/rowan-blush/mistaken-reception.md) · [Selected songs](collectives/rowan-blush/mistaken-reception-suno.md) · [Reserve songs](collectives/rowan-blush/reserve-suno.md). Search chillwave, glo-fi, hauntology, dream-beat, nasal monotone, excessive reverb, vowel-shaped OOOHHH bass, forgotten cassette; supersedes earlier vocal recipe.
+
+## Writ of Replevin (in rem) — Oneiric Grunge (2026-12-28)
+[Style card and Bill of Lading Method](collectives/writ-of-replevin/style-card.md) · [Band](collectives/writ-of-replevin.md) · [Failure](collectives/writ-of-replevin/failure.md) · [Impulsive benchmark](songs/writ-of-replevin/impulsive.md). Biological dual male voices from Lane Staye, dissonant self-harmony, heavy flanger, vintage fuzz, psychedelic doom, dark chillwave, ridiculous dreamlike reverb, sparse ordinary vocabulary and fragmented sessions with emotional nucleus. Search Replevin, W.O.R., Alice in Chains, Mad Season, Oneiric Grunge, bifurcated phonation.

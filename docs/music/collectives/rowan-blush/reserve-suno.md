@@ -575,3 +575,6 @@ Who authorized the recording?
 
 You did.
 ```
+
+## Cross-catalogue note (2026-12-28)
+Pocket Emperor remains an original Haunted Satellite reserve experiment, never placed on Mistaken Reception. Creator supplied the complete arrangement and alternate style when developing [Writ of Replevin (in rem)](../writ-of-replevin.md). [Full source and proposed Failure placement](../../songs/writ-of-replevin/pocket-emperor.md). Preserve original archive, no confirmed new recording, release or credit transfer.

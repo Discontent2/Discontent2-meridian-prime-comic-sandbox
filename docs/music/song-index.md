@@ -495,3 +495,11 @@ Search aliases: The Fixed Light, LOAD STAR, Palaces Beneath the Stone, Dela Prim
 | Entrainment | [Stygian Traps](collectives/stygian-traps.md) | [Cimmerian](collectives/stygian-traps/cimmerian.md) | Creator-confirmed album member; full conversation draft archived; audio unverified | Oneiric Western / hypnotic dub; 120 BPM, F-sharp minor | [Song record](songs/stygian-traps/entrainment.md) |
 
 Search: Stygian Traps, Cimmerian, After Ten, Fissure, Black Basalt, The Road to Never, Dead Reckoning, Detour, Echo Location, Entrainment, NO ONE ZERO, Violet Vein, experimental dark western, Oneiric Goth, dark acidwave, reverse reverb.
+
+## Writ of Replevin (in rem) — Failure (2026-12-28)
+| Song | Status | Reference / record |
+|---|---|---|
+| Impulsive | Initial draft positively received; revised repeated AGAIN arrangement archived | [Full lyrics, style, exclusions, settings](songs/writ-of-replevin/impulsive.md) |
+| Pocket Emperor | Existing Rowan Blush reserve, planned Replevin inclusion; original provenance retained | [Full creator-supplied lyrics and style](songs/writ-of-replevin/pocket-emperor.md) · [Original reserve](collectives/rowan-blush/reserve-suno.md#06-pocket-emperor) |
+| Sweet Rot; Wear Indicator; Scapegoat; Stillwater; Lucid Interval; No Forwarding Address; Adverse Reaction; Failure | Concepts only | [Album roadmap](collectives/writ-of-replevin/failure.md) |
+Search Replevin, W.O.R., Lane Staye, Failure, Impulsive, Pocket Emperor, Oneiric Grunge, repeated AGAIN, Bill of Lading Method.
