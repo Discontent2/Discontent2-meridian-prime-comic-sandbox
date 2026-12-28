@@ -55,3 +55,6 @@ Selected generation 6242ea57-502b-444a-838a-cf7409ab59b3; file a_stylized_high_c
 
 ## Search aliases
 Tender Machinery, Violet Vein, Private Anatomy, Phantom Limb, Phantom Pleasure, Invisible Bruises, Muscle Memory, Blue Hours, Benevolent Parasite, Don't Explain Me, A Familiar Electricity, Sleeping Beside You, Almost Human, Unmeasured, Nothing Between Us, Wub Wub remix, Reverse Breath Experiment, preverb, reverse reverb, supernatural inhalation, second voice, extreme Auto-Tune, Icelandic contralto, Oneiric Western, dark western, No One Zero, Night Bloom Records, No. 10, Hut 10.
+
+## Subsequent collaboration update (2026-12-27)
+The proposed group is now [Stygian Traps](../stygian-traps.md); [After Ten](../../songs/stygian-traps/after-ten.md) is its separately archived song. No change to the Tender Machinery sequence or Unmeasured credit.

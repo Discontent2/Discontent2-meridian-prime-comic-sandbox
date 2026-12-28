@@ -481,3 +481,10 @@ Search aliases: The Fixed Light, LOAD STAR, Palaces Beneath the Stone, Dela Prim
 | Pocket Emperor | Reserve / rework | Short Man's Syndrome (Sit n' Spin) | [Songbook](collectives/rowan-blush/reserve-suno.md) |
 | Someone Else Is Here | Reserve / rework | Four Shadows | [Songbook](collectives/rowan-blush/reserve-suno.md) |
 | Unauthorized Reception | Reserve / rework | Anonymous Projections Track 06 (possibly Life Before Today / Pink Slip; numbering varies) | [Songbook](collectives/rowan-blush/reserve-suno.md) |
+
+## Stygian Traps song archive (2026-12-27)
+| Song | Artist | Album | Status | Style | Archive |
+|---|---|---|---|---|---|
+| After Ten | [Stygian Traps](collectives/stygian-traps.md) | Undecided | Creator-supplied lyrics and style; audio unverified | Oneiric Western / haunted country dub; 72 BPM, D minor | [Full song and Suno prompt](songs/stygian-traps/after-ten.md) |
+
+Search: Stygian Traps, After Ten, NO ONE ZERO, Violet Vein, experimental dark western, Oneiric Goth, reverse reverb.

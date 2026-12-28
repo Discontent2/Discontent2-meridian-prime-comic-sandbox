@@ -45,3 +45,6 @@ See [Bellandi family](../../worldbuilding/prime-ops/bellandi-family.md) and [Pat
 
 ## Violet Vein collaboration proposal (2026-12-19)
 Creator credited NO ONE ZERO on [Unmeasured](violet-vein/tender-machinery-experiments.md), penultimate track of Violet Vein's [Tender Machinery](violet-vein/tender-machinery.md). Imagined guitar ONLY, no Zero vocals or actual separate human performance. Accidental dark western prompt produced appealing crossover. Creator suggested forming a group at No. 10 (Hut 10 inspiration). [After Ten / Oneiric Western](after-ten.md) is the unapproved working name/genre; sessions after closing, relationship and album are proposals, label undecided. Solo material remains independent. No main-canon promotion.
+
+## Stygian Traps naming and song update (2026-12-27)
+The Violet Vein collaboration is now archived as [Stygian Traps](stygian-traps.md), superseding the provisional After Ten group name. [After Ten](../songs/stygian-traps/after-ten.md) is a creator-supplied duet arrangement featuring Zero's natural baritone and guitar. Unmeasured remains guitar-only in its original fictional credit. No label or release established.

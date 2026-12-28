@@ -162,3 +162,6 @@ Nothing. / Between. / Us. /
 ```
 
 Suno URL supplied in conversation: https://suno.com/s/qGpZECrsbibj9JQP — creator explicitly said it was NOT the Wub Wub remix; exact link-to-recording relationship not independently verified. Do not assign to either track without confirmation.
+
+## Subsequent band naming (2026-12-27)
+[Stygian Traps](../stygian-traps.md) is the creator-established band name; [After Ten](../../songs/stygian-traps/after-ten.md) is the archived song. The original Unmeasured credit and source recording metadata above remain unchanged.

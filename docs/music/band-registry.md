@@ -235,7 +235,7 @@ Vincent Hale, Ruby Ransom and Miles Buhrstone. Search: Miles Buhrstone, Nowhere 
 | Artist/group | Musical lane | Profile / album | Status |
 |---|---|---|---|
 | Violet Vein | Oneiric Goth, Nautwave, darkwave, dark dub, psychedelic electronic | [Artist](collectives/violet-vein.md) · [Tender Machinery](collectives/violet-vein/tender-machinery.md) | Creator-approved sophomore album development; 12 tracks; Night Bloom Records; selected artwork, actual Unmeasured metadata; restricted real identity |
-| After Ten (working name only) | Oneiric Western / experimental dark western / haunted country dub | [Proposal](collectives/after-ten.md) | Creator proposed Violet Vein + NO ONE ZERO group at No. 10; name, genre, formation and label unresolved; not canon |
+| Stygian Traps (formerly working name After Ten) | Oneiric Western / experimental dark western / Oneiric Goth / haunted country dub | [Artist master](collectives/stygian-traps.md) · [After Ten song](songs/stygian-traps/after-ten.md) · [Historical proposal](collectives/after-ten.md) | Creator-established sandbox name and song (2026-12-27); NO ONE ZERO + Violet Vein; label, release and album undecided; no canon promotion |
 
 ## WWRK studio music (2026-12-20)
 | Identity | Style | Status | Record |
@@ -268,3 +268,6 @@ Sable Sail — [Flowers in Orbit](collectives/sable-sail/flowers-in-orbit.md), y
 
 ## Rowan Blush's Haunted Satellite (current, 2026-12-23)
 Supersedes pre-album checkpoint above. [Artist](collectives/rowan-blush.md) · [Mistaken Reception](collectives/rowan-blush/mistaken-reception.md) · [Style](collectives/rowan-blush/style-card.md) · [Cover](collectives/rowan-blush/cover-art.md). 18 developed tracks, 10 proposed for album, 8 reserve. No verified masters.
+
+## Stygian Traps retrieval (2026-12-27)
+[Stygian Traps band master](collectives/stygian-traps.md) · [After Ten lyrics and Suno style](songs/stygian-traps/after-ten.md). Search: Stygian Traps band, After Ten, NO ONE ZERO, Violet Vein, Oneiric Western, haunted country dub. Distinct from the geological Stygian Traps.

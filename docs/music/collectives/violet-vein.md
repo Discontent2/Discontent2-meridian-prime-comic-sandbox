@@ -66,3 +66,6 @@ Complete song-generation archive: [Side A](violet-vein/private-anatomy-side-a-su
 
 ## WWRK source catalogue (2026-12-21)
 [Public Domain Limited remix catalogue](wwrk/pdl-remix-catalogue.md) includes proposed remixes of existing Violet Vein recordings; Unauthorized favored, individual selection/rights unresolved. Original artist credit retained. Author-only personal significance and restricted story guardrails in [Project Palimpsest](../../media/radio/project-palimpsest.md); do not disclose protected identity in public metadata or publicity.
+
+## Stygian Traps naming and song update (2026-12-27)
+The collaboration with NO ONE ZERO is now archived as [Stygian Traps](stygian-traps.md), formerly proposed as After Ten. [After Ten](../songs/stygian-traps/after-ten.md) is a creator-supplied song with contrasting natural male baritone and synthetic female contralto. No change to solo label, protected identity or canon status.

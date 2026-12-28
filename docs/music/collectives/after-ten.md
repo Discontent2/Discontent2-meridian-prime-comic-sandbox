@@ -1,6 +1,6 @@
 ---
 name: After Ten
-status: Proposed group; creator requested archival, not yet named or canonized
+status: Historical group proposal; band name superseded by Stygian Traps on 2026-12-27; no main-canon promotion
 members: [Violet Vein, NO ONE ZERO]
 genre_proposal: Oneiric Western
 formation_location_proposal: No. 10, Prime Ops
@@ -9,6 +9,8 @@ tags: [after-ten, oneiric-western, experimental-dark-western, unmeasured, violet
 archived: 2026-12-19
 ---
 # After Ten — working group concept
+
+> **Historical working name, superseded 2026-12-27:** The band is now [Stygian Traps](stygian-traps.md). [After Ten](../songs/stygian-traps/after-ten.md) is also the title of a creator-supplied song. The original proposal below is retained as historical development, not the current artist record.
 The creator suggested a group formed at No. 10 (referred to in chat as Hut 10, its real-world inspiration), after the accidental dark-western sound of Violet Vein's Unmeasured (feat. NO ONE ZERO). Creator explicitly clarified Zero was imagined playing guitar only; he did NOT sing. The actual generation used an accidental experimental dark western style prompt, not two recorded human artists. See [recording evidence](violet-vein/tender-machinery-experiments.md). Keep the original track on Tender Machinery as a precursor, not a new group release.
 
 ## Established foundations

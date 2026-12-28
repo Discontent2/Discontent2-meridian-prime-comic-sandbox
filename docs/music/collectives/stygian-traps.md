@@ -1,0 +1,44 @@
+---
+artist: Stygian Traps
+former_working_name: After Ten
+members: [NO ONE ZERO, Violet Vein]
+status: Creator-established sandbox band name and song; no main-canon promotion
+genres: [Oneiric Western, experimental dark western, Oneiric Goth, haunted country dub]
+formation_location_proposal: No. 10, Prime Ops
+label: Undecided
+updated: 2026-12-27
+tags: [stygian-traps, stygian-traps-band, after-ten, no-one-zero, luca-bellandi, violet-vein, oneiric-western, oneiric-goth, dark-western, haunted-country-dub, no-10, unmeasured, tender-machinery, suno]
+---
+# Stygian Traps (band)
+
+## Identity and continuity
+On 2026-12-27 the creator supplied the song **After Ten** under the artist name **Stygian Traps** and requested a dedicated searchable repository file. This is the current sandbox artist name, superseding the provisional group name [After Ten](after-ten.md). After Ten remains a historical search alias and the title of the archived song, not a separately established band.
+
+Members: [NO ONE ZERO](no-one-zero.md), Luca Bellandi, masked frontier balladeer and guitarist; [Violet Vein](violet-vein.md), experimental vocalist and electronic producer. Her real identity (Ildi Vey) is restricted author-only information; do not disclose it in in-world public-facing material or assume Luca knows it.
+
+The collaboration originated with [Unmeasured (feat. NO ONE ZERO)](violet-vein/tender-machinery-experiments.md), penultimate track on Violet Vein's [Tender Machinery](violet-vein/tender-machinery.md). Zero's fictional contribution on that precursor was guitar only, no vocals. The creator proposed the group at [No. 10](../../worldbuilding/prime-ops/no-10.md), Gio Bellandi's historic supper club in Prime Ops. After-closing sessions and their platonic artistic relationship remain development proposals, not fixed events. No automatic label signing or romance.
+
+## Musical identity
+Oneiric Western: a fusion of experimental dark western, Oneiric Goth and haunted country dub. Organic Western guitar and human vibrato interact with radically synthetic vocals, analog electronics and warped tape.
+
+- NO ONE ZERO: extremely twangy clean electric guitar, expressive bends, tremolo, spring reverb, mournful pedal steel, warm resonant male baritone, natural vibrato and higher melodic passages. Singing is song-dependent; he does sing in After Ten's written arrangement.
+- Violet Vein: Icelandic-accented female contralto, extreme robotic Auto-Tune, radical formant shifts, impossible octave jumps, detuned synth drones, analog sub-bass, granular textures, reverse vocal swells and cavernous echoes.
+- Arrangement: hypnotic instrumental passages, sparse primitive percussion, dialogue between human and synthetic voices, guitar and synth call-and-response, dissonant stereo drift, deteriorating cassette textures.
+- After Ten establishes a 72 BPM D minor reference, not a mandatory tempo or key for every song.
+
+The current exact production reference is the creator-supplied [After Ten song file](../songs/stygian-traps/after-ten.md). Earlier group ideas and alternate directions remain in the historical proposal.
+
+## Song ledger
+| Song | Tempo / key | Status |
+|---|---|---|
+| [After Ten](../songs/stygian-traps/after-ten.md) | 72 BPM / D minor | Creator-supplied complete lyrics, arrangement and style text; recording and release not verified |
+
+Unmeasured is a precursor on Violet Vein's solo album, not reassigned to the band. No other tracks, album title, sequence, artwork, label, personnel, or release dates are established by this save. The earlier proposed album The Hours That Don't Belong remains unapproved historical brainstorming, not the current album title.
+
+## Geographic disambiguation
+The band is distinct from the [Stygian Traps geological province](https://github.com/Discontent2/meridian-prime/blob/main/docs/locations/stygian-traps.md), an ancient dormant flood-basalt region of the Meridional Arch. The shared name is explicit; an in-world naming origin, visit, or geological/cosmological connection is not yet established. Do not alter location canon or infer a link to protected mysteries.
+
+## Search and retrieval
+Stygian Traps; Stygian Traps band; Stygian Traps music; Stygian Traps - After Ten; After Ten; NO ONE ZERO; No One Zero; Luca Bellandi; Violet Vein; Oneiric Western; Oneiric Goth; haunted country dub; No. 10 sessions; Unmeasured; Tender Machinery; experimental dark western.
+
+See [band registry](../band-registry.md), [song index](../song-index.md), and [historical After Ten group proposal](after-ten.md).
