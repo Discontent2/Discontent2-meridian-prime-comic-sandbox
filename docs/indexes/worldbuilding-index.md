@@ -170,3 +170,7 @@ Free-rider paradox
 
 ## Prime family media dynasty (2026-12-22)
 [Prime family continuity](../worldbuilding/lodestar/prime-family-continuity.md) — creator-approved sandbox ownership of [Consumer Memory Systems](../music/labels/consumer-memory-systems.md), inherited Lodestar media/broadcasting fortune; Rowan Blush / Rowan Prime, Alistair Prime, Vivienne Prime, childhood circle of PDL and friendship with False Concord. Corporate specifics and classified knowledge unresolved.
+
+
+## Protected technological storyline (2026-12-29)
+[Project VOLITION / Sable v.2.0](../characters/sable-v2-volition-sandbox.md) — author-only approved working direction, not canon; consciousness transplantation, Sync Module Implant (SMI), somatic residue/dissonance, Conjugate Somatic Entanglement (CSE), protocol containment, agentic authorization, RE-EMBODIMENT. Technical mechanisms and protected Spire relationship remain unresolved. Respect reveal restrictions.
