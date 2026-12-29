@@ -268,3 +268,7 @@ Author-only sandbox development: Sable Sail discovers Violet Vein through an ano
 
 ## SABLEWAVE creative completion (2026-12-21)
 [Current album master](sable-sail/sablewave-album.md) · [Tracks 01–05](sable-sail/sablewave-suno-01-05.md) · [Tracks 06–10](sable-sail/sablewave-suno-06-10.md). Public Domain Limited reconstructs Sable Sail's Flowers in Orbit; all ten prompts complete, sparse-vocal revisions archived, creator-approved cover, proposed CMS-038. No new Sable original recording, biography or main-canon change.
+
+
+## Creator-requested development recovery (2026-12-29)
+[Unlisted Number / HUMAN_READABLE = FALSE](sable-sail/human-readable-false.md) · [Recovered Suno songbook](sable-sail/human-readable-false-suno-recovered.md) · [NO ONE ELSE IS ONLINE](sable-sail/no-one-else-is-online.md). The all-robot experiment established reliable attached per-line vocoder cues; the new seven-track concept restores natural Sable in dialogue with computational Sable and varies regional disco arrangements. No verified audio masters. [Sable v.2.0 / VOLITION author-only continuity](../../characters/sable-v2-volition-sandbox.md) records the creator-approved working story, with later containment correction superseding any earlier assumption of unrestricted private work. This link is a spoiler routing beacon, not a public biography or main-canon promotion. Preserve historical artist material above.
