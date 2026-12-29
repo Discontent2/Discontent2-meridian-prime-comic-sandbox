@@ -73,3 +73,7 @@ This file is a search beacon, not a lore reveal. The asterisk is a warning lante
 
 ### Approved adjacent story beacon (2026-12-21)
 [Project Palimpsest](../media/radio/project-palimpsest.md) — author-only WWRK story connection, owner-approved thematic development only. Existing reveal restrictions, protected identity and unresolved main-story mechanisms remain in force. Findability is not permission to reveal.
+
+
+### Approved adjacent story beacon (2026-12-29)
+[Sable v.2.0 / Project VOLITION](../characters/sable-v2-volition-sandbox.md) — author-only working continuity, owner-approved development. Existing protected identity, biology and main-story reveal guardrails remain in force. Search aliases: Sable Sail, Sable 2.0, VOLITION, SMI, agentic permission, RE-EMBODIMENT, RIGHT OF RETURN. Findability is not permission to reveal.
