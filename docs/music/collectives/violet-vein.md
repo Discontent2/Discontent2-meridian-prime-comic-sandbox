@@ -69,3 +69,7 @@ Complete song-generation archive: [Side A](violet-vein/private-anatomy-side-a-su
 
 ## Stygian Traps naming and song update (2026-12-27)
 The collaboration with NO ONE ZERO is now archived as [Stygian Traps](stygian-traps.md), formerly proposed as After Ten. [After Ten](../songs/stygian-traps/after-ten.md) is a creator-supplied song with contrasting natural male baritone and synthetic female contralto. No change to solo label, protected identity or canon status.
+
+
+## Protected adjacent development (2026-12-29)
+[Sable v.2.0 / VOLITION](../../characters/sable-v2-volition-sandbox.md) — creator-approved author-only working storyline; retain existing friendship and protected identity guardrails. Ildi's competence, independence, bodily autonomy and reveal discipline remain central. No main-canon promotion or public identity disclosure.
