@@ -302,3 +302,13 @@
 | Prime family, Alistair Prime, Vivienne Prime, Lodestar media dynasty, inherited broadcasting wealth, CMS ownership, Consumer Memory Systems | [Family continuity](../worldbuilding/lodestar/prime-family-continuity.md) · [CMS](../music/labels/consumer-memory-systems.md) |
 | PDL childhood friend, Rowan knows PDL identity, anonymous archivist, occasional features | [PDL](../music/collectives/public-domain-limited.md) |
 | False Concord creative friendship, The Shape of Consent, CMS-041, Rowan-assisted recovery | [False Concord](../music/collectives/false-concord.md) · [Album](../music/collectives/false-concord/the-shape-of-consent.md) |
+
+## Dick Graves / Named Cracks (2026-12-30)
+| Tags | Record |
+|---|---|
+| Dick Graves, macabre cabaret, salvage blues, Traveling Salesman Tour (candidate), medicine-show rig, Undertaker, Ghost, low falsetto, Chamber Ghost, Crooked Pitch | [Artist and production master](../music/collectives/dick-graves.md) |
+| Named Cracks, The Devil's Opening Act, Ol' Jasper, Bound for the Undertow, Just a Holdover, I Sell Misfortune | [Early songbook](../music/collectives/dick-graves/named-cracks-01-05.md) |
+| No Reverse, For Parts, Let the Nightwake Fly, Once There Was an Earth, Where the Cloudwoods Grow, Salvage Rights, Hotel Meridian, Named Cracks | [Later songbook](../music/collectives/dick-graves/named-cracks-06-12.md) |
+| Tales from the Grave, Factory Air, The Jewel Beetle, The Wrong Funeral, A Reliable Forecast | [Interludes (paused)](../music/collectives/dick-graves/tales-from-the-grave.md) |
+| No. 10 Records, Bellandi recording business | [Label](../music/labels/no-10-records.md) |
+| From Graves to Dawn, Low Road Radio | [Future radio project](../media/radio/from-graves-to-dawn.md) |
