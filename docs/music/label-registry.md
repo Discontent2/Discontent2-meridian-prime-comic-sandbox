@@ -29,6 +29,7 @@ Suno label context
 
 | Label / Imprint | Short Name | Type | Status | Founder / Anchor | Primary Lane | Profile |
 |---|---|---|---|---|---|---|
+| No. 10 Records | No. 10 | Recording/publishing label | Creator-approved sandbox label, intended Named Cracks release | Bellandi hospitality/entertainment interests; precise ownership open | Roots, blues, jazz, macabre cabaret, experimental folk (proposed) | [Label profile](labels/no-10-records.md) |
 | Starlight Fidelity Records | Starlight Fidelity | Traditional prestige recording label | Creator-approved sandbox identity | Vincent Hale (current owner, not founder) | Orchestral pop, jazz, easy listening, lounge | [Label profile](labels/starlight-fidelity-records.md) |
 | Night Bloom Records | Night Bloom | Underground record label | Creator-established sandbox identity | Sable Sail (associated artist); label ownership/founders TBD | Hypnagogic pop, psychedelic disco, ethereal darkwave (proposed lane) | [Label profile](labels/night-bloom-records.md) |
 | Arrestthemall Records | Arrestthemall | Underground label / DIY label identity | Existing sandbox label identity | Dead Mile Cypher / Dead Mile Cipher ecosystem | Underground rap, field-tape testimony, grave-trap, cyber-emo, label crossovers | `docs/music/collectives/dead-mile-cipher/group-history-live-identity.md` |
