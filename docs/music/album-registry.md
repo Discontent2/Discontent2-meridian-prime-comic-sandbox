@@ -26,6 +26,7 @@ Suno album prompt lookup
 
 | Album / Project | Artist | Type | Status | Primary Style | Notes |
 |---|---|---|---|---|---|
+| With My Compliments | Chet Belvedere and The Member's Only Band | Live compilation / eight tracks + bonus encore | Complete creative sequence; audio masters unverified | Yacht rock / 50:50 Yacht Lounge | [Album master](collectives/chet-belvedere/with-my-compliments.md); [production](collectives/chet-belvedere/production.md); [cover](collectives/chet-belvedere/cover-art.md); Select Engagements Tour, label undecided. |
 | Nowhere Special | Miles Buhrstone | Studio album / 10 tracks | Creative sequence complete; audio masters unverified | Psychedelic cowboy pop / cinematic orchestral country | Starlight Fidelity Records; SF-1074 (approved sleeve); [album master](collectives/miles-buhrstone/nowhere-special.md); [cover record](collectives/miles-buhrstone/cover-art.md); Ruby Ransom track 4, Patsy Lane lost recording track 7; all prompts and lyrics archived. |
 | SUSURRUSE — Dela's Lost Tapes, Tape I | Elspeth Thrush (pre-professional persona of later Patsy Lane / Dela Primevère; author-only) | Private tape / eight-track author-only creative sequence | Creator-approved completed compositions; audio masters unverified; no in-world recovery, release, physical tape or label | Ethereal psychedelic folk / pastoral psychedelia / electroacoustic acid folk | [Album master](collectives/elspeth-thrush/susurruse.md) · [songbook and voice file](collectives/elspeth-thrush/susurruse-suno.md) · [cover record](collectives/elspeth-thrush/susurruse-cover.md) · [artist master](collectives/elspeth-thrush.md) |
 | Controlling Interest | Dela Primevère | Mature debut / ten-track vinyl concept | Six tracks developed; four proposed; no release/signing verified | Noir jazz / cocktail lounge / orchestral blues / exotica | Prospective Starlight Fidelity; [album master](collectives/dela-primevere/controlling-interest.md). |
@@ -290,3 +291,19 @@ Search: Cimmerian album, Stygian Traps, After Ten, Fissure, Black Basalt, The Ro
 11. [Failure](songs/writ-of-replevin/failure.md)
 
 Fissure was formerly lost demo, now track 05 with rough fidelity intact. Pocket Emperor remains track 03, inherited Rowan Blush reserve. Description: Oneiric Grunge, psychedelic doom and haunted blues. Dissonant nasal self-harmonies, enormous fuzz riffs and damaged memories bleed into a fever dream of borrowed rooms, bitter humor and personal ruin.
+
+
+## With My Compliments — Chet Belvedere and The Member's Only Band (2026-12-29)
+[Album master](collectives/chet-belvedere/with-my-compliments.md) · [Artist](collectives/chet-belvedere.md) · [Voice and production](collectives/chet-belvedere/production.md) · [Selected cover](collectives/chet-belvedere/cover-art.md). Complete eight-track album plus bonus encore; all nine latest lyrics, style and exclusions archived; creator reported successful track 02 arrangement and phenomenal revised track 04. No verified audio masters or confirmed label/release.
+
+1. [With My Compliments](collectives/chet-belvedere/suno-01-03.md#01-with-my-compliments)
+2. [Consider Yourself Lucky](collectives/chet-belvedere/suno-01-03.md#02-consider-yourself-lucky)
+3. [By Invitation Only](collectives/chet-belvedere/suno-01-03.md#03-by-invitation-only)
+4. [Put It on My Account](collectives/chet-belvedere/suno-04-06.md#04-put-it-on-my-account)
+5. [Separate Checks](collectives/chet-belvedere/suno-04-06.md#05-separate-checks)
+6. [You Must Be Mistaken](collectives/chet-belvedere/suno-04-06.md#06-you-must-be-mistaken)
+7. [Wonderful Without You](collectives/chet-belvedere/suno-07-09.md#07-wonderful-without-you)
+8. [The Management Regrets](collectives/chet-belvedere/suno-07-09.md#08-the-management-regrets)
+9. [Since You Insist](collectives/chet-belvedere/suno-07-09.md#09-since-you-insist)
+
+Search: Select Engagements Tour, Limited Tour, The Very Best of Chet Belvedere, Yacht Lounge, The Management Dispute, Unauthorized Encore.
