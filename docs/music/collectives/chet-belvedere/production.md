@@ -77,3 +77,6 @@ These are approved lines for possible use, not all established incidents. Origin
 
 ## Further research direction
 Reference recordings for arrangement only (not Suno input): Aja, If That's What It Takes, Silk Degrees, Bobby Caldwell, Toto IV, Airplay, Private Eyes; The Music from Peter Gunn, Sinatra at the Sands, The Door Is Still Open to My Heart, Tom Jones Live in Las Vegas, Exotica, Reach Out, Other Worlds Other Sounds. Earlier chat citations were not independently validated at archive time; these are reference suggestions, not sourced factual claims.
+
+## Supplemental repertoire: Banter Compendium 001–014 (2026-12-31)
+See [Banter Compendium](banter-compendium.md) for reusable Suno-ready monologues, dialogue variants and musical interruptions, including Unilateral Rivalry, Manufactured Walkout, Improvised Authority, Ruined Intimacy, Consenting Accomplice, Misappropriated Endorsement, Imaginary Blacklist, Uncertain Performance, Unintentional Sponsorship, Résumé of Disgrace, Inverted Patronage, Artistic Alibi, Displaced Defendant and Unauthorized Medley. Full ensemble stops/restarts are preferred; solo routines retain one audible male voice, with unheard interlocutors indicated by pauses. Proposed Vincent/Chet duo routines are a distinct future use case. See compendium continuity for temporary Officers' Club removal vs lasting Hydropolis exclusion.
