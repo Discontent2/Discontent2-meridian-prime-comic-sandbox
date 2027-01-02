@@ -308,3 +308,17 @@ Fissure was formerly lost demo, now track 05 with rough fidelity intact. Pocket 
 9. [Since You Insist](collectives/chet-belvedere/suno-07-09.md#09-since-you-insist)
 
 Search: Select Engagements Tour, Limited Tour, The Very Best of Chet Belvedere, Yacht Lounge, The Management Dispute, Unauthorized Encore.
+
+## An Exception to My Usual Arrangements — Chet Belvedere and The Vek Tallow Trio (2027-01-01)
+[Album master](collectives/chet-belvedere/an-exception-to-my-usual-arrangements.md) · [Songbook 01–04](collectives/chet-belvedere/exception-suno-01-04.md) · [Songbook 05–08](collectives/chet-belvedere/exception-suno-05-08.md) · [Banter Compendium](collectives/chet-belvedere/banter-compendium.md). Creator-approved completed eight-track album, Raconteur Jazz, live at the Timberline Royale, Ledger Falls. Target 58 minutes. Final spotlight cover saved in personal Library; no independently verified audio, label or release. Track 02 corrected to 82 BPM; exact creator-edited fresh-glass wording not supplied.
+
+1. [An Exception to My Usual Arrangements](collectives/chet-belvedere/exception-suno-01-04.md#01-an-exception-to-my-usual-arrangements)
+2. [A Clean Show](collectives/chet-belvedere/exception-suno-01-04.md#02-a-clean-show)
+3. [Leaving So Soon?](collectives/chet-belvedere/exception-suno-01-04.md#03-leaving-so-soon)
+4. [In the Best Possible Taste](collectives/chet-belvedere/exception-suno-01-04.md#04-in-the-best-possible-taste)
+5. [An Impressive Résumé](collectives/chet-belvedere/exception-suno-05-08.md#05-an-impressive-résumé)
+6. [Trading on My Name](collectives/chet-belvedere/exception-suno-05-08.md#06-trading-on-my-name)
+7. [A Natural Progression](collectives/chet-belvedere/exception-suno-05-08.md#07-a-natural-progression)
+8. [That's Entertainment](collectives/chet-belvedere/exception-suno-05-08.md#08-thats-entertainment)
+
+Search: An Evening With Chet Belvedere, Vek Tallow Trio, Timberline Royale, Ledger Falls, Raconteur Jazz, Adjacent Table, Unfinished Standard, prime rib voucher, Belvedere Platter, Fryway, Vivian Sterling, Vincent Hale, Vinny's, Belvedere Endurance Trial.
