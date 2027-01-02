@@ -529,3 +529,17 @@ Search: Replevin, W.O.R., Lane Staye, Failure, Impulsive, Sweet Rot, Pocket Empe
 
 ## Chet Belvedere — With My Compliments (2026-12-29)
 [Album](collectives/chet-belvedere/with-my-compliments.md) · [Songbook 01–03](collectives/chet-belvedere/suno-01-03.md) · [Songbook 04–06](collectives/chet-belvedere/suno-04-06.md) · [Songbook 07–09](collectives/chet-belvedere/suno-07-09.md) · [Voice and production](collectives/chet-belvedere/production.md). All nine latest full prompts archived; track 04 revised management dispute supersedes early draft, track 05 spoken-stop revision retained; no verified audio masters. Search: With My Compliments, Consider Yourself Lucky, By Invitation Only, Put It on My Account, Separate Checks, You Must Be Mistaken, Wonderful Without You, The Management Regrets, Since You Insist, Limited Tour, Select Engagements Tour, Yacht Lounge, Unfinished Argument Method.
+
+## Chet Belvedere and The Vek Tallow Trio — An Exception to My Usual Arrangements (2027-01-01)
+[Album master](collectives/chet-belvedere/an-exception-to-my-usual-arrangements.md) · [Banter Compendium](collectives/chet-belvedere/banter-compendium.md). All eight latest available Suno prompts archived; tracks 02 and 05 shortened revisions retained, track 02 tempo updated to 82 BPM, creator's exact fresh-glass text not supplied.
+
+1. [An Exception to My Usual Arrangements](collectives/chet-belvedere/exception-suno-01-04.md#01-an-exception-to-my-usual-arrangements)
+2. [A Clean Show](collectives/chet-belvedere/exception-suno-01-04.md#02-a-clean-show)
+3. [Leaving So Soon?](collectives/chet-belvedere/exception-suno-01-04.md#03-leaving-so-soon)
+4. [In the Best Possible Taste](collectives/chet-belvedere/exception-suno-01-04.md#04-in-the-best-possible-taste)
+5. [An Impressive Résumé](collectives/chet-belvedere/exception-suno-05-08.md#05-an-impressive-résumé)
+6. [Trading on My Name](collectives/chet-belvedere/exception-suno-05-08.md#06-trading-on-my-name)
+7. [A Natural Progression](collectives/chet-belvedere/exception-suno-05-08.md#07-a-natural-progression)
+8. [That's Entertainment](collectives/chet-belvedere/exception-suno-05-08.md#08-thats-entertainment)
+
+Search: Raconteur Jazz, Adjacent Table, Unfinished Standard, Timberline Royale, Ledger Falls, Vek Tallow, Belvedere Platter, Belvedere Endurance Trial, prime rib. No independently verified audio masters.
