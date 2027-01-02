@@ -683,4 +683,7 @@ Vincent: I wouldn't know where to begin.
 Future full track A Selection of My Favorites (Subject to Change): incompatible keys, tempos and fragments, hostile instructions, beautiful finale in the wrong number.
 
 ## Archive scope
-This file captures the compendium through 014 and associated relationship/worldbuilding refinements. The second album Through No Fault of My Own is separate work and not archived by this file. No main canon promotion. Extend with 015 onward; retain corrected spelling, temporary Officers' Club removal and Hydropolis distinction. 
+This file captures the compendium through 014 and associated relationship/worldbuilding refinements. The second album Through No Fault of My Own is separate work and not archived by this file. No main canon promotion. Extend with 015 onward; retain corrected spelling, temporary Officers' Club removal and Hydropolis distinction.
+
+## Applied album: An Exception to My Usual Arrangements (2027-01-01)
+[Album master](an-exception-to-my-usual-arrangements.md) · [Songbook 01–04](exception-suno-01-04.md) · [Songbook 05–08](exception-suno-05-08.md). The eight-track Timberline Royale album is now a completed creator-approved project, not merely a future title. Vek's trio is distinct from Member's Only. Early friendship, subdued dinner-party jazz, compendium material adapted into songs and raw unintentional anecdotes. Exact chronology and whether the recording excerpts the Endurance Trial remain unresolved.
